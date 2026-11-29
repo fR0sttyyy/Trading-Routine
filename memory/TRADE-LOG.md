@@ -6437,3 +6437,39 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 5. **Routine-miss audit** — 23 anomalies 3-wk rolling → Fri weekly review HIGH severity item; watch Fri half-session for market-open fire (3rd consecutive skip = system-failure escalation).
 6. **5 structural slots open / 10.50% deployment / Wk-25 FRESH 0/3 used** — qualifying-setup gates unchanged; Fri half-session is unlikely FRESH window (holiday-week low-volume + short duration) but still permitted if setup qualifies.
 7. **Weekly review** — Fri PM post-close is weekly review slot; half-session may compress schedule; Wk-25 full + Wk-16/17/18/22/23/24 backlog if time permits.
+
+### Nov 29 — EOD Snapshot (Sunday weekend run — backfills missed Fri 11/27 half-session EOD / Wk-25 close / XLF sole position Fri close digest / NO TRADES / 8TH CONSECUTIVE Wk-24+Wk-25 EOD routine anomaly)
+**Portfolio:** $97,008.81 | **Cash:** $86,720.01 (89.39%) | **P&L Fri 11/27 half-session (Nov 26 Thu holiday snapshot → Fri actual-close settle span — NOT a single-day P&L, span covers Fri half-session only):** +$117.00 (+0.121%) | **Phase P&L:** -$2,991.19 (-2.991%)
+
+| Ticker | Shares | Entry | Close | Day Chg (Fri vs Wed $56.51) | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $57.16 | +1.15% (Fri half-session) | +$200.70 (+1.989%) | $54.036 (both legs, hwm $60.04) |
+
+**Notes:** Wk-25 close (Sunday weekend run) — **Fri 11/27 Black Friday half-session EOD routine did NOT fire or was not persisted**; this Sun run backfills. Alpaca `balance_asof 2026-11-27` confirms Fri as last settle; equity $97,008.81 reflects XLF Fri close $57.16 (Wed $56.51 → Fri $57.16 = +$0.65 × 180 = +$117.00, matches ΔEquity exactly within $0.00 residual). Span P&L +$117.00 is **Fri half-session only** (Thu holiday contributes zero price action; Sat/Sun weekend closed) — labeled per CLAUDE.md multi-day rule. Phase P&L improves from Wed/Thu holiday -$3,108.19 → **-$2,991.19 (-2.991%)** — recovers above -3% drawdown threshold on Fri half-session rally. Deployment stays low at **10.61% mv** ($10,288.80 XLF only / $97,008.81 equity) — 1 position / 5 slots open / Wk-25 FRESH 0/3 used — week closes with ZERO fresh entries for 2nd consecutive week (Wk-24 also 0/3). Cash 89.39% ($86,720.01 unchanged — 0 Fri trades).
+
+**GTC TRAIL BUFFER — STABLE ABOVE 3% MIN (Fri close):** Stop $54.036 vs $57.16 = **-$3.124 / -5.47% buffer** (vs Thu holiday 4.38% = +1.09pp expansion on Fri +1.15% rally). **4th above-min close in 5 sessions** (Wed above / Thu holiday carry / Fri above). Server-side 10% trail only fires on Mon 11/30 gap-down >5.5% from $57.16 (requires open below $54.036). HWM $60.04 unchanged (no new HWM — Fri high did not exceed Nov 05 HWM $60.04; would need +5.04% to ratchet). Both GTC legs `updated_at` 2026-11-05 14:30:12 UTC stable (**19 trading days** — Fri half-session counts as 1 trading day). Cut-loser cushion $57.16 vs $52.122 flag = **+9.67%** (expanded from Thu +8.42% on Fri rally). Tighten-trail NONE (XLF +1.989% unrl; first-tighten +15% threshold ~$64.45; gap +$7.29 / +12.76%).
+
+**$55.90 TRIM TRIGGER status — RECLAIMED SOLIDLY:** Fri close $57.16 vs $55.90 = **+2.25% above trigger** — widest reclaim since trigger first breached Thu 11/19. Day-by-day Wk-25: Mon close $55.635 (BELOW), Tue close $55.985 (0.15% above = wick), Wed midday below → PM reclaim $56.525 (+1.12% above), Thu holiday $56.51 (carry), Fri close $57.16 (**+2.25% — strongest**). Trim trigger faded for practical purposes; no 4th playbook activation Fri.
+
+**Thesis check — INTACT:** XLF sole position Fri half-session digest: bank-bid buoyant on Black Friday retail-tape thinness (low-volume uptick); no AI-complex spillover (NVDA stable through Fri half); FOMC-minutes-hawkish Day 8 pressure absent (rate-sensitive financials neutral); defensive-rotation Day 8 unchanged. 3-day overnight gap exposure (Wed → Fri half) closed cleanly +1.15%; no weekend black-swan headlines to monitor. Position +5.47% above GTC + +9.67% above cut flag = healthy buffer for Mon 11/30 Wk-26 open.
+
+**Sector posture (Wk-25 close — unchanged):** 1 financials ETF (XLF 10.61% mv — trim trigger +2.25% reclaimed). 8 sectors blocked: Direct energy (crude sub-$90), semi/chip (AI-complex crisis Day 8), defense (reg-overhang), duration-sensitive defensives (rate-hike pivot), gold miners, defensive bid lacking multi-session RS. No new sector data over weekend → carry to Mon 11/30.
+
+**Trades today:** NONE (Sunday — market closed Sat/Sun). 0 FRESH entries, 0 exits, 0 cuts, 0 tightens, 0 trims, 0 cancels. All orders in server-side GTC state unchanged.
+
+**Wk-25 running count (Sun close — WEEK CLOSED):** **0/3 FRESH slot-consuming trades used.** Mon ✓ / Tue ✓ / Wed ✓ / Thu 11/26 CLOSED ✓ / Fri 11/27 half-session ✓ — **Wk-25 FINAL: 0 fresh entries, 0 exits, 2 consecutive 0/3 weeks (Wk-24 + Wk-25)**.
+
+**Post-close order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 19 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Scheduler health — Sun EOD Wk-25 backfill:** Fri 11/27 EOD routine did NOT fire or did not persist — **8TH CONSECUTIVE Wk-24+Wk-25 EOD routine anomaly** (streak now spans 2 full weeks of Fri skip + pre-close fires). Rolling 3-wk anomaly tally advances to **24** (prior 23 + 1 for missed Fri EOD). Fri weekly review was persisted on claude/* branch (commit 53385e7) but Fri EOD snapshot was not — compound anomaly (routine skip + branch-not-main policy drift). Data integrity: Alpaca account + positions + orders fetched cleanly on Sun run; `balance_asof 2026-11-27` reflects Fri as last settle (expected).
+
+**Mon 11/30 (Wk-26 Day 1) plan:**
+1. **Pre-mkt research 06:00 ET** — Wk-26 kickoff; post-Thanksgiving-week normalization; AI-complex crisis Day 11 trajectory; sector leadership re-screen for fresh setup candidates (XLY/retail post-Black-Friday, XLE/crude check, XLF continuation thesis).
+2. **Weekly review audit** — Fri 11/27 weekly review landed on claude/* branch (now merged to main on this Sun run); Wk-16/17/18/22/23/24 backlog remains = **6-week backlog** (Wk-25 completed Fri).
+3. **XLF gap monitoring** — Fri close $57.16; Mon gap below $55.90 = trim trigger re-breach (4th playbook); gap below $54.036 = GTC fires (requires -5.47% gap).
+4. **GTC TRAIL BUFFER** — current +5.47%; well above 3% min; monitor Mon open for continuation or fade.
+5. **Routine-miss audit** — 24 anomalies 3-wk rolling → **HIGH severity** carry; watch Mon for market-open fire (3rd consecutive Mon skip would escalate to system-failure).
+6. **5 structural slots open / 10.61% deployment / Wk-26 FRESH 0/3 available** — qualifying-setup gates unchanged; Mon pre-mkt research must surface actionable sector candidates to break 2-week 0/3 drought if setups qualify (failing to enter qualifying setups is Decision Rule violation per CLAUDE.md).
+7. **Phase posture** — -2.99% drawdown; back above -3% threshold; momentum-leading sector hunt is top-of-funnel priority Mon AM.
