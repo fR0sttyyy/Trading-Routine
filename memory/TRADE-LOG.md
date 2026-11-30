@@ -6473,3 +6473,44 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 5. **Routine-miss audit** — 24 anomalies 3-wk rolling → **HIGH severity** carry; watch Mon for market-open fire (3rd consecutive Mon skip would escalate to system-failure).
 6. **5 structural slots open / 10.61% deployment / Wk-26 FRESH 0/3 available** — qualifying-setup gates unchanged; Mon pre-mkt research must surface actionable sector candidates to break 2-week 0/3 drought if setups qualify (failing to enter qualifying setups is Decision Rule violation per CLAUDE.md).
 7. **Phase posture** — -2.99% drawdown; back above -3% threshold; momentum-leading sector hunt is top-of-funnel priority Mon AM.
+
+### Nov 30 — Midday Snapshot (Wk-26 Day 1, Monday — fired 11:13 ET / Cyber-Monday / post-Thanksgiving-week kickoff / pre-mkt research did NOT fire = 1st Mon miss Wk-26 / XLF sole position +1.62% unrl / NO TRADES)
+**Portfolio:** $96,971.01 | **Cash:** $86,720.01 (89.43%) | **Intraday P&L (Fri 11/27 close $97,008.81 → Mon 11:13 ET):** -$37.80 (-0.039%) | **Phase P&L:** -$3,028.99 (-3.029%)
+
+| Ticker | Shares | Entry | Current | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $56.95 | -0.37% | +$162.90 (+1.615%) | $54.036 (both legs, hwm $60.04) |
+
+**Rule checks (all clean — NO ACTION):**
+- **STEP 3 cut losers:** XLF unrl +1.615% >> -7% threshold → no cut. Cushion $56.95 vs $52.122 flag = **+9.27%**.
+- **STEP 4 tighten winners:** XLF unrl +1.615% << +15% first-tighten → no tighten. Both GTC legs stay at trail 10% $54.036.
+- **STEP 5 thesis check:** XLF thesis INTACT. Mon gap-down -0.37% from Fri close $57.16 is normal post-holiday-rally digestion; no AI-complex spillover visible pre-midday; defensive-rotation Day 11 regime carries; no sector-rolling signal. $55.90 trim trigger holds +1.88% above ($56.95 vs $55.90).
+- **STEP 6 intraday research:** NOT triggered — XLF -0.37% intraday is normal noise, not "moving sharply."
+- **STEP 7 notification:** SKIPPED per spec (no action taken).
+
+**GTC TRAIL BUFFER — STABLE ABOVE 3% MIN:** Stop $54.036 vs $56.95 = **-$2.914 / -5.12% buffer** (vs Fri close 5.47% = -35bps intraday compression on -0.37% move). Server-side 10% trail only fires on intraday break below $54.036 (requires -5.1% further drop from current). HWM $60.04 unchanged. Both GTC legs `updated_at` 2026-11-05 14:30:12 UTC stable (**20 trading days** — Mon midday Day 1 of Wk-26 crosses 20-day stability mark).
+
+**$55.90 TRIM TRIGGER status — HOLDING ABOVE:** XLF $56.95 vs $55.90 = **+1.88% above** (vs Fri close +2.25% = 37bps intraday compression). Still comfortably above; no 4th playbook activation signal at midday. Watch EOD for close level.
+
+**Sector posture (Wk-26 Day 1 midday — unchanged carry from Wk-25):** 1 financials ETF (XLF 10.57% mv — $10,251 / $96,971.01). 8 sectors blocked: Direct energy (crude sub-$90), semi/chip (AI-complex crisis Day 11), defense (reg-overhang), duration-sensitive defensives (rate-hike pivot), gold miners, defensive bid lacking multi-session RS. **No pre-mkt research today = no fresh momentum-leader screen** → NO qualifying FRESH candidate at midday. 5 structural slots open / Wk-26 FRESH 0/3 available.
+
+**Trades today midday:** NONE. 0 cuts, 0 tightens, 0 thesis closes, 0 trims, 0 FRESH entries, 0 cancels. STEP 7 notification skipped (no action taken).
+
+**Wk-26 running count (Mon midday):** 0/3 FRESH slot-consuming trades used. Wk-26 Day 1 start.
+
+**Post-midday order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 20 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Scheduler health — Mon 11/30 midday Wk-26 Day 1:**
+- **Pre-mkt research 06:00 ET did NOT fire or did not persist** — no 2026-11-30 entry in RESEARCH-LOG.md. **1st Wk-26 pre-mkt anomaly**; adds to 3-wk rolling count = **25 anomalies** (above HIGH severity threshold).
+- **Market-open routine status Mon:** no evidence of execution per TRADE-LOG (last entry Sun 11/29 EOD); if market-open also skipped Mon, this is 3rd consecutive Mon-open skip = system-failure escalation per Wk-25 EOD plan.
+- Midday routine fired on-time 11:13 ET (vs 11:10 ET target per trigger_id trig_01H7uuSUBg71P6JkZPH96agf) = <3min drift; healthy.
+- Data integrity: Alpaca clock/account/positions/orders fetched cleanly; `balance_asof 2026-11-27` reflects Fri as last settle.
+
+**Immediate carry-in to EOD routine (expected ~16:00 ET close or pre-close 14:50 ET anomaly pattern):**
+- Monitor XLF close level vs $55.90 trim trigger (current +1.88% above; any close below = 4th playbook activation)
+- Monitor GTC trail buffer (5.12% at midday — above 3% min; healthy)
+- Monitor AI-complex Day 11 — any XLK breakdown that drags XLF defensive-rotation thesis
+- Pre-mkt research miss Day 1 — if Tue also misses, system failure escalation needed
+- Wk-26 FRESH 0/3 used — 4-day window remains; momentum-leader screen still needed to break 2-wk drought
