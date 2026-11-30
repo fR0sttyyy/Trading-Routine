@@ -12672,3 +12672,154 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - 3-day weekend overnight gap = conservative posture even if setup emerged (none does)
 - Wk-26 Mon 11/30 preview: sector-momentum map refreshes Mon pre-mkt; XLF thesis reactivation Day 2 confirmation; AI-complex Day 6 regime read; Huang Congress Dec 1 T-3
 
+### Account (snapshot 07:44 ET)
+- Equity: $96,992.61 | Cash: $86,720.01 (89.41%) | Buying power: $375,643.32 (4x margin)
+- Portfolio value: $96,992.61 | Long market value: $10,272.60 (10.59%) | daytrade_count 0 (carry; API field absent)
+- SMA: $96,891.81 | balance_asof: 2026-11-27 (Fri = last settle; weekend + Thu holiday carry)
+- Phase P&L: -$3,007.39 (-3.01%) vs $100,000.00 start (Phase 2 baseline Oct 1)
+- Positions: 1 (XLF 180 sh @ $56.045 avg, cur $57.07 pre-mkt, upl +$184.50 / +1.83%) / 5 slots open / 10.59% deployed
+- Open orders: 2× XLF GTC trail stops @ $54.036 (hwm $60.04), both legs unchanged since Nov 5 (19+ trading days stable, longest stable stretch of phase)
+
+### Market Context (Mon 11/30 pre-mkt 07:44 ET — 1h46m to open)
+- **WTI:** $83.64 (+0.67%); Brent $88.78 (+0.83%) — crude STILL sub-$90 **Day 22 STRUCTURAL block** (energy-direct trades remain blocked)
+- **Equity futures (RISK-ON Wk-26 kickoff — Asian/Euro memory-chip + tariff-ease narratives carry over):** **ES +0.52%** (7346) / **NQ +1.02%** (27038) / Dow futures modestly green
+- **VIX:** **23.56 (-1.05%) — sub-25 Day 3** (Wed 25.26 post-PCE unwind → Fri → Mon pre-mkt 23.56); VIX30+ FEAR REGIME remains BROKE
+- **Fri 11/27 half-session cash close:** S&P 7297.49 (+1.6%) / NDX 24129.5 (+2.31%) / Dow 50774.94 (+1.18%) / XLF $57.16 (+1.15%)
+- **Fri sector perf (half-session ranked):** **XLK +2.80%** (semi/AI relief-rally lead) / **XLB +1.84%** (materials, tariff-ease) / **XLI +1.60%** (industrials) / **XLE +1.26%** (crude bounce but structural block stays) / **XLF +1.15%** (bank-bid Day 4) / XLP +0.41% / XLV +0.28% (lagger)
+- **XLF 4-session constructive run:** Mon +0.76% / Tue +0.83% / Wed +0.71% / Fri +1.15% = **cumulative +3.48% Wk-25**; trim trigger $55.90 reclaimed +2.25% at Fri close $57.16 (widest reclaim since Nov 19 breach); thesis REACTIVATING
+- **November 2026 month-end read (cross-source):** Tech & Energy FELL ~11% in November through Nov 27 (AI-crisis + crude sub-$90 driven); S&P equal-weight -0.15% vs cap-weighted -3.7% = large-cap tech pain masked broader market resilience; defensive + materials sectors held better
+- **Today's catalysts:**
+  - **NO major US economic data Mon** (first post-Thanksgiving session; week ramps into JOLTS Dec 1 AM / NFP Dec 4 / FOMC Dec 9 / CPI Dec 10)
+  - **Huang Congress testimony Dec 1 T-1** (House Foreign Affairs + CCP Select Committee Tue; Senate Banking Dec 3 Thu) — major AI-complex binary tomorrow
+  - **Cyber Monday retail tape** (sentiment-only; Adobe figures lag)
+  - **BMO + Scotiabank AM earnings** (Canadian banks — not US-sector transmission); **Chagee AM** (small); **Rubrik AMC** (cyber); **Marvell/Zscaler/SentinelOne** later this week
+  - **AI-complex RELIEF-RALLY Day 1** post Huang-T-1 positioning — Asian memory chips (SK hynix/Kioxia) led overnight; NQ +1.02% pre-mkt extends Fri +2.31% NDX gain; **net-direction remains Huang-event-dependent, not regime-cleared**
+- **Sector momentum map (Mon pre-mkt / Wk-26 Day 1):**
+  - **EMERGING LEADER (4-session RS incl. holiday carry):** **XLF** (Mon+Tue+Wed+Fri all green + trim reclaim +2.25%; own already — Test 1 blocks fresh ADD)
+  - **BORDERLINE 2-session RS (Wed+Fri, Thu holiday gap):** **XLB** (+2.07% Wed / +1.84% Fri = tariff-ease narrative, concrete catalyst); **XLI** (+0.83% Wed / +1.60% Fri = modest 2-session, no concrete catalyst)
+  - **1-SESSION REFLEX (Fri only):** XLK +2.80% = Mon thrust → Tue-Wed distribution → Fri reflex bounce ahead of Huang testimony; semi-moratorium continues
+  - **FALSIFIED:** XLV (Tue +2.95% → Wed -1.16% → Fri +0.28% = reversal confirmed, no RS lead)
+  - **BORDERLINE 3-session RS, Mon LAG:** XLP (Tue+Wed+Fri RS LEAD but Mon -0.09% LAG disqualifies strict 4-session read; no concrete today catalyst)
+  - **BROKEN STRUCTURAL:** XLE (crude sub-$90 Day 22) / rate-sensitive XLU-XLRE (hot PCE +3.3% y/y Day 3 persistence) / gold miners NEM (Day 13+)
+  - **AI-complex RELIEF-RALLY HEADLINE RISK:** Fri reflex + Huang Dec 1 T-1 binary + Dec 3 Senate T-3 + 5 SEC probes overhang = elevated vol, not regime-cleared
+
+### Trade Ideas (Mon 11/30 Wk-26 Day 1 screening)
+
+**Action 1 — XLF HOLD full 180 sh (NO ADD, NO TRIM — trim trigger reset solidly)**
+- **Catalyst:** 4-session constructive run (Mon-Tue-Wed-Fri all green, cumulative +3.48% Wk-25) + trim trigger reclaimed +2.25% at Fri close $57.16; pre-mkt $57.07 extends above trigger. GTC buffer +5.47% (above 3% CLAUDE.md min); cut-flag cushion +9.67% to $52.12.
+- **Position thesis:** upl +$184.50 (+1.83%) 2nd consecutive positive print post-stress-phase; thesis REACTIVATING but NOT confirmed multi-week regime-change (needs continuation into Wk-26); defensive-rotation Day 8 + Dem-sweep bank-bid Day 24 continue baseline.
+- **ADD screen (Test 1):** FAIL — already own XLF; Test 1 "specific catalyst documented today" requires NEW fresh catalyst; thesis-reactivation is own-position management, not a new sector thrust event. BLOCKED on Test 1 ("already own + no fresh ADD catalyst").
+- **Ratchet watch:** HWM $60.04; Fri $57.16 = -4.80% below HWM; no realistic Mon path to new HWM (requires +5.0% intraday).
+- **Tighten-trail watch:** XLF +1.83% unrl / first-tighten +15% threshold ~$64.45 (gap +$7.38 / +12.9%). NOT eligible.
+- **No action required** — monitor only; GTC remains sole exit mechanism; trim playbook DORMANT until next sub-$55.90 close.
+
+**Action 2 — XLB Materials FRESH SCREEN (tariff-ease 2-session RS LEAD)**
+- **Test 1 (catalyst):** PASS — tariff-fears easing documented (Asian/Euro Thu-Fri rally on tariff relief; multiple cross-source citations); materials direct beneficiary.
+- **Test 2 (multi-session RS):** BORDERLINE PASS soft read — Wed +2.07% + Fri +1.84% = 2 confirming RS LEAD sessions (both >SPY +1.6% Fri / Wed intraday broad). Thu holiday gap. Mon-Tue no leadership (XLB not cited in Wk-25 Mon-Tue leaderboard). 2 sessions = minimum per Rule 9 strict read.
+- **Test 3 (definable stop):** PASS — Fri close $52.15; 10% stop ~$46.94; 7% stop ~$48.50 (just below Wed intraday low region).
+- **Test 4 (R:R >= 2:1):** **FAIL** — target assessment: prior Oct-high region ~$55-56 (near-term resistance); 2:1 R:R on 10% stop requires target $62.57 (+20% from entry), which exceeds 52-wk-high range unverified. Even with 7% stop target $59.45 remains above confirmed resistance. Near-term realistic 7% upside = 1:1 R:R at best. **BLOCKED on Test 4 — target gives <2:1 R:R without aspirational multi-week move not supported by near-term technicals.**
+- **DECISION: DOES NOT QUALIFY — Test 4 FAIL.** This is the SPECIFIC NAMED test failure per CLAUDE.md Decision Rule, NOT "no edge" or "wait for confirmation."
+- **RESOLVE-NOW RULE check:** Blocker is forward-looking R:R assessment (target vs resistance) — not a pre-open checkable fact. XLB target would need multi-session Mon follow-through to >$56 before Test 4 can re-evaluate. NOT a RESOLVE-NOW candidate.
+
+**Action 3 — XLK / AI-semi FRESH SCREEN (Fri +2.80% + NQ +1.02% pre-mkt)**
+- **Test 1:** PASS — Asian memory-chip rally (SK hynix/Kioxia) + tariff-ease + Huang-T-1 positioning as documented catalyst stack.
+- **Test 2:** **FAIL** — Mon $162.38 → Tue -3.26% → Wed -0.83% → Fri +2.80% = net DOWN -1.4% across Wk-25; 1-session Fri reflex on half-session liquidity ≠ multi-session RS LEAD. Huang Dec 1 T-1 is massive binary; relief-rally regime remains event-dependent not confirmed.
+- **Test 3/4:** N/A — Test 2 disqualifies before stop/R:R screen.
+- **DECISION: DOES NOT QUALIFY — Test 2 FAIL (distribution + 1-session reflex, not durable multi-session lead).** Semi/chip moratorium stays BLOCKED through Huang testimony resolution.
+- **Event-risk overlay:** Even if XLK qualified, Huang Dec 1 T-1 = SIZING input (half-size per CLAUDE.md macro rule interpretation — AI-complex binary within semi-sector); but doesn't apply here since not qualifying.
+
+**Action 4 — Remaining screened sectors (each with SPECIFIC NAMED failed test per Decision Rule):**
+1. **XLI Industrials (+0.83% Wed / +1.60% Fri):** Test 1 FAIL — no concrete sector-specific catalyst; Fri gain was broad-tape reflex not XLI-specific thesis (no M&A, no earnings, no regulation event). BLOCKED.
+2. **XLE Energy:** Rule 10 + Test 2 FAIL — crude $83.64 sub-$90 **Day 22 STRUCTURAL**; sector-exit zone remains active; Fri +1.26% is 1-session bounce not durable turn. BLOCKED.
+3. **XLV Healthcare:** Test 2 FAIL — Tue +2.95% → Wed -1.16% → Fri +0.28% = thrust-reflex REVERSAL confirmed Wk-25; no multi-session RS lead candidate. BLOCKED.
+4. **XLP Staples (Tue+Wed+Fri RS 3-session LEAD, Mon LAG):** Test 1 FAIL — no concrete Mon 11/30 catalyst (multi-week defensive-bid narrative is NOT today-specific thesis); also Test 2 BORDERLINE (Mon LAG). BLOCKED on Test 1.
+5. **XRT / XLY Cyber Monday retail:** Test 2 FAIL — not among Fri sector leaders (XRT absent from ranked sector tape); Cyber Monday is sentiment theme, not multi-session RS; Adobe figures release lagged. BLOCKED.
+6. **Gold miners (NEM/GDX):** Test 2 FAIL — structural block Day 13+; no multi-session RS; hot PCE regime negative for gold-equity pair-trade thesis. BLOCKED.
+7. **Rate-sensitive (XLU/XLRE):** Test 2 FAIL — Core PCE 3.3% y/y Day 3 digest + FOMC Dec 9 T-7 rate-hike-pivot regime persistence = duration-sensitive BLOCKED. BLOCKED.
+8. **Defense (ITA/LMT/NOC):** Test 1 FAIL — reg-overhang continues (unchanged structural block from prior weeks); no fresh catalyst. BLOCKED.
+9. **Financials ADD (XLF/GS/JPM individual):** Test 1 FAIL — already own XLF sector exposure; concentration doubling in impaired-but-reactivating sector = rule-spirit violation of 20% position cap per name even if 20% equity-cap not hit. BLOCKED.
+10. **Oversold broad (SPY/QQQ):** Rule 9 FAIL — broad-index not sector; Rule 9 "momentum-leading sector" requires sector ETF/stock not aggregate. BLOCKED.
+
+**Summary: NO QUALIFYING FRESH SETUP Mon 11/30 Wk-26 Day 1 pre-open.** **12 ideas screened, each with SPECIFIC NAMED failed test per CLAUDE.md Decision Rule.** Closest to qualifying: XLB (Test 1/2/3 pass, Test 4 R:R fails) and XLK (Test 1 pass, Test 2 fails + event-risk overlay). **NOT a flat-session violation** — every idea has specific failed test; Wk-26 FRESH budget 3/3 remains INTACT (fresh week reset from Wk-25 0/3).
+- **RESOLVE-NOW RULE check:** XLB Test 4 blocker is forward-looking target assessment (not pre-open checkable); XLK Test 2 blocker is Huang-event-outcome-dependent multi-session durability (not resolvable today); all other blockers structural multi-week. **NO RESOLVE-NOW candidates.**
+
+### Risk Factors (Mon 11/30)
+- **Huang Congress Dec 1 T-1 binary** — tomorrow's House Foreign Affairs + CCP Select Committee hearings; Dec 3 Senate Banking T-3 follow-up. AI-complex headline-risk today = ambiguous (positioning could gap NVDA/XLK either direction based on prepared-testimony leaks or late-day sentiment); **Mon is pre-event positioning session not confirmed post-event trend session**. Argues against fresh AI/semi entries today.
+- **Monday post-holiday + month-end flows** — institutional rebalancing (equity rebalances if portfolio drift; pension re-up flows possible); historically higher intraday vol on first post-holiday Mon + last-day-of-month overlap; one-off headline reaction amplified.
+- **XLF cushion healthy but monitor** — GTC buffer +5.47%; cut-flag +9.67%; thesis reactivating 4 sessions but NOT regime-confirmed. Mon gap-down >5.5% from Fri $57.16 would fire both GTC legs server-side (full 180 sh exit). Unlikely absent weekend black-swan but tail-risk live.
+- **Scheduler timing — pre-mkt routine fired 07:44 ET = ~1h44m LATE vs 06:00 ET target.** Continues Tue-Wed-Fri Wk-25 late-pattern; Wk-26 Day 1 anomaly #1. Rolling 3-wk tally: Wk-24 (10) + Wk-25 (7) + Wk-26 D1 (1) = **18 anomalies 3-wk rolling** (adjusted — Wk-23 ages out at Wk-26). Routine data still valid (pre-mkt T-1h46m to open); workaround unnecessary.
+- **Market-open routine SKIP risk persisting** — Wk-25 Mon + Tue + Wed market-open routine ROUTINE-SKIP; Fri status unknown (not persisted). **Wk-26 Mon 09:30 ET market-open critical test** — if 4th consecutive skip = HIGH severity escalation to this wk's Fri weekly review. Mon's Action Plan workload is monitoring-heavy (no fresh action required) so skip impact bounded.
+- **Rate-hike-pivot regime Day 8+ persistence** — hot PCE 3.3% y/y digest continues through NFP Dec 4 + FOMC Dec 9; 10Y yield breaches 5.10% would re-impair XLF NIM thesis; monitor Mon fixed-income tape.
+- **Wk-25 2 consecutive zero-FRESH weeks** — Wk-24 (0/3) + Wk-25 (0/3) + Wk-26 starts 0/3; cumulative 6-week backlog for weekly review (Wk-16/17/18/22/23/24/25 pending now); if Wk-26 trends same → Dec 1-8 FRESH drought merits sector-screen rigor review but NOT gate relaxation (Decision Rule: "phase P&L is NOT a trigger to loosen entries").
+- **Weekend black-swan absence confirmed** — no overnight headline flagged in cross-source research; tariff-ease is CONSTRUCTIVE not destructive; no bank-contagion or sovereign-stress event; Asian/Euro tape risk-on.
+
+### Decision
+
+**Action 1: HOLD XLF full 180 sh (no change)**
+- Trim playbook DORMANT (trigger reset solidly +2.25% above $55.90); GTC trail $54.036 both legs active; +5.47% buffer above 3% min; sole exit mechanism
+- Thesis REACTIVATING (4-session constructive run Mon-Tue-Wed-Fri Wk-25); position upl +$184.50 (+1.83%)
+- NOT a new FRESH slot (hold existing)
+
+**Action 2: NO FRESH ENTRIES Mon 11/30 Wk-26 Day 1 pre-open** — 12 ideas screened, each with SPECIFIC NAMED failed test per CLAUDE.md Decision Rule:
+- XLF ADD: Test 1 FAIL (already own)
+- XLB: Test 4 FAIL (R:R <2:1 without aspirational target above confirmed resistance)
+- XLK/AI-semi: Test 2 FAIL (1-session Fri reflex not multi-session RS) + Huang T-1 event risk
+- XLI: Test 1 FAIL (no concrete catalyst; broad reflex only)
+- XLE: Rule 10 + Test 2 (crude Day 22 structural)
+- XLV: Test 2 FAIL (Tue→Wed reversal confirmed)
+- XLP: Test 1 FAIL (no today-specific catalyst) + Test 2 BORDERLINE (Mon LAG)
+- XRT/XLY: Test 2 FAIL (not sector leader)
+- Miners: Test 2 FAIL (structural)
+- Rate-sensitive: Test 2 FAIL (hot PCE regime)
+- Defense: Test 1 FAIL (reg-overhang unchanged)
+- Oversold broad: Rule 9 FAIL (not sector)
+- **NOT a flat-session violation** — every idea has specific failed test; Wk-26 FRESH 3/3 intact
+- **RESOLVE-NOW check:** No pre-open checkable blockers; XLB Test 4 requires forward target analysis (not fact-checkable); XLK Test 2 requires post-Huang session durability (not resolvable Mon pre-open); all other blockers structural
+- **Phase P&L -3.01% is NOT a trigger to loosen entries** per Decision Rule
+
+**Action 3: Monitor XLF intraday — trim-playbook REACTIVATION conditions**
+- Mon close below $55.90 → trim trigger re-breaches → 4th playbook activation carries to Tue
+- Mon close above $57.16 → thesis reactivation Day 5 confirmed continuation
+- Mon close above $57.75 (+10% from avg entry) → ratchet watch intensifies (position approaches first-tighten threshold region)
+
+**Regime summary Mon 11/30 (Wk-26 Day 1):**
+- **VIX30+ FEAR REGIME BROKE Day 3** — VIX 23.56 sub-25 continuation; "sell the news" risk dormant unless renewed catalyst
+- **Rate-hike-pivot Day 8+** — PCE Core 3.3% y/y digest; FOMC Dec 9 T-7 next binary
+- **AI-complex RELIEF-RALLY Day 1** — Fri +2.80% XLK + Mon NQ +1.02% pre-mkt; Huang Dec 1 T-1 binary = event-dependent regime; semi-moratorium continues pending multi-session + post-event durability
+- **DEFENSIVE-ROTATION Day 8** — XLF 4-session leader (own; ADD blocked); XLP borderline; XLV falsified; defensive-rotation thesis partial but not sector-broad
+- **4 active structural sector blocks** (energy crude sub-$90 Day 22 / duration-sensitive hot-PCE / gold miners / defense reg-overhang)
+- **Wk-26 FRESH 0/3** — fresh week budget intact; no qualifying setup Mon pre-open; monitor midday + remainder-of-wk for XLB / XLK / sector-leader emergence
+
+### Mon 11/30 (Wk-26 Day 1) — Action Plan
+
+**Primary action: NONE — HOLD XLF full 180 sh, NO FRESH entries**
+- XLF trim playbook DORMANT; GTC primary exit
+- Market-open routine 09:30 ET action: verify XLF open quote vs $55.90 trim trigger + vs $54.036 GTC; log market-open routine fire status (4th consecutive skip risk)
+- Midday scan (~12:00 ET): re-screen XLB (Mon follow-through post-tariff-ease carry) + XLK (pre-Huang positioning tape durability) for borderline-case re-evaluation
+- EOD routine (~14:51 ET per Wk-25 pre-close pattern): position management + Wk-26 Day 1 close tally
+
+**Secondary monitoring:**
+- XLF ratchet watch: HWM $60.04; no realistic Mon path (-4.80% below)
+- XLF discretionary-tighten watch: first-tighten +15% threshold ~$64.45; current +1.83% UPL far from threshold
+- XLK session action: Fri +2.80% follow-through = 2-session RS LEAD = Test 2 re-evaluation Tue (post-Huang-testimony-midday per RESOLVE-NOW rule); but Huang binary limits actionability
+- XLB session action: follow-through above $52.15 Fri close with >$53 intraday reclaim = 3-session RS carry into Wk-26; near-term target $55-56 R:R re-check if breakout confirmed
+- 10Y yield action: Core PCE 3.3% y/y digest Day 3; watch 5.10% breach = rate-hike-pivot deepening (XLF NIM re-impairment risk)
+- BMO / Scotiabank AM earnings: Canadian-bank read-through to US financials complex (XLF correlation thin but noteworthy); Rubrik AMC = cyber-sector sentiment
+
+**Routine health audit (Wk-26 Day 1 cumulative):**
+- Pre-mkt timing 07:44 ET = ~1h44m LATE vs 06:00 ET target (continues Wk-25 Tue-Wed-Fri late-pattern; structural scheduler config drift confirmed 4 consecutive sessions)
+- Wk-26 Day 1 anomaly #1 (pre-mkt late-timing)
+- 3-wk rolling tally: Wk-24 (10) + Wk-25 (7) + Wk-26 D1 (1) = **18 anomalies 3-wk rolling** (Wk-23 ages out); carries HIGH severity Fri weekly review
+- Market-open routine Mon 09:30 ET = 4th consecutive weekly firing test; Wk-25 Mon-Wed all SKIPPED; Mon firing = critical Wk-26 integrity marker
+
+**Weekly review backlog:**
+- Wk-25 CURRENT (completed Fri 11/27 via claude/* branch — merged on Sun run; weekly review for Wk-25 landed but Fri EOD routine missed)
+- Backfill debt: Wk-16/17/18/22/23/24 (6 weeks); Wk-26 window = Fri 12/04 PM
+- Wk-26 FRESH 0/3 week-1 reset; sector-screen rigor review flagged for Wk-26 Fri review if 3rd consecutive 0/3 week emerges
+
+**Wk-26 Day 1 specific posture:**
+- Post-holiday + month-end + Huang T-1 positioning session = elevated vol + ambiguous direction; monitoring-heavy workload
+- No macro half-size trigger today (JOLTS Dec 1 AM = Tue; NFP Dec 4; FOMC Dec 9) — full-size permitted on any qualifying setup
+- Tue Huang-T-0 session likely sees sharp AI-complex move; sector-rotation implications TBD; Wk-26 Day 2 midday post-Huang-testimony-lunch window = key re-screen slot
+- Wk-26 Day 1 Action Plan is HOLD + MONITOR + LOG; no trade execution expected absent intraday catalyst shift
+
