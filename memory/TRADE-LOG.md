@@ -6514,3 +6514,44 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - Monitor AI-complex Day 11 — any XLK breakdown that drags XLF defensive-rotation thesis
 - Pre-mkt research miss Day 1 — if Tue also misses, system failure escalation needed
 - Wk-26 FRESH 0/3 used — 4-day window remains; momentum-leader screen still needed to break 2-wk drought
+
+### Nov 30 — EOD Snapshot (Day 1, Monday — Wk-26 Day 1 / Cyber-Monday / post-Thanksgiving-week kickoff / XLF sole position +1.76% unrl / NO TRADES / pre-mkt + market-open routines did NOT fire today)
+**Portfolio:** $96,985.41 | **Cash:** $86,720.01 (89.42%) | **Day P&L (Fri 11/27 close $97,008.81 → Mon 11/30 close):** -$23.40 (-0.024%) | **Phase P&L:** -$3,014.59 (-3.015%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $57.03 | -0.23% | +$177.30 (+1.758%) | $54.036 (both legs, hwm $60.04) |
+
+**Notes:** Wk-26 Day 1 close — XLF retreated mildly from Fri $57.16 to $57.03 (-0.23%), sector giving back a bit of Fri Black-Friday rally; equity -$23.40 (-0.024%) on the move. Day P&L baseline Fri 11/27 close $97,008.81 (prior snapshot was Sun 11/29 backfill of Fri settle; weekend adds zero trading days → this is a clean single-day Mon P&L, not a multi-day span). Phase P&L -$3,014.59 (-3.015%) drifts back below -3% threshold from Fri's -2.991% on Mon fade. Deployment 10.58% mv ($10,265.40 XLF / $96,985.41 equity) — marginal shift vs Fri 10.61% (XLF decline). Cash 89.42% ($86,720.01 unchanged — 0 Mon trades). **1 position / 5 slots open.**
+
+**GTC TRAIL BUFFER — STABLE ABOVE 3% MIN:** Stop $54.036 vs $57.03 = **-$2.994 / -5.25% buffer** (vs Fri close 5.47% = -22bps intraday compression on -0.23% Mon fade). **5th above-min close in 6 sessions** (Wed above / Thu holiday carry / Fri above / Sun weekend carry / Mon above). Server-side 10% trail only fires on intraday break below $54.036 (requires -5.3% further drop). HWM $60.04 unchanged (Mon high did not exceed Nov 05 $60.04; would need +5.3% to ratchet). Both GTC legs `updated_at` 2026-11-05 14:30:12 UTC stable (**20 trading days** — Mon is Day 20 since ratchet; Tue 12/01 will cross 21bd stability mark). Cut-loser cushion $57.03 vs $52.122 flag = **+9.42%** (compressed from Fri +9.67% on Mon fade). Tighten-trail NONE (XLF +1.758% unrl, well below +15% first-tighten threshold ~$64.45).
+
+**$55.90 TRIM TRIGGER status — HOLDING ABOVE:** Mon close $57.03 vs $55.90 = **+2.02% above trigger** (vs Fri close +2.25% = -23bps compression; vs midday +1.88% = +14bps intraday recovery into close). Still comfortably above; no 4th playbook activation signal today. 6-session reclaim streak intact (Wed PM through Mon close).
+
+**Thesis check — INTACT:** XLF sole position Mon Cyber-Monday digest: -0.23% is normal post-rally digestion within noise band; no AI-complex spillover visible (XLK/semi weakness contained); defensive-rotation Day 11 regime carries; no sector-rolling signal; no FOMC/rate-side event today. Position +5.25% above GTC + +9.42% above cut flag = adequate buffer for Tue 12/01 Wk-26 Day 2 open.
+
+**Sector posture (Wk-26 Day 1 close — unchanged carry):** 1 financials ETF (XLF 10.58% mv — trim trigger +2.02% reclaimed). 8 sectors blocked: Direct energy (crude sub-$90), semi/chip (AI-complex crisis Day 11), defense (reg-overhang), duration-sensitive defensives (rate-hike pivot), gold miners, defensive bid lacking multi-session RS. **No pre-mkt research today = no fresh momentum-leader screen** → NO qualifying FRESH candidate surfaced; 2-week 0/3 drought carries to Day 2. 5 structural slots open / Wk-26 FRESH 0/3 available / 4-day window remains.
+
+**Trades today:** NONE. 0 FRESH entries, 0 exits, 0 cuts, 0 tightens, 0 trims, 0 cancels. All orders in server-side GTC state unchanged.
+
+**Wk-26 running count (Mon EOD):** **0/3 FRESH slot-consuming trades used.** Mon 11/30 ✓ — 4 sessions remain (Tue/Wed/Thu/Fri).
+
+**Post-close order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 20 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Scheduler health — Mon 11/30 EOD Wk-26 Day 1:**
+- **Pre-mkt research 06:00 ET did NOT fire or did not persist** — no 2026-11-30 entry in RESEARCH-LOG.md. **1st Wk-26 pre-mkt anomaly.**
+- **Market-open routine Mon did NOT fire or did not persist** — no 2026-11-30 market-open entry in TRADE-LOG (midday noted last entry Sun 11/29 EOD). **1st Wk-26 market-open anomaly** → if Tue also skips market-open, this is 4th-consecutive Mon-open + Tue-open compound skip pattern.
+- **Midday routine Mon fired on-time** 11:13 ET (<3min drift from 11:10 ET target) = healthy.
+- **EOD routine Mon fired** on-time ~16:00 ET close window.
+- **Rolling 3-wk anomaly tally advances to 26** (prior 25 + 1 for Mon market-open skip). Pre-mkt miss was already counted in midday snapshot (25). Above HIGH severity threshold; Fri 12/04 weekly review item.
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-11-27` reflects Fri as last settle (Mon close settles post-16:00 ET; snapshot uses real-time `current_price` $57.03).
+
+**Tue 12/01 (Wk-26 Day 2, Tuesday) plan:**
+1. **Pre-mkt research 06:00 ET** — ISM Manufacturing PMI (10:00 ET) is first notable macro of Wk-26; monitor XLY/retail post-Cyber-Monday digest; AI-complex Day 12 crisis trajectory; momentum-leader re-screen (break 2-wk FRESH drought is top priority if setup qualifies).
+2. **XLF gap monitoring** — Mon close $57.03; Tue gap below $55.90 = trim trigger re-breach (4th playbook); gap below $54.036 = GTC fires (requires -5.25% gap).
+3. **GTC TRAIL BUFFER** — current +5.25%; well above 3% min; GTC leg Tue is Day 21 since Nov 05 ratchet.
+4. **Routine-miss audit** — 26 anomalies 3-wk rolling → **HIGH severity** carry; watch Tue for pre-mkt + market-open fires (consecutive misses = system-failure escalation).
+5. **5 structural slots open / 10.58% deployment / Wk-26 FRESH 0/3 used** — qualifying-setup gates unchanged; Tue is prime FRESH window with 10:00 ET ISM catalyst + full session; momentum-leader hunt is top-of-funnel if pre-mkt fires.
+6. **Phase posture** — -3.015% drawdown drifts back below -3% threshold; Tue gap direction on ISM reaction sets Wk-26 tone.
