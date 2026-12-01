@@ -6599,3 +6599,44 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - JOLTS 10:00 ET print — await EOD for XLF NIM-impairment risk assessment (hot print = Fed hike confidence = bull-flatten curve-crush XLF-negative; soft print = pre-NFP-Dec-4 risk-off)
 - Market-open routine miss pattern — if confirmed Tue skip = system-failure escalation; Wed 12/02 market-open is 5th consecutive miss watch
 - Wk-26 FRESH 0/3 used — 3-day window remains (Tue PM + Wed/Thu/Fri); XLK Test 4 R:R blocker and semi-moratorium (Huang T-0 + Dec 3 T-2) carry; momentum-leader screen pending Dec 3 event-resolution window
+
+### Dec 01 — EOD Snapshot (Day 2, Tuesday — Wk-26 Day 2 / Huang Congress T-0 day / MRVL AMC earnings day / XLF sole position +1.552% unrl / NO TRADES / pre-mkt research FIRED on-time breaking Mon miss / market-open routine Tue DID NOT fire = 4th consecutive Mon-open + Tue-open compound skip)
+**Portfolio:** $96,964.71 | **Cash:** $86,720.01 (89.43%) | **Day P&L (Mon 11/30 close $96,985.41 → Tue 12/01 close):** -$20.70 (-0.021%) | **Phase P&L:** -$3,035.29 (-3.035%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $56.915 | +0.08% | +$156.60 (+1.552%) | $54.036 (both legs, hwm $60.04) |
+
+**Notes:** Wk-26 Day 2 close — XLF drifted on sideways Huang-Congress-T-0 session ($56.87 Mon close per Alpaca lastday → $56.915 Tue close = +0.079%); equity -$20.70 (-0.021%) on marginal fade. Day P&L baseline is Mon 11/30 snapshot $96,985.41 (clean single-day span, no gap). **DISCREPANCY NOTE:** Mon EOD snapshot recorded close $57.03 but Alpaca `lastday_price` today reports $56.87 for Mon — Mon midday → close path showed persistent fade into last-hour that Mon EOD snapshot captured mid-session rather than true 16:00 ET print; equity baseline $96,985.41 is nonetheless the authoritative prior-snapshot number and is used verbatim. Phase P&L -$3,035.29 (-3.035%) drifts further below -3% threshold on Tue fade continuation. Deployment 10.57% mv ($10,244.70 XLF / $96,964.71 equity). Cash 89.43% ($86,720.01 unchanged — 0 Tue trades). **1 position / 5 slots open.**
+
+**GTC TRAIL BUFFER — STABLE ABOVE 3% MIN:** Stop $54.036 vs $56.915 = **-$2.879 / -5.06% buffer** (vs Mon 5.25% = -19bps intraday compression on Tue fade). Server-side 10% trail only fires on intraday break below $54.036 (requires -5.1% further drop). HWM $60.04 unchanged (Tue high did not challenge; needed +5.5% to ratchet). Both GTC legs `updated_at` 2026-11-05 14:30:12 UTC stable (**21 trading days** — Tue is Day 21 since Nov 05 ratchet; new longest-stable-stretch of phase). Cut-loser cushion $56.915 vs $52.122 flag = **+9.20%** (compressed from Mon +9.42% on fade). Tighten-trail NONE (XLF +1.552% unrl, well below +15% first-tighten threshold ~$64.45).
+
+**$55.90 TRIM TRIGGER status — HOLDING ABOVE:** Tue close $56.915 vs $55.90 = **+1.82% above trigger** (vs Mon close +2.02% = -20bps compression; vs midday +2.09% = -27bps intraday fade). Still above but compressing; no 4th playbook activation signal today. 7-session reclaim streak intact (Wed 11/25 PM through Tue 12/01 close). Watch Wed 12/02 open for any <$55.90 gap.
+
+**Thesis check — INTACT:** XLF sole position Tue Huang-Congress-T-0 session: +0.079% noise within bank-bid / NIM-steepen band; no AI-complex spillover beyond Huang testimony close (no major transcript shock); defensive-rotation regime DEAD but XLF bank/NIM thesis independent of rotation posture; no sector-rolling signal. Position +5.06% above GTC + +9.20% above cut flag = adequate buffer for Wed 12/02 Wk-26 Day 3 open.
+
+**Sector posture (Wk-26 Day 2 close — unchanged carry):** 1 financials ETF (XLF 10.57% mv — trim trigger +1.82% reclaimed). 8 sectors blocked per Tue pre-mkt: Direct energy (crude sub-$90 Day 23), semi/chip (AI-complex Huang T-0 done / Dec 3 Senate T-1), defense (reg-overhang), duration-sensitive defensives (rate-hike pivot Dec 9 T-6), gold miners (Day 14+), XLP defensive-rotation DEAD, XLB falsified, XLV no RS. Tue pre-mkt screened 13 ideas → NO qualifying FRESH setup Tue pre-open. 5 structural slots open / Wk-26 FRESH 0/3 available / 3-day window remains (Wed/Thu/Fri).
+
+**Trades today:** NONE. 0 FRESH entries, 0 exits, 0 cuts, 0 tightens, 0 trims, 0 cancels. All orders in server-side GTC state unchanged.
+
+**Wk-26 running count (Tue EOD):** **0/3 FRESH slot-consuming trades used.** Mon 11/30 ✓ / Tue 12/01 ✓ — 3 sessions remain (Wed/Thu/Fri).
+
+**Post-close order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 21 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Scheduler health — Tue 12/01 EOD Wk-26 Day 2:**
+- **Pre-mkt research 06:00 ET DID fire + persist** — 2026-12-01 RESEARCH-LOG.md entry populated; breaks Mon 11/30 skip; **Wk-26 pre-mkt run 1/2 days.**
+- **Market-open routine Tue DID NOT fire** — no 2026-12-01 market-open entry in TRADE-LOG. **4th-consecutive Mon-open + Tue-open compound anomaly** (Wk-25 Mon/Tue/Wed + Wk-26 Mon/Tue). System-failure escalation threshold hit per Wk-25 EOD plan.
+- **Midday routine Tue fired on-time** 11:12 ET (<2min drift from 11:10 ET target) = healthy.
+- **EOD routine Tue fired** on-time ~16:00 ET close window.
+- **Rolling 3-wk anomaly tally advances to 27** (prior 26 + 1 Tue market-open skip). **HIGH severity carry**; Fri 12/04 weekly review compound item.
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-11-30` reflects Mon as last settle. Mon close discrepancy ($57.03 recorded vs $56.87 Alpaca lastday_price) logged above.
+
+**Wed 12/02 (Wk-26 Day 3, Wednesday) plan:**
+1. **Pre-mkt research 06:00 ET** — Senate AI hearing Dec 3 T-1 catalyst preview; MRVL AMC print read-through (semi guide); ADP private payrolls (Wed AM) first NFP-Dec-4 tell; ISM Services Wed 10:00 ET; XLF intraday $55.90 level monitoring.
+2. **XLF gap monitoring** — Tue close $56.915; Wed gap below $55.90 = trim trigger breach (4th playbook activate); gap below $54.036 = GTC fires (requires -5.1% gap).
+3. **GTC TRAIL BUFFER** — current +5.06%; above 3% min but compressing; GTC Wed is Day 22 since Nov 05 ratchet.
+4. **Routine-miss audit** — 27 anomalies 3-wk rolling → **HIGH severity** carry; market-open skip pattern now 4-consecutive-session (Wk-25 Mon/Tue/Wed + Wk-26 Mon/Tue). **System-failure escalation**: log to WEEKLY-REVIEW.md Fri 12/04 as compound item requiring remediation.
+5. **5 structural slots open / 10.57% deployment / Wk-26 FRESH 0/3 used** — qualifying-setup gates unchanged; Wed-Thu is prime FRESH window ahead of Fri NFP-Dec-4; Dec 3 Senate T-1 overhang may continue blocking semi/chip FRESH candidates.
+6. **Phase posture** — -3.035% drawdown is below -3% threshold; Wed direction on ADP + MRVL post-print tape sets Wk-26 pivot tone.
