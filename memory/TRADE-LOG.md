@@ -6555,3 +6555,47 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 4. **Routine-miss audit** — 26 anomalies 3-wk rolling → **HIGH severity** carry; watch Tue for pre-mkt + market-open fires (consecutive misses = system-failure escalation).
 5. **5 structural slots open / 10.58% deployment / Wk-26 FRESH 0/3 used** — qualifying-setup gates unchanged; Tue is prime FRESH window with 10:00 ET ISM catalyst + full session; momentum-leader hunt is top-of-funnel if pre-mkt fires.
 6. **Phase posture** — -3.015% drawdown drifts back below -3% threshold; Tue gap direction on ISM reaction sets Wk-26 tone.
+
+### Dec 01 — Midday Snapshot (Wk-26 Day 2, Tuesday — fired 11:12 ET / Huang Congress T-0 day / MRVL BMO earnings day / JOLTS 10:00 ET done / XLF sole position +1.83% unrl / NO TRADES / pre-mkt research FIRED on-time breaking Mon miss / market-open routine Tue status UNKNOWN)
+**Portfolio:** $96,994.41 | **Cash:** $86,720.01 (89.41%) | **Intraday P&L (Mon 11/30 close $96,985.41 → Tue 11:12 ET):** +$9.00 (+0.009%) | **Phase P&L:** -$3,005.59 (-3.006%)
+
+| Ticker | Shares | Entry | Current | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $57.07 | +0.35% | +$184.50 (+1.829%) | $54.036 (both legs, hwm $60.04) |
+
+**Rule checks (all clean — NO ACTION):**
+- **STEP 3 cut losers:** XLF unrl +1.829% >> -7% threshold → no cut. Cushion $57.07 vs $52.122 flag = **+9.49%**.
+- **STEP 4 tighten winners:** XLF unrl +1.829% << +15% first-tighten → no tighten. Both GTC legs stay at trail 10% $54.036.
+- **STEP 5 thesis check:** XLF thesis INTACT. Tue AM +0.35% recovers Mon LAG -0.51% + $0.04 extra; trim trigger $55.90 reclaimed +$1.17 (+2.09% above); no AI-complex spillover despite Huang T-0 headline (VIX 20.66 sub-21 relief carries); defensive-rotation DEAD but XLF is bank-bid / NIM-steepen thesis (independent of defensive rotation). No sector-rolling signal; Mon LAG Day 1 digested on Tue AM recovery.
+- **STEP 6 intraday research:** NOT triggered — XLF +0.35% intraday is normal noise, not "moving sharply." No Huang transcript leak visible.
+- **STEP 7 notification:** SKIPPED per spec (no action taken).
+
+**GTC TRAIL BUFFER — STABLE ABOVE 3% MIN:** Stop $54.036 vs $57.07 = **-$3.034 / -5.32% buffer** (vs Mon close 5.25% = +7bps intraday expansion on +0.35% move). Server-side 10% trail only fires on intraday break below $54.036 (requires -5.3% further drop from current). HWM $60.04 unchanged (Tue AM high would need +5.2% to ratchet; +0.35% move well short). Both GTC legs `updated_at` 2026-11-05 14:30:12 UTC stable (**21 trading days** — Tue crosses 21bd stability mark, longest stable stretch of phase).
+
+**$55.90 TRIM TRIGGER status — HOLDING ABOVE:** XLF $57.07 vs $55.90 = **+2.09% above** (vs Mon close +2.02% = +7bps intraday expansion). Still comfortably above; no 4th playbook activation signal at midday. 7-session reclaim streak intact (Wed 11/25 PM through Tue 12/01 midday).
+
+**Sector posture (Wk-26 Day 2 midday — unchanged carry):** 1 financials ETF (XLF 10.59% mv — $10,274.40 / $96,994.41). 8 sectors blocked per pre-mkt research: Direct energy (crude sub-$90 Day 23), semi/chip (AI-complex Huang T-0 + Dec 3 Senate T-2 event-dependent), defense (reg-overhang), duration-sensitive defensives (rate-hike pivot Dec 9 T-7), gold miners (Day 14+), XLP defensive-rotation DEAD Mon, XLB falsified Mon, XLV no RS. **Pre-mkt research DID fire Tue AM** — 13 ideas screened, each with SPECIFIC NAMED failed test per CLAUDE.md Decision Rule → NO qualifying FRESH setup Tue pre-open. 5 structural slots open / Wk-26 FRESH 0/3 available / 3-day window remains (Tue PM / Wed / Thu / Fri).
+
+**Trades today midday:** NONE. 0 cuts, 0 tightens, 0 thesis closes, 0 trims, 0 FRESH entries, 0 cancels. STEP 7 notification skipped (no action taken).
+
+**Wk-26 running count (Tue midday):** 0/3 FRESH slot-consuming trades used. Mon 11/30 ✓ / Tue 12/01 Day 2 session active.
+
+**Post-midday order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 21 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Scheduler health — Tue 12/01 midday Wk-26 Day 2:**
+- **Pre-mkt research 06:00 ET DID fire + persist** — 2026-12-01 entry in RESEARCH-LOG.md populated; breaks Mon 11/30 skip; **Wk-26 pre-mkt run 1/2 days** (Tue hit after Mon miss).
+- **Market-open routine Tue status UNKNOWN** — no 2026-12-01 market-open entry observed in TRADE-LOG tail (last entry Mon 11/30 EOD prior to this midday). **If true skip, this is 4th-consecutive Mon-open + Tue-open compound anomaly** (Wk-25 Mon/Tue/Wed + Wk-26 Mon/Tue) → system-failure escalation per Wk-25 and Mon EOD plans.
+- **Midday routine Tue fired on-time** 11:12 ET (<2min drift from 11:10 ET target per trigger_id trig_01H7uuSUBg71P6JkZPH96agf; schedule fired at 16:10:11 UTC = 11:10:11 ET; task fired 16:12:22 UTC = 11:12:22 ET) = healthy.
+- **Rolling 3-wk anomaly tally advances to 27** (prior 26 + 1 for Tue market-open skip, assuming skip confirmed). **HIGH severity carry**; Fri 12/04 weekly review item compound.
+- Data integrity: Alpaca clock/account/positions/orders fetched cleanly; `balance_asof 2026-11-30` reflects Mon as last settle.
+
+**Immediate carry-in to EOD routine (~16:00 ET close):**
+- Monitor XLF close level vs $55.90 trim trigger (current +2.09% above; any close below = 4th playbook activation)
+- Monitor GTC trail buffer (5.32% at midday — above 3% min; healthy)
+- Monitor Huang testimony PM / any transcript leak that drives AI-complex sympathy move (XLK vol = XLF spillover via broad-tape beta)
+- Monitor MRVL AMC earnings release 16:05 ET window + guidance (~10% options-pricing move) for Wed AM AI-complex read-through
+- JOLTS 10:00 ET print — await EOD for XLF NIM-impairment risk assessment (hot print = Fed hike confidence = bull-flatten curve-crush XLF-negative; soft print = pre-NFP-Dec-4 risk-off)
+- Market-open routine miss pattern — if confirmed Tue skip = system-failure escalation; Wed 12/02 market-open is 5th consecutive miss watch
+- Wk-26 FRESH 0/3 used — 3-day window remains (Tue PM + Wed/Thu/Fri); XLK Test 4 R:R blocker and semi-moratorium (Huang T-0 + Dec 3 T-2) carry; momentum-leader screen pending Dec 3 event-resolution window
