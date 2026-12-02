@@ -12991,3 +12991,113 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - No macro half-size trigger today under narrow interpretation (JOLTS medium impact, not FOMC/CPI/NFP tier); full-size permitted on any qualifying setup (moot — none available)
 - Dec 2-3 ramp: MRVL AMC+1 sympathy Wed; Senate T-2 Thu; NFP Fri → FOMC Dec 9 T-7 → CPI Dec 10 T-9 = wait-and-see posture biased through Dec 10 CPI resolution
 - Wk-26 Day 2 Action Plan is HOLD + MONITOR + LOG + weekly-review-prep; no trade execution absent intraday catalyst shift
+
+## 2026-12-02 — Pre-Market Research (Wk-26 Day 3, Wednesday — Huang Senate T-1 / ADP + ISM Services / NFP T-2 / CRM+SNOW AMC / MRVL post-print AM)
+
+### Account Snapshot (balance_asof 2026-12-01 — fresh)
+- **Equity:** $96,990.95 | Last equity: $96,951.21 | **Pre-mkt day delta:** +$39.74 (+0.041%)
+- **Cash:** $86,720.01 (89.41% cash) | Buying power: $375,638.68 | Non-marginable BP: $91,855.48
+- **Positions:** 1 (XLF 180 sh, MV $10,270.94, unrl +$182.84 / +1.812%) | **Deployment:** 10.59% mv
+- **Daytrade count:** 0 (assumed — no day trades in recent weeks)
+- **Open orders:** 2 GTC trailing-stop legs on XLF (both trail 10% @ $54.036, hwm $60.04, 22 trading days stable since Nov 05 ratchet)
+
+### Market Context (snapshot pre-open)
+- **Indices (Tue 12/01 close):** S&P 500 7404.2 (+0.81%) | Nasdaq 24800 (+1.31%) | Dow 50935 (+0.22%) | VIX **19.35** (+0.47%, sub-20 ✓ relief carries)
+- **Futures (pre-mkt):** ES +0.1% (flat) | NQ **-0.47%** (tech FADE pre-open — divergent from Tue +1.31% NDX rally; MRVL AMC profit-take + Huang T-1 de-risk pressure)
+- **Crude:** WTI **$87.79** (+1.6%) | Brent $96.23 (+1.52%) — WTI sub-$90 **Day 24** carries direct-energy block
+- **Sectors (Tue close):** XLK **+2.28%** (semi-rally Day 2, SOX +4.7% Tue) | **XLI +1.84%** (industrials lead broad) | XLE +1.4% | XLF -0.05% (FLAT) | XLB -0.27% | XLP -0.76% | **XLV -1.37%** | **DXY beast-mode** (dollar strength = commodity/EM headwind, financial-neutral)
+
+### Today's Events (Dec 02)
+- **BMO macro:** ADP private payrolls ~08:15 ET (NFP-Dec-4 precursor) | **ISM Services 10:00 ET** (growth/price pair with Mon's ISM Mfg)
+- **AI-complex event stack:** Huang Senate Banking Committee hearing **Thursday Dec 3 T-1** (semi/chip block carries); MRVL eased AH on record data-center Q (profit-take + lofty expectations) = modest AI-sympathy headwind AM
+- **Earnings BMO (16 companies):** Macy's (M), Signet (SIG), Cracker Barrel (CBRL), BMO/BNS (Canadian banks), Donaldson (DCI), Sprinklr (CXM)
+- **Earnings AMC:** **CRM (Salesforce)** + **SNOW (Snowflake)** — AI/cloud read-through pair after-close
+- **Macro ladder (T-ladder):** NFP Dec 4 (T-2) | FOMC Dec 9 (T-7) | CPI Dec 10 (T-8) | PPI Dec 15 (T-13) → wait-and-see compound through Dec 10
+
+### Trade Ideas Screened (2026-12-02)
+
+**1. XLK (Semi/Tech ETF) — Semi-rally Day 2 continuation after SOX +4.7% Tue**
+- Catalyst: SOX +4.7% Tue; NDX +1.31% Day 2 rally; Huang pre-hearing positioning
+- Sector momentum: XLK +2.28% Tue on **1 session** post-fade — unconfirmed multi-session RS
+- Stop definable: yes ($149 approx for 10% from $165.54)
+- R:R 2:1: needs +15-20% to $190-199 target; prior high ~$185 → R:R ~1.8:1 below threshold
+- **Decision:** DOES NOT QUALIFY — fails **Test 1 (catalyst = Dec 3 Senate T-1 event-dependent, not yet resolved)** AND **Test 4 (R:R < 2:1 on measured target)**. HALF-SIZE option available Thu Dec 3 post-event resolution if sector clears.
+
+**2. XLI (Industrials ETF) — Broad-tape leader Tue +1.84%**
+- Catalyst: Industrials led broad tape Tue; infrastructure/defense beneficiary of dollar-strength narrative inverted (actually DXY-strength is industrials-negative via overseas rev translation); CAT/BA/DE heavy weighting
+- Sector momentum: XLI +1.84% Tue on **1 session** — needs 2-3 session RS confirmation per framework
+- Stop definable: yes ($153 at 10% from $170.02)
+- R:R 2:1: +20% target = $204; XLI 52-wk high area ~$177 → measured-move 2:1 NOT achievable near-term
+- **Decision:** DOES NOT QUALIFY — fails **Test 2 (single-session RS insufficient; multi-session confirmation needed)** AND **Test 4 (R:R < 2:1 on measured target)**.
+
+**3. XLF (Financials ETF) — ADD to existing position**
+- Catalyst: Bank-bid / NIM-steepen thesis; 20-DMA breadth 55.6% positive
+- Sector momentum: XLF **-0.05% FLAT Tue** = no fresh RS; sector lagging broad-tape Tue
+- Stop + R:R: current position already deployed; adding would concentrate single-sector
+- **Decision:** DOES NOT QUALIFY — fails **Test 2 (XLF flat Tue; not momentum-leading today; XLK/XLI are leads, not XLF)**. Carry existing position; no ADD.
+
+**4. XLE (Energy ETF) — Crude bounce Tue +1.4%**
+- Catalyst: WTI +1.6% to $87.79; Brent $96.23 (+1.52%); XLE +1.4%
+- Sector momentum: XLE +1.4% Tue; however **WTI still sub-$90 Day 24** — direct-energy block per standing sector rule
+- **Decision:** DOES NOT QUALIFY — fails **Test 2 (direct-energy block in effect; standing rule requires WTI $90+ reclaim for unblock)**.
+
+**5. XLV (Healthcare ETF) — Amgen upgrade / biotech pop**
+- Catalyst: Amgen Wells Fargo upgrade; healthcare fittest December seasonality per Forex.com
+- Sector momentum: XLV **-1.37% Tue** = NEGATIVE RS; sector in drawdown
+- **Decision:** DOES NOT QUALIFY — fails **Test 2 (XLV negative RS Tue; no sector momentum)**.
+
+**6. XLB (Materials ETF) — Dollar-sensitive commodity play**
+- Catalyst: Commodity bounce (crude up)
+- Sector momentum: XLB -0.27% Tue; **DXY beast-mode** = materials headwind (USD-strength deflates commodity prices)
+- **Decision:** DOES NOT QUALIFY — fails **Test 2 (XLB flat/negative Tue; DXY strength is XLB-headwind)**.
+
+**7. CRM/SNOW AMC earnings single-name pre-print entries**
+- Catalyst: binary earnings tonight after-close
+- Decision: DOES NOT QUALIFY — fails **Test 3 (not a definable 7-10% stop pre-binary-event; gap risk undefinable)** AND strategy favors sector ETFs over single-stocks for broad-exposure plays.
+
+### Risk Factors (Dec 02 Session)
+- **Huang Senate T-1:** any pre-hearing leak/positioning headlines can reverse Tue semi-rally; XLK Tue +2.28% is exposed to Thu AM gap-down if hearing turns hostile
+- **MRVL AH fade:** post-print profit-take despite record data-center revenue signals "priced-to-perfection" valuations in AI-infrastructure names; broader read-through to NVDA/AVGO/AMD Wed AM
+- **ADP vs NFP divergence risk:** ADP hot could accelerate pre-FOMC hawkish re-price (ES fade); ADP soft = pre-NFP-Dec-4 risk-off (growth-scare)
+- **ISM Services 10:00 ET:** services growth + prices duo is key pre-CPI-Dec-10 inflation read; hot services-prices = rate-hike bull-flatten (XLF-negative near-term via curve-crush)
+- **DXY beast-mode:** dollar strength is industrials/materials/energy-exporters-negative on translation; XLK heavy-overseas names (NVDA 50%+ China/APAC) vulnerable
+- **CRM/SNOW AMC:** cloud/AI software prints tonight → Thu AM gap-move drives XLK/software sympathy
+
+### DECISION — HOLD + MONITOR (NO qualifying FRESH setup Dec 02 pre-open)
+
+**Each screened idea: QUALIFIES/DOES NOT QUALIFY per CLAUDE.md Decision Rule.**
+- XLK → DOES NOT QUALIFY (Test 1 catalyst event-dependent Dec 3 + Test 4 R:R < 2:1)
+- XLI → DOES NOT QUALIFY (Test 2 single-session RS + Test 4 R:R < 2:1)
+- XLF ADD → DOES NOT QUALIFY (Test 2 flat Tue, no fresh RS)
+- XLE → DOES NOT QUALIFY (Test 2 direct-energy block Day 24)
+- XLV → DOES NOT QUALIFY (Test 2 negative RS Tue)
+- XLB → DOES NOT QUALIFY (Test 2 DXY-headwind + no RS)
+- CRM/SNOW → DOES NOT QUALIFY (Test 3 binary event, undefinable gap stop)
+
+**Wk-26 FRESH 0/3 used; 3-day window remains (Wed/Thu/Fri). Dec 3 Senate event-resolution window opens Thu AM — XLK re-screen Thu pre-mkt is top-of-funnel priority (HALF-SIZE permissible on event day per CLAUDE.md macro rule).**
+
+**Resolve-now check:** no checkable fact blocks any idea today — all failed tests are structural (event-dependent, RS-insufficient, R:R-structural, or standing sector blocks). No deferred "verify tomorrow" items.
+
+**Existing XLF position (sole):**
+- GTC trail 10% $54.036 both legs (hwm $60.04) — 22 trading days stable since Nov 05 ratchet
+- Current $57.0608 → **GTC buffer +5.41%** above min 3% threshold (healthy)
+- $55.90 trim trigger status: $57.0608 vs $55.90 = **+2.08% above** (8-session reclaim streak)
+- Cut-loser cushion: $57.0608 vs $52.122 flag = **+9.48%**
+- Thesis intact — no action
+
+### Sector Posture (Wk-26 Day 3 — unchanged carry)
+- **Owned:** XLF 10.59% mv (financials — bank-bid/NIM thesis, carry)
+- **5 structural slots open** / 89.41% cash / Wk-26 FRESH 0/3 available (3-day window Wed/Thu/Fri)
+- **Blocked (8):** Direct energy (crude sub-$90 Day 24), semi/chip (Dec 3 T-1 event-dependent), defense (reg-overhang), duration-sensitive defensives (Fed-hike-pivot Dec 9 T-7), gold miners, XLP defensive-rotation DEAD, XLB DXY-headwind + no RS, XLV negative RS
+- **Momentum-emerging (unconfirmed 1-session):** XLK (semi event-dependent), XLI (needs multi-session confirm)
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine)
+- **No FRESH buy instructions today.** No qualifying setup Dec 02.
+- **Market-open routine Wed 09:30 ET:** verify XLF open level; if gap-down > -3% vs Tue close $56.915 (gap below $55.21), re-screen trim trigger $55.90 breach and 4th playbook activation; if gap-up > +2% (above $58.05) toward Nov HWM $60.04 ratchet, no action (trail auto-tightens via server).
+- **Monitor conditions:** ADP 08:15 ET print (hot/cold), ISM Services 10:00 ET, MRVL/NVDA/AVGO AM gap (AI-complex sympathy), DXY vs sector tape
+
+### Scheduler Health
+- **Pre-mkt research 06:00 ET Wed:** FIRED + persisted (this entry). Wk-26 pre-mkt tally: Mon ✗ / Tue ✓ / Wed ✓ = 2/3 days.
+- **Rolling 3-wk anomaly tally:** carries at **27** from Tue EOD; no new anomaly this session.
+- **Weekly review backlog:** Wk-16/17/18/22/23/24 (6 weeks pending) + Wk-26 open (Fri PM window). No progress since Wk-25 Fri review.
+- Data integrity: Alpaca account + positions + orders + market context all fetched cleanly. News calls returned on-time (no WebSearch fallback needed). balance_asof 2026-12-01 confirms Tue as last settle.
