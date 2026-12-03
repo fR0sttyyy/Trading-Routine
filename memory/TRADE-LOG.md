@@ -6769,3 +6769,45 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - NFP-Dec-4 08:30 ET T-1 positioning — defensive-bid persistence into close = flight-to-safety confirmation
 - Market-open routine miss pattern — if confirmed Thu skip = 6-session compound; Thu EOD snapshot should log explicit anomaly
 - Wk-26 FRESH 0/3 used — 2-day window remains (Thu PM / Fri); post-Huang resolution + VIX normalization = midday re-screen trigger for XLK/semi at HALF-SIZE (NFP T-1 macro rule)
+
+### Dec 03 — EOD Snapshot (Day 4, Thursday — Wk-26 Day 4 / fired 14:52 ET ~68min PRE-close / Huang Senate D-day post-testimony / NFP T-1 / risk-off tape / XLF sole position +0.839% unrl / NO TRADES / pre-mkt FIRED 07:44 ET LATE / market-open DID NOT fire = 6th consecutive skip)
+**Portfolio:** $96,892.71 | **Cash:** $86,720.01 (89.50%) | **Day P&L (Wed 12/02 EOD $97,043.01 → Thu 12/03 14:52 ET):** -$150.30 (-0.155%) | **Phase P&L:** -$3,107.29 (-3.107%)
+
+| Ticker | Shares | Entry | Current | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $56.515 | -1.215% | +$84.60 (+0.839%) | $54.036 (both legs, hwm $60.04) |
+
+**Notes:** Wk-26 Day 4 pre-close snapshot (routine fired 14:52 ET vs 16:00 ET close target — ~68min early; post-close reconciliation deferred to Fri 12/04 pre-mkt). XLF pulled back -1.215% vs Wed lastday on broad-tape risk-off (VIX regime >21 / Huang Senate D-day / NFP T-1 de-risking); equity -$150.30 (-0.155%). Day P&L baseline is Wed 12/02 EOD TRADE-LOG snapshot $97,043.01 (clean single-day span, no gap). Alpaca `last_equity` $97,017.81 differs by $25.20 from TRADE-LOG baseline (~0.026% reconciliation drift; TRADE-LOG baseline used verbatim per routine spec). Phase P&L -$3,107.29 (-3.107%) slips back below -3% threshold after one-session reclaim Wed. Deployment 10.50% mv ($10,172.70 XLF / $96,892.71). Cash 89.50% ($86,720.01 unchanged — 0 Thu trades). **1 position / 5 slots open.** Catalysts: Huang Senate testimony per-earlier midday-noted VIX spike digested; CRM AMC -10.7% drag on XLK carries; NFP Dec 4 08:30 ET T-1 positioning sets Fri-open posture.
+
+**GTC TRAIL BUFFER — COMPRESSED BUT ABOVE 3% MIN:** Stop $54.036 vs current $56.515 = **-$2.479 / -4.39% buffer** (vs Wed close 5.78% = -139bps session compression on Thu risk-off; vs midday 4.39% = flat). Lowest buffer print this week; still comfortably above 3% min alert. Server-side 10% trail only fires on intraday break below $54.036 (requires -4.4% further drop from current). HWM $60.04 unchanged (Thu levels well below ratchet threshold; would need +6.2% to ratchet). Both GTC legs `updated_at` 2026-11-05 14:30:12 UTC stable (**23 trading days** — Thu is Day 23 since Nov 05 ratchet; longest-stable-stretch of phase extends). Cut-loser cushion $56.515 vs $52.122 flag = **+8.43%** (compressed from Wed +10.03% on risk-off; still well clear of -7% cut threshold). Tighten-trail NONE (XLF +0.839% unrl << +15% first-tighten threshold ~$64.45).
+
+**$55.90 TRIM TRIGGER status — HOLDING ABOVE BUT TIGHT:** Thu 14:52 ET $56.515 vs $55.90 = **+1.10% above trigger** (vs Wed close +2.59% = -149bps session compression on risk-off tape; vs midday +0.90% = +20bps PM reclaim). Tightest margin since 11/25 reclaim. 9-session reclaim streak intact (Wed 11/25 PM through Thu 12/03 pre-close). **Watch Thu final-hour print + Fri open** — any <$55.90 close = 4th playbook activation.
+
+**Thesis check — INTACT:** XLF Thu risk-off action (-1.215% vs lastday) matches broad-tape de-risking (VIX >21 / Huang D-day / NFP T-1), not XLF-specific thesis break. Bank-bid/NIM-steepen theme unchanged by macro risk-off; BMO earnings AM clean; no sector-rolling signal. Position behaves like beta-1 to SPY risk-off. Still +4.39% above GTC + +8.43% above cut flag = adequate buffer for Thu close + Fri NFP open.
+
+**Sector posture (Wk-26 Day 4 pre-close — unchanged carry):** 1 financials ETF (XLF 10.50% mv — trim trigger +1.10% reclaimed / tight). 8 sectors blocked per Thu pre-mkt: Direct energy (crude sub-$90 Day 25), semi/chip (post-Huang reassess required / NFP T-1), defense (reg-overhang), duration-sensitive defensives (Fed-hike-pivot Dec 9 T-5), gold miners, XLP defensive-rotation DEAD, XLB DXY-headwind, XLV negative RS. Thu pre-mkt screened 4 ideas → NO qualifying FRESH setup (all fail Test 4 R:R). 5 structural slots open / Wk-26 FRESH 0/3 available / 1-day window remains (Fri).
+
+**Trades today:** NONE. 0 FRESH entries, 0 exits, 0 cuts, 0 tightens, 0 trims, 0 cancels. All orders in server-side GTC state unchanged.
+
+**Wk-26 running count (Thu EOD):** **0/3 FRESH slot-consuming trades used.** Mon 11/30 ✓ / Tue 12/01 ✓ / Wed 12/02 ✓ / Thu 12/03 ✓ — 1 session remains (Fri 12/04).
+
+**Post-close order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 23 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Scheduler health — Thu 12/03 EOD Wk-26 Day 4:**
+- **Pre-mkt research Thu DID fire + persist LATE** — 07:44 ET (~1h44m late vs 06:00 ET target; structural scheduler drift unresolved continues from Wk-25); **Wk-26 pre-mkt tally 3/4 days** (Mon miss / Tue ✓ / Wed ✓ / Thu ✓ late).
+- **Market-open routine Thu DID NOT fire** — no 2026-12-03 market-open entry in TRADE-LOG. **6th-consecutive market-open anomaly** (Wk-25 Mon/Tue/Wed + Wk-26 Mon/Tue/Wed/Thu). System-failure escalation unchanged — Fri 12/04 weekly review compound item requiring remediation plan.
+- **Midday routine Thu fired on-time** 11:11 ET (<2min drift from 11:10 ET target) = healthy.
+- **EOD routine Thu fired PRE-close 14:52 ET** — ~68min early vs 16:00 ET target (Alpaca clock timestamp 2026-12-03T14:52:09 ET; market still open). Snapshot taken at pre-close prints rather than true close; post-close reconciliation deferred to Fri 12/04 pre-mkt scheduler-health check.
+- **Rolling 3-wk anomaly tally advances to 32** (prior 30 Wed EOD + 1 Thu pre-mkt late + 1 Thu market-open skip + 1 Thu EOD pre-close firing). **HIGH severity carry**; Fri 12/04 weekly review compound item.
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-12-02` reflects Wed as last settle. Account `last_equity` $97,017.81 differs from Wed TRADE-LOG EOD snapshot $97,043.01 by $25.20 (~0.026%) — minor reconciliation drift; TRADE-LOG baseline used verbatim per routine spec.
+
+**Fri 12/04 (Wk-26 Day 5, Friday — NFP release day + WEEKLY REVIEW) plan:**
+1. **Pre-mkt research 06:00 ET** — NFP Dec 4 08:30 ET D-day pre-print posture; post-Huang Senate recap + CRM/SNOW AH read-through; any overnight VIX reset signal.
+2. **XLF gap monitoring** — Thu pre-close $56.515; Fri NFP-reaction gap: below $55.90 = trim trigger breach (4th playbook activate); below $54.036 = GTC fires (requires -4.4% gap).
+3. **GTC TRAIL BUFFER** — current +4.39%; above 3% min but compressed; GTC Fri is Day 24 since Nov 05 ratchet. Any further -1.4% drop = 3% threshold alert.
+4. **Routine-miss audit** — 32 anomalies 3-wk rolling → **HIGH severity** carry; market-open skip pattern now 6-consecutive-session. **System-failure escalation**: log to WEEKLY-REVIEW.md Fri 12/04 as compound item requiring remediation plan.
+5. **5 structural slots open / 10.50% deployment / Wk-26 FRESH 0/3 used** — qualifying-setup gates unchanged; Fri NFP-reaction window closes Wk-26 FRESH budget; last-day window for XLK/semi re-screen if post-NFP tape confirms.
+6. **Weekly Review Fri 12/04** — Wk-26 full recap: 0/3 FRESH used, routine-miss escalation, 32-anomaly rolling tally, remediation plan for market-open scheduler.
+7. **Phase posture** — -3.107% drawdown re-crosses below -3% threshold on Thu risk-off; Fri NFP direction sets Wk-26 close tone.
