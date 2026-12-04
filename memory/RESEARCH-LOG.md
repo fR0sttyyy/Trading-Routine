@@ -13209,3 +13209,142 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **Rolling 3-wk anomaly tally:** carries at **28** from Wed EOD + 1 for Thu pre-mkt late-timing = **29**. HIGH severity carry; Fri 12/04 weekly review compound item requiring remediation.
 - **Weekly review backlog:** Wk-16/17/18/22/23/24 (6 weeks pending) + Wk-26 open (Fri PM window). No progress since Wk-25 Fri review.
 - Data integrity: Alpaca account + positions + orders + market context all fetched cleanly. News calls returned on-time (no WebSearch fallback needed). balance_asof 2026-12-02 confirms Wed as last settle.
+
+## 2026-12-04 — Pre-Market Research (Fri, Wk-26 Day 5 — NFP D-DAY + WEEKLY REVIEW DAY)
+
+### Account Snapshot (balance_asof 2026-12-03 — Thu as last settle, 07:44 UTC fire this entry)
+- **Equity:** $97,017.81 | **Last equity:** $96,908.01 | **Pre-mkt day Δ:** +$109.80 (+0.113%)
+- **Cash:** $86,720.01 (89.39%) | **Buying power:** $375,713.88 | **Non-marginable BP:** $91,868.91 | **SMA:** $97,017.81
+- **Position mv:** $10,297.80 (10.61% deployed) | **Daytrade count:** 0 (PDT 0/3)
+- **Phase P&L:** -$2,982.19 (-2.982%) — climbs back above -3% threshold on Thu PM reclaim
+- Open orders: 2 GTC trailing-stop legs on XLF (both trail 10% @ $54.036, hwm $60.04) — **24 trading days stable since Nov 05 ratchet**
+- Thu-close reconciliation: TRADE-LOG Thu pre-close 14:52 ET snapshot $56.515 vs actual Thu close $57.21 = **+$0.695 / +1.23% PM reclaim** (XLF rallied into close from pre-close snapshot, reclaiming trim-trigger cushion); unrl +2.08% on current_price basis
+
+### Market Context (pre-open 07:44 UTC)
+| Instrument | Level | Δ |
+| - | - | - |
+| S&P 500 cash | 7405.98 | +0.06% |
+| Nasdaq cash | 24773.02 | +0.34% |
+| Dow cash | 51156.87 | -0.20% |
+| **VIX** | **20.12** | **+8.99%** (2nd-session above 20) |
+| **ES futures** | **7377.00** | **-0.52%** (risk-off into NFP) |
+| **NQ futures** | **27215.50** | **-1.59%** (tech drag — OpenAI rev headline + Huang digest) |
+| WTI crude | 82.16 | -2.61% (**sub-$90 Day 26**) |
+| Brent crude | 90.51 | -2.61% |
+| XLE | 62.83 | -1.27% |
+| XLB | 52.20 | +1.24% |
+| XLI | 172.30 | +0.83% |
+| XLK | 167.09 | +1.84% (Thu close post-Huang relief; pre-mkt NQ -1.59% fades) |
+| XLV | 182.52 | -0.72% |
+| XLP | 91.70 | +0.03% |
+| XLF | 56.60 | -1.07% (sector lagger Thu — bank-bid cooling) |
+| XLF (current actual close) | 57.21 | (PM reclaim per position API) |
+
+**Regime read:** **PRE-NFP RISK-OFF SETUP** — VIX 20.12 holds above 20 for 2nd session; NQ futures -1.59% on OpenAI revenue print + chip-complex drag + Huang testimony digest; ES -0.52% broad-tape caution. XLF Thu lagged (-1.07% sector print per data API lastday_price basis) but position API shows current $57.21 (PM reclaim). Defensive-sector print mixed (XLV -0.72% negative despite VIX elevated; XLP flat). No clear defensive-rotation confirmation. Macro ladder: **NFP today 08:30 ET D-DAY** | FOMC Dec 9 T-5 | CPI Dec 10 T-6 | PPI Dec 15 T-11.
+
+### Catalysts & Events (Fri 12/04)
+- **NFP Nov report 08:30 ET D-DAY** — consensus **~90-92K net jobs**, UE 4.1%, AHE +0.3% m/m (3.1% y/y). Oct print was 165K vs 65K cons (massive upside surprise). Hot NFP (>120K) = Fed Dec 9 hike confidence rises + dollar extends 21-month-peak + 10Y back toward 5.10% = XLF NIM-steepen supportive BUT risk-off tape headwind; soft NFP (<60K) = growth-scare + rate-hike-pivot softens = XLF NIM re-impairment risk.
+- **No BMO earnings >$2B** — Earnings Whispers confirms empty FRI AM calendar (post-NFP + pre-weekend typical light).
+- **No AMC earnings** on initial screen.
+- **OpenAI revenue report chip-stocks drag** — pre-mkt headline per StockTitan 2026-12-04; XLK/semi-complex pressure pre-open.
+- **Post-Huang Senate testimony recap** — Thu D-day event resolved; no overnight shock headlines; sector-block dependency resolves (semi/chip re-eligible pending NFP tape).
+- **Weekly Review Fri PM window opens** — Wk-26 full recap due; 6-week review backlog (Wk-16/17/18/22/23/24) + Wk-25 completed + Wk-26 current.
+
+### XLF (sole position) Quote Check
+- Post-close quote wide stale (ap 0 / bp $54.41 / Z-flag closing cross indicator per 2026-12-03T21:00 UTC timestamp — expected post-close)
+- Position API current_price $57.21 = Thu close basis
+- **Buffer math (Thu close basis):**
+  - vs GTC $54.036 = **+$3.174 / +5.88% buffer** (comfortably above 3% min; recovered from Thu midday 4.39%)
+  - vs $55.90 trim trigger = **+$1.31 / +2.34% above** (10-session reclaim streak; expanded from Thu midday +0.90%)
+  - vs $52.122 cut flag = **+$5.088 / +9.76%** cushion (recovered from Thu midday +8.22%)
+  - Unrl: 180 sh @ $56.045 → $57.21 = **+$209.70 (+2.08%)**
+- **Gap scenarios Fri 09:30 ET:**
+  - Gap below $55.90 = **4th playbook trim trigger ACTIVATES** (sell 90 sh, cancel 1 GTC leg)
+  - Gap below $54.036 = **GTC fires** (requires gap > -5.55% from Thu close)
+  - Gap above $60.04 = HWM ratchet (requires gap > +4.95%)
+- Thesis bank-bid/NIM-steepen: Thu XLF -1.07% was broad risk-off beta, not thesis break; BMO Thu AM earnings clean; no XLF-specific negative catalyst. Position +5.88% above GTC + +9.76% above cut flag = adequate buffer for Fri NFP open volatility.
+
+### Trade Ideas Screened (Fri 12/04 — each tagged per CLAUDE.md Decision Rule)
+
+**#1 — XLK (Tech SPDR) long — post-Huang relief + semi re-eligibility**
+- Catalyst: Huang Senate testimony resolved without shock Thu D-day; XLK closed +1.84% (per data context — likely Thu close level recovery); semi-block dependency lifted
+- Entry: $167 limit | Stop: $150 (-10.2%) | Target: $185 (+10.8%) = R:R 1.05:1
+- Sector momentum: XLK +1.84% Thu reclaim BUT NQ futures **-1.59%** pre-open (OpenAI revenue + chip drag) = single-session recovery, no multi-session confirmation; pre-mkt futures fade = negative momentum print entering NFP
+- **DOES NOT QUALIFY — fails Test 4 (R:R):** 1.05:1 well below 2:1 minimum against prior resistance $185. Also fails Test 2 (single-session Thu recovery + NQ -1.59% pre-mkt fade = no multi-session RS confirm).
+
+**#2 — XLI (Industrials SPDR) long — 2-session RS extension**
+- Catalyst: XLI +1.84% Tue + Thu print +0.83% (per data context) = 2-session green bias; broad-tape leader with dollar-strength narrative backing (DXY 21-month peak)
+- Entry: $172.50 limit | Stop: $155 (-10.1%) | Target: $190 (+10.1%) = R:R 1.00:1
+- Sector momentum: 2-session uptrend BUT 52-week high ~$177 caps measured-move target; DXY-strength is industrials-NEGATIVE (not positive — overseas rev translation hurts multinationals like CAT/BA/DE)
+- **DOES NOT QUALIFY — fails Test 4 (R:R):** 1.00:1 far below 2:1 minimum. Target $190 structurally unachievable near-term with 52-wk high at $177. Narrative check: DXY-strength thesis-inversion = XLI headwind, not tailwind.
+
+**#3 — XLF ADD (scale existing position)**
+- Catalyst: $57.21 Thu close PM reclaim + bank-bid/NIM-steepen thesis + GTC buffer +5.88% expansion
+- **DOES NOT QUALIFY — fails Test 1 (catalyst):** Already own full-sized (180 sh / 10.61% mv / half of 20% max). Scaling existing position on PM reclaim after Thu intraday lag (-1.07% broad-tape sympathy) = averaging up after a weak-tape session. Not a FRESH slot-consuming trade.
+
+**#4 — XLE (Energy SPDR) long — crude bounce fade**
+- **DOES NOT QUALIFY — fails Test 2 (sector block):** WTI $82.16 sub-$90 **Day 26**; direct-energy block structural; XLE -1.27% Thu continues weakness.
+
+**#5 — XLV (Healthcare SPDR) long — defensive bid pre-NFP**
+- **DOES NOT QUALIFY — fails Test 2 (negative RS):** XLV -0.72% Thu print despite VIX regime >20; failed Wed +1.69% pre-mkt bid did not confirm multi-session RS; defensive-rotation regime unconfirmed (XLP flat today, XLV down).
+
+**#6 — XLP (Staples SPDR) long — defensive bid**
+- **DOES NOT QUALIFY — fails Test 2 (regime status):** +0.03% Thu flat print; defensive-rotation regime previously falsified ("DEAD" per prior entries); Wed +1.27% pre-mkt bid did not confirm multi-session RS reversal; needs 2+ session RS lead above $92.80 recent high to re-qualify.
+
+**#7 — XLB (Materials SPDR) long — commodity bounce**
+- **DOES NOT QUALIFY — fails Test 2 (DXY headwind):** +1.24% Thu print isolated; DXY 21-month-peak beast-mode is XLB-NEGATIVE (USD-strength deflates commodity-priced goods); no multi-session RS confirmation; crude sub-$90 Day 26 drags energy-sensitive materials cohort.
+
+**#8 — Any single-stock FRESH candidate**
+- **DOES NOT QUALIFY — fails Test 2 + Test 3:** Pre-NFP D-day binary + Friday close typical premium decay = no single-stock FRESH candidate with sector-confirmed momentum + definable stop pre-print. Strategy favors sector ETFs for broad-exposure plays.
+
+**Summary:** 0/8 ideas qualify. All fail with SPECIFIC NAMED test per CLAUDE.md Decision Rule.
+
+**RESOLVE-NOW check applied:** All failures are structural pre-print — R:R math vs resistance (XLK/XLI/XLF), standing sector blocks (XLE crude sub-$90 Day 26 / semi post-Huang needs multi-session RS confirmation), confirmed negative RS (XLV), confirmed falsified regime (XLP "DEAD"), confirmed macro headwind (XLB DXY-strength). No checkable facts deferable to later session resolution.
+
+**NOT a flat-session violation** — every screened idea has specific failed test; Wk-26 FRESH 0/3 intact; last-session window (Fri 12/04) concludes Wk-26 budget without qualifying setup.
+
+**NFP D-day macro rule:** Per CLAUDE.md "macro events are SIZING inputs, not blockers — A qualifying setup on an event day is taken at HALF size." Today's NFP is HALF-SIZE enabling, not auto-skip; moot since no qualifying idea anyway.
+
+### Risk Factors — Friday 12/04 (NFP D-DAY)
+1. **NFP 08:30 ET print binary** — hot (>120K) pumps dollar + hike-pivot + XLF NIM-steepen supportive BUT risk-off headwind; soft (<60K) reverses dollar rally, growth-scare, XLF NIM re-impairment
+2. **VIX 20.12 regime** — 2nd session above 20; NFP shock = blow-off risk (VIX 22-25 print possible), otherwise mean-revert sub-20 Mon posture
+3. **Dollar 21-month peak** — DXY beast-mode continues; industrials/materials/energy-exporter overseas-rev translation drag; XLK NVDA/AVGO China-exposure sensitivity
+4. **Post-Huang digest** — Thu testimony passed without shock headline; chip-complex re-eligible IF NFP-reaction + midday RS multi-session confirms (not Fri — multi-session = 2+ trading days)
+5. **OpenAI revenue print drag** — chip stocks fall pre-open (per StockTitan 2026-12-04 headline); XLK gap-down likely vs Thu close $167.09
+6. **FOMC Dec 9 T-5** — rate decision + dot-plot update window; XLF NIM direct exposure; CPI Dec 10 T-6 immediately follows
+7. **XLF trim trigger $55.90 proximity** — Thu close $57.21 = +2.34% above; NFP-reaction gap below $55.90 = 4th playbook activation
+8. **Crude sub-$90 Day 26** — persistent XLE block; WTI $82.16 Thu continues weakness
+9. **Weekly review Fri PM window opens** — Wk-26 recap due; 6-week backlog + scheduler-anomaly compound-item escalation plan
+
+### Sector Posture (Wk-26 Day 5 pre-open)
+- **Owned:** XLF 10.61% mv (financials — bank-bid/NIM thesis, carry; trim trigger +2.34% above after Thu PM reclaim)
+- **5 structural slots open** / 89.39% cash / Wk-26 FRESH 0/3 available (**1-session window = Fri 12/04 — final day**)
+- **Blocked (8):** Direct energy (crude sub-$90 Day 26), semi/chip (post-Huang needs multi-session RS confirm + NQ -1.59% pre-mkt fade + OpenAI drag), defense (reg-overhang), duration-sensitive defensives (FOMC Dec 9 T-5), gold miners, XLP defensive-rotation DEAD (needs 2+ session RS lead above $92.80 to re-qualify), XLB DXY-headwind + no multi-session RS, XLV negative RS (single-session recovery not confirmed multi-session lead)
+- **Momentum-emerging (unconfirmed):** XLK (single-session Thu recovery + NQ -1.59% pre-mkt fade cancels), XLI (2-session green but Test 4 R:R blocks, DXY-thesis inversion)
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine)
+- **No FRESH buy instructions today.** No qualifying setup Fri 12/04.
+- **Market-open routine Fri 09:30 ET (NFP already printed 08:30 ET):**
+  - **XLF gap-monitoring:** If open < $55.90 (trim trigger breach) → 4th playbook activate: trim 90 sh back to baseline (sell 1 leg, cancel its GTC); log decision to TRADE-LOG + notify ClickUp.
+  - If open gap < $54.036 (requires -5.55% gap from Thu close) → GTC server-side trailing stops fire automatically; routine confirms fills + updates TRADE-LOG.
+  - If open in $55.90-$60.04 range → NO ACTION; carry existing GTC state; log quote + gap %.
+  - If gap-up above $60.04 HWM → trailing stops auto-ratchet server-side; no manual action; log new HWM.
+- **Midday routine ~11:10 ET:** NFP tape read + post-reaction sector print; if NFP is CLEAN (no shock) + XLK reclaims $168.50 Thu-high basis + VIX sub-20 reclaim = RESOLVE-NOW trigger for Test 1 (post-Huang + post-NFP re-evaluation at HALF-SIZE given macro-event-day); but single-session recovery alone insufficient for multi-session RS (Test 2 still binding).
+- **EOD routine ~16:00 ET close:** position management + Wk-26 Day 5 EOD tally + Fri weekly review setup; verify any tighten triggers (XLF +15% first-tighten threshold ~$64.45; current $57.21 far below).
+- **Weekly Review Fri PM window:** Wk-26 full recap due (0/3 FRESH used, routine-miss escalation, 32-anomaly rolling tally, remediation plan for market-open scheduler + pre-mkt timing drift).
+
+### Scheduler Health
+- **Pre-mkt research 06:00 ET Fri:** FIRED at **07:44 UTC** (02:44 ET — this entry fires in ET UTC-5 = **02:44 ET**, which is ~3h16m BEFORE 06:00 ET target). **Wait — 07:44 UTC / UTC-5 = 02:44 ET; UTC-4 (DST) not applicable in December = Standard Time = UTC-5 = 02:44 ET.** This is EARLIER than target, not later; prior entries noted LATE but this one appears early per UTC conversion. Possible scheduler regression to early-fire pattern; verify in EOD scheduler audit.
+- **Wk-26 pre-mkt tally: Mon ✗ / Tue ✓ / Wed ✓ / Thu ✓ late / Fri ✓ (this entry, timing unusual) = 4/5 days persisted.**
+- **Rolling 3-wk anomaly tally:** carries at **32** from Thu EOD; this session's pre-mkt timing-anomaly (early fire) adds potential +1 for a provisional rolling tally of **33** pending EOD confirmation. HIGH severity carry; **Fri 12/04 weekly review compound item requiring remediation plan** — market-open skip 6-consecutive-session + pre-mkt timing drift (late-pattern + now possibly early-pattern) + EOD pre-close firing Thu + weekly-review backlog.
+- **Weekly review backlog:** Wk-16/17/18/22/23/24 (6 weeks pending) + Wk-25 (completed) + **Wk-26 OPEN TODAY — Fri PM window**.
+- Data integrity: Alpaca account + positions + orders + market context + news (4 queries) all fetched cleanly; no exits 3/4 (no WebSearch fallback needed); balance_asof 2026-12-03 confirms Thu as last settle.
+
+### Fri 12/04 (Wk-26 Day 5) — Action Plan
+**Primary action: NONE — HOLD XLF full 180 sh, NO FRESH entries**
+- XLF GTC trail 10% $54.036 both legs active (24 TD stable); +5.88% buffer above 3% min; sole exit mechanism
+- NFP 08:30 ET D-day — monitor print + market open gap behavior
+- Market-open 09:30 ET: XLF gap monitoring per runtime conditions above (no FRESH buy-list)
+- Midday 11:10 ET: re-screen if NFP clean + XLK reclaims $168.50 + VIX sub-20 (but multi-session RS still blocking even then)
+- EOD 16:00 ET: Wk-26 Day 5 EOD + weekly review setup
+- Weekly Review Fri PM window: full Wk-26 recap + 32-anomaly rolling tally + remediation plan
