@@ -6845,3 +6845,46 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - Monitor GTC trail buffer (4.78% midday — above 3% min with Thu→Fri recovery)
 - NFP tape continuation into PM: any late-day shock-reversal = thesis re-check trigger
 - Wk-26 Weekly Review due Fri PM — 0/3 FRESH used, routine-miss escalation (32+ anomalies rolling), 6-consecutive market-open skip remediation plan, 6-week weekly-review backlog
+
+### Dec 06 — EOD Snapshot (Wk-26 close / Sunday weekend run — fired Sun 12/06 / markets closed since Fri 12/04 16:00 ET close / Fri EOD routine DID NOT fire — this run covers Fri close + weekend carry / XLF sole position +0.723% unrl / NO TRADES Fri or weekend)
+**Portfolio:** $96,881.01 | **Cash:** $86,720.01 (89.51%) | **P&L since Thu 12/03 EOD (span: Thu pre-close 14:52 ET → Fri 12/04 close + weekend / ~1.5 sessions):** -$11.70 (-0.012%) | **Phase P&L:** -$3,118.99 (-3.119%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $56.45 | 0.00% (wknd) | +$72.90 (+0.723%) | $54.036 (both legs, hwm $60.04) |
+
+**Notes:** Wk-26 close / weekend run (fired Sun 12/06 — covers Fri 12/04 close since no Fri EOD routine persisted). Alpaca `balance_asof 2026-12-04` = equity $96,881.01 = last_equity (weekend carry, Fri close settle). XLF 180 sh closed Fri $56.45 (lastday_price = current_price, Sunday no-change), -0.52% intraday fade from Fri midday $56.75 reading; unrl +$72.90 (+0.723%). **P&L baseline spans a gap** — Thu 12/03 EOD snapshot $96,892.71 was fired at 14:52 ET pre-close (not true close), and Fri 12/04 EOD routine never fired, so this change (-$11.70 / -0.012%) covers Thu pre-close → Fri close + weekend (~1.5 trading sessions), NOT a single day. Phase P&L -$3,118.99 (-3.119%) extends drawdown marginally. Deployment 10.49% mv ($10,161 XLF / $96,881.01). Cash 89.51% ($86,720.01 unchanged — 0 Fri trades, 0 weekend trades). **1 position / 5 slots open / Wk-26 FRESH budget CLOSED at 0/3 used.**
+
+**GTC TRAIL BUFFER — COMPRESSED NEAR 4%:** Stop $54.036 vs Fri close $56.45 = **-$2.414 / -4.28% buffer** (vs Thu pre-close 4.39% = -11bps session compression on Fri fade from midday $56.75; vs Fri midday 4.78% = -50bps PM fade). Above 3% min comfortably. Server-side 10% trail only fires on intraday break below $54.036 (requires -4.3% further drop from Fri close). HWM $60.04 unchanged. Both GTC legs `updated_at` 2026-11-05 14:30:12 UTC stable (**24 trading days** — Fri was Day 24 since Nov 05 ratchet; longest-stable-stretch of phase). Cut-loser cushion $56.45 vs $52.122 flag = **+8.31%** (compressed from Thu +8.43% on Fri fade; still well clear of -7% cut threshold). Tighten-trail NONE (XLF +0.723% unrl << +15% first-tighten threshold).
+
+**$55.90 TRIM TRIGGER status — HOLDING ABOVE BUT TIGHT:** Fri close $56.45 vs $55.90 = **+0.98% above trigger** (vs Thu pre-close +1.10% = -12bps Fri fade; vs Fri midday +1.52% = -54bps PM fade). Tightest close-basis margin of 10-session reclaim streak. Reclaim streak intact (Wed 11/25 PM through Fri 12/04 close). **Watch Mon 12/07 open** — any gap below $55.90 = 4th playbook activation trigger; current margin sub-1% = fragile.
+
+**Thesis check — INTACT:** XLF Fri action (close $56.45) matches constructive post-NFP tape (no shock-adverse print to financials); bank-bid/NIM-steepen thesis unchanged entering Dec-9 Fed-decision T-2 window. Position behaves as expected; buffers compressed but adequate.
+
+**Sector posture (Wk-26 close):** 1 financials ETF (XLF 10.49% mv — compressed vs Thu pre-close 10.50%). 8 sectors remained blocked through Wk-26 close: Direct energy (crude sub-$90 Day 26+), semi/chip (Huang Senate ambiguous / Fed-decision T-2), defense (reg-overhang), duration-sensitive defensives (Fed-hike-pivot Dec 9 T-2), gold miners, XLP defensive-rotation DEAD, XLB DXY-headwind, XLV negative RS. **Wk-26 FRESH 0/3 used — budget LAPSED** (window closed Fri 12/04 close). Wk-27 Mon 12/07 opens fresh budget 0/3.
+
+**Trades today (Sun 12/06):** NONE (market closed). **Trades Fri 12/04:** NONE (0 FRESH entries, 0 exits, 0 cuts, 0 tightens, 0 trims, 0 cancels — confirmed by cost_basis / qty unchanged / 0 fill activity in orders). All orders in server-side GTC state unchanged.
+
+**Wk-26 final tally:** **0/3 FRESH slot-consuming trades used.** Mon 11/30 ✓ / Tue 12/01 ✓ / Wed 12/02 ✓ / Thu 12/03 ✓ / Fri 12/04 ✓ — 5/5 sessions flat. Second consecutive 0/3 FRESH week (Wk-25 0/3 + Wk-26 0/3).
+
+**Post-close order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 24 trading days stable through Fri close):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Scheduler health — Wk-26 close (through Sun 12/06):**
+- **Fri 12/04 pre-mkt status UNKNOWN** — no 2026-12-04 pre-mkt entry verified in this run (would need RESEARCH-LOG tail; Fri midday snapshot references pre-mkt output so likely ran).
+- **Fri 12/04 market-open UNKNOWN** — pattern carry-in was 6-consecutive skip through Thu; Fri status not verified this run.
+- **Fri 12/04 midday fired on-time** 11:10 ET = healthy.
+- **Fri 12/04 EOD DID NOT fire** — 7th-consecutive EOD-routine issue (Thu pre-close + Fri complete miss); this Sun 12/06 run back-fills Fri close.
+- **Weekly Review Fri 12/04 PM status UNKNOWN** — would be compound item 6-week backlog + routine-miss escalation; not verified this run.
+- **Rolling 3-wk anomaly tally advances** (Thu EOD 32 + Fri EOD miss = 33+; pre-mkt/market-open/weekly-review Fri unverified). **HIGH severity carry** continues.
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-12-04` = Fri close settle. No weekend trading activity.
+
+**Mon 12/07 (Wk-27 Day 1) carry:**
+1. **Pre-mkt research 06:00 ET** — Fed-decision Dec 9 T-2 pre-positioning; NFP recap; VIX/USD/crude overnight reset; RESEARCH-LOG + TRADE-LOG tail.
+2. **XLF open monitoring** — Fri close $56.45; Mon gap below $55.90 = trim trigger breach (4th playbook activate); below $54.036 = GTC fires (requires -4.3% gap).
+3. **GTC TRAIL BUFFER** — current 4.28%; above 3% min but compressed; Mon = Day 25 since Nov 05 ratchet.
+4. **Wk-27 FRESH budget opens 0/3** — qualifying-setup gates (Decision Rule 4-test checklist); first FRESH entry opportunity Mon pre-mkt.
+5. **Fed decision Dec 9 (T-2 Mon / T-1 Tue / event Wed)** — sizing input per Decision Rule (NOT a block); any qualifying setup Mon/Tue → HALF size with stop set.
+6. **Routine-miss remediation** — 7+ sessions of compound anomaly; weekly-review backlog + scheduler escalation outstanding.
+7. **Phase posture** — -3.119% drawdown entering Wk-27; direction set by Fed-decision tape midweek.
