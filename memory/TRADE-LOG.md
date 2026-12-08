@@ -6931,3 +6931,46 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 5. **Fed decision Dec 9 (T-1 Tue / event Wed)** — sizing input per Decision Rule (NOT a block); Tue qualifying setup → HALF size with stop set.
 6. **Routine-miss remediation** — compound EOD/market-open/midday anomaly carry; weekly-review backlog outstanding.
 7. **Phase posture** — -3.152% drawdown entering Fed-decision week; direction set by Wed 12/09 FOMC tape.
+
+### Dec 08 — Midday Snapshot (Wk-27 Day 2, Tuesday — FOMC Day 1 of 2 / rate-decision T-1 / CPI T-2 / AVGO T-2 / fired 11:10 ET on-time / XLF sole position -0.285% unrl / **$55.90 TRIM TRIGGER BROKEN intraday — 12-session reclaim streak ENDS on intraday print** / NO TRADES)
+**Portfolio:** $96,784.71 | **Cash:** $86,720.01 (89.60%) | **Day P&L (Mon 12/07 settle last_equity $96,845.01 → Tue 11:10 ET):** -$60.30 (-0.062%) | **Phase P&L:** -$3,215.29 (-3.215%)
+
+| Ticker | Shares | Entry | Current | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $55.885 | -0.649% | -$28.80 (-0.285%) | $54.036 (both legs, hwm $60.04) |
+
+**Rule checks (all clean — NO ACTION):**
+- **STEP 3 cut losers:** XLF unrl -0.285% >> -7% threshold → no cut. Cushion $55.885 vs $52.122 flag = **+7.22%** (compressed from Mon pre-close +7.95% on Tue fade; still well clear of cut threshold).
+- **STEP 4 tighten winners:** XLF unrl -0.285% (negative) << +15% first-tighten → no tighten. Both GTC legs stay at trail 10% $54.036.
+- **STEP 5 thesis check:** XLF thesis INTACT. Tue -0.649% day chg matches FOMC T-1 pre-event de-risking tape (ES +0.4% pre-open faded post-open; XLF behaves as beta-1 to broad-tape pre-FOMC fade); bank-bid/NIM-steepen theme unchanged by Fed-week positioning; no XLF-specific negative catalyst; no sector-rolling signal. Not a thesis break.
+- **STEP 6 intraday research:** NOT triggered — XLF -0.649% day chg matches FOMC T-1 de-risking regime; no sharp unexplained move. No dedicated news pull needed.
+- **STEP 7 notification:** SKIPPED per spec (no action taken).
+
+**GTC TRAIL BUFFER — TIGHTEST PRINT OF PHASE / 3.31% / APPROACHING 3% MIN ALERT:** Stop $54.036 vs $55.885 = **-$1.849 / -3.31% buffer** (vs Mon pre-close 3.96% = -65bps session compression on Tue fade; **TIGHTEST print of phase** — prior tightest was Mon pre-close 3.96%). Above 3% min threshold but **any further -0.31% drop = 3% minimum alert.** Server-side 10% trail only fires on intraday break below $54.036 (requires -3.3% further drop from current). HWM $60.04 unchanged. Both GTC legs `updated_at` 2026-11-05 14:30:12 UTC stable (**26 trading days** — Tue is Day 26 since Nov 05 ratchet; longest-stable-stretch of phase extends).
+
+**$55.90 TRIM TRIGGER status — BROKEN INTRADAY (12-session reclaim streak ENDS on intraday print):** Tue 11:10 ET $55.885 vs $55.90 = **-$0.015 / -0.027% BELOW trigger** (first sub-$55.90 print since 11/25 PM reclaim — **12-session reclaim streak ENDS on intraday basis**). Pre-mkt runtime rule was OPEN-basis ("If open < $55.90 → 4th playbook activate"); Tue opened near Mon close $56.25 (NOT gap-down below $55.90) and faded intraday. **Per pre-mkt spec, open-gap trim NOT triggered.** Intraday-basis break is monitoring flag only, not mandated routine action. Watch Tue close — **if close < $55.90, new close-basis trigger for 4th playbook re-evaluation** at EOD routine; close-basis break is the structural shift (intraday wicks common in risk-off tape, close-basis break = durable loss of $55.90 support).
+
+**Sector posture (Wk-27 Day 2 midday — unchanged carry):** 1 financials ETF (XLF 10.40% mv — $10,064.70 / $96,784.71 equity). 8 sectors blocked per Tue pre-mkt: Direct energy (crude sub-$90 Day 28), semi/chip (AVGO Thu T-2 event-dependent + XLK 2-session negative RS confirmed), defense (reg-overhang), duration-sensitive defensives XLU (Fed T-1 structural block), gold miners, XLB DXY-headwind + Mon reversal, XLI 2-session negative RS, XLK 2-session confirmed negative RS. Tue pre-mkt screened 10 ideas → 0/10 qualify (all fail specific tests per Decision Rule). 5 structural slots open / Wk-27 FRESH 0/3 available / 3-session window remains (Wed FOMC D-day HALF-SIZE gate / Thu CPI + AVGO / Fri).
+
+**Trades today midday:** NONE. 0 cuts, 0 tightens, 0 thesis closes, 0 trims, 0 FRESH entries, 0 cancels. STEP 7 notification skipped (no action taken).
+
+**Wk-27 running count (Tue midday):** **0/3 FRESH slot-consuming trades used.** Mon 12/07 ✓ / Tue 12/08 Day 2 session active.
+
+**Post-midday order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 26 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Scheduler health — Tue 12/08 midday Wk-27 Day 2:**
+- **Pre-mkt research Tue DID fire + persist** — 2026-12-08 entry present in RESEARCH-LOG; timing not verified this run (entry references pre-mkt output so ran).
+- **Market-open routine Tue status UNKNOWN** — no 2026-12-08 market-open entry observed in TRADE-LOG tail. **If true skip, this is 8th-consecutive market-open anomaly** (Wk-25 Mon/Tue/Wed + Wk-26 Mon/Tue/Wed/Thu/Fri? + Wk-27 Mon/Tue). Structural scheduler failure continues.
+- **Midday routine Tue fired on-time** 11:10 ET (Alpaca clock 2026-12-08T11:10:49 ET; <1min drift from 11:10 ET target) = healthy.
+- **Rolling 3-wk anomaly tally extends** — HIGH severity carry continues; weekly-review backlog outstanding.
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-12-07` reflects Mon as last settle. Account `last_equity` $96,845.01 matches pre-mkt reconciliation.
+
+**Immediate carry-in to EOD routine (~16:00 ET close):**
+- **$55.90 close-basis check** — if XLF closes below $55.90 = new close-basis trigger for 4th playbook trim re-evaluation; close above $55.90 = intraday wick only, reclaim streak holds on close-basis.
+- **GTC TRAIL BUFFER monitoring** — current 3.31% (tightest of phase); any further -0.31% drop = 3% minimum alert; EOD close level sets Wed FOMC D-day gap-risk floor.
+- **FOMC Day 1 of 2 — no decision today** — Tue PM positioning continues; any leak/rumor = binary vol event.
+- **VIX trajectory** — 22.17 pre-open 4th session >20; close above 23 = elevated vol continuation into FOMC Wed; sub-22 = compression into decision.
+- **Wk-27 FRESH 0/3 used** — 3-session window remains (Wed FOMC HALF-SIZE / Thu CPI + AVGO / Fri); any midday-to-EOD regime shift (tech-recovery day-2 OR defensive-rotation re-activate) = re-screen trigger.
+- **Routine-miss remediation** — compound market-open skip pattern now likely 8-consecutive-session; weekly-review backlog outstanding; Fri 12/11 weekly review compound item.
