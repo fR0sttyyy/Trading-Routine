@@ -13648,3 +13648,163 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - Midday 11:10 ET: re-screen tech-recovery + defensive-rotation 2nd-session attempts + Fed T-1 positioning
 - EOD 16:00 ET: Wk-27 Day 2 EOD + FOMC T-1 close posture
 - Wk-27 FRESH 0/3 — 3-session window remains (Wed FOMC D-day = HALF-SIZE gate / Thu CPI + AVGO / Fri)
+
+## 2026-12-09 — Pre-Market Research (Wed, Wk-27 Day 3 — FOMC D-DAY / rate decision + dot-plot 14:00 ET / CPI T-1 / AVGO+ADBE earnings today)
+
+### Account Snapshot (balance_asof 2026-12-08 — Tue as last settle)
+- **Equity:** $96,859.41 | **Last equity:** $96,866.61 | **Pre-mkt day Δ:** -$7.20 (-0.007%)
+- **Cash:** $86,720.01 (89.53%) | **Buying power:** $375,270.36 | **Non-marginable BP:** $91,789.71 | **SMA:** $96,845.01
+- **Position mv:** $10,139.40 (10.47% deployed) | **Daytrade count:** 0 (PDT 0/3)
+- **Phase P&L:** -$3,140.59 (-3.141%) — remains below -3% threshold entering Fed D-DAY
+- Open orders: 2 GTC trailing-stop legs on XLF (both trail 10% @ $54.036, hwm $60.04) — **27 trading days stable since Nov 05 ratchet** (Wed is Day 27)
+
+### Market Context (Tue 12/08 close basis; pre-open Wed 12/09)
+| Instrument | Level | Δ |
+| - | - | - |
+| S&P 500 cash | 7257.08 | **+0.48%** (tentative bounce Day 1) |
+| Nasdaq cash | 24026.11 | **+0.84%** (tech-led rebound; still -4.60% vs Thu close) |
+| Dow cash | 50738.80 | +0.63% |
+| **VIX** | **22.64** | **+3.71%** (5th session >20; re-expanded from Tue bounce low 22.17) |
+| **ES futures** | **7222.50** | **-0.54%** (pre-FOMC fade) |
+| **NQ futures** | **26469.25** | **-0.91%** (tech give-back pre-decision) |
+| WTI crude | 82.37 | +0.10% (**sub-$90 Day 29**) |
+| Brent crude | 88.37 | +0.03% |
+| XLE | 62.66 | +0.27% |
+| XLB | 51.13 | **-1.14%** (DXY-headwind compounds) |
+| XLI | 166.77 | -0.08% (flat; growth-scare drag persists) |
+| XLK | 159.55 | **+1.48%** (single-session bounce after Fri+Mon -5.90% waterfall) |
+| XLV | 185.10 | -0.13% (defensive bid did NOT extend 2-session — Fri +1.57% / Mon -0.02% / Tue -0.13%) |
+| XLP | 91.98 | **-0.51%** (continued fade; below $92.80 trigger 3rd consecutive session) |
+| XLF | 56.37 | +0.21% (RS +27bps lag vs SPY — 3-session RS divergence: Fri +120 / Mon +67 / Tue -27) |
+
+**Regime read — FOMC D-DAY / TENTATIVE BOUNCE FADES INTO FUTURES:** Tue = 1-session relief bounce after 2-day post-NFP waterfall; tech-led (XLK +1.48%) but materials/industrials remained broken (XLB -1.14%). Defensive rotation FULLY FAILED: XLV/XLP both red Tue = Fri bid was 1-session anomaly, no multi-session confirm. XLF relative-strength trailing off vs SPY (first negative-RS session of post-NFP phase at -27bps). VIX re-expanded +3.71% from Tue intraday low 22.17 → close 22.64 = **5th consecutive session above 20**; pre-FOMC vol-bid reasserting. ES/NQ futures -0.54%/-0.91% Wed pre-open = **fade ahead of 14:00 ET decision**. Macro ladder: **FOMC rate-decision + 2027 dot-plot 14:00 ET TODAY / Powell presser 14:30 ET** | **AVGO + ADBE earnings TODAY** (per EarningsWhispers Dec 9 calendar: AVGO + ADBE in 10 BMO/AMC combined names; AVGO AI-infra bellwether) | CPI Nov Thu 12/10 08:30 ET | PPI Mon 12/15. Blackout through Dec 10 = Powell presser 14:30 ET is sole Fed-voice window.
+
+**Fed positioning per sources:** OANDA/MarketsToday Dec 9 playbook frames decision as "25 bps hike to 4.00%–4.25% range" with "2027 dot-plot focus" — but post-NFP -6K shock = market pricing dovish-pivot pressure; either path is binary vol trigger. Dot-plot 2027 median shift = decisive trend-setter per sources.
+
+### Catalysts & Events (Wed 12/09)
+- **FOMC rate decision 14:00 ET** — rate decision + SEP + 2027 dot-plot update; blackout = Powell presser 14:30 ET sole Fed-voice
+- **AVGO earnings today** (per EarningsWhispers Dec 9 calendar — bundled Tue-AMC/Wed-BMO window) — AI-infra bellwether; XLK beta tell
+- **ADBE earnings today** (same calendar bundle) — software complex read
+- **8 other BMO names Dec 9:** SPWH, JACK, MTN, OXM, ASYS, CULP, DAKT, DLHC — none sector-rolling size
+- **NVDA delayed filings** — AI-sentiment overhang carries
+- **TSLA/SpaceX merger break** — single-name XLK drag carries from Mon
+- **23-hr US trading session** — infrastructure carry from Mon
+- **CPI Nov Thu 12/10 08:30 ET T-1** — immediately after Fed decision + AVGO/ADBE prints = whipsaw sequencing
+
+### XLF (sole position) Quote Check
+- Post-close quote stale (Tue 21:00 UTC; ap 0 / bp 54.64 = closing cross normal post-session)
+- Position API current_price $56.33 = Wed pre-mkt indication (-0.071% day chg vs Tue close $56.37)
+- **Buffer math (Wed pre-open basis $56.33):**
+  - vs GTC $54.036 = **+$2.294 / +4.25% buffer** (above 3% min; compression continues from Fri 4.99% → Tue 4.38% → Wed 4.25%)
+  - vs $55.90 trim trigger = **+$0.43 / +0.77% above** (13-session reclaim streak intact; TIGHTEST margin of phase, 0.77% vs Tue 0.89% vs Mon 1.48%)
+  - vs $52.122 cut flag = **+$4.208 / +8.07%** cushion (well clear of -7% threshold)
+  - Unrl: 180 sh @ $56.045 → $56.33 = **+$51.30 (+0.51%)**
+- **Gap scenarios Wed 09:30 ET:**
+  - Gap below $55.90 = **4th playbook trim trigger ACTIVATES** (sell 90 sh, cancel 1 GTC leg) — requires gap > -0.76%
+  - Gap below $54.036 = **GTC fires** (requires gap > -4.07% from indication)
+  - Gap above $60.04 = HWM ratchet (requires gap > +6.58%)
+- Thesis bank-bid/NIM-steepen: 3-session RS drift Fri +120bps → Mon +67bps → Tue -27bps = **thesis softening into Fed decision**. Rate-cut-pivot direction (if Fed delivers) = NIM-steepen compression; rate-hike surprise = DXY re-strengthen + duration-sell = bank-positive. Fed 14:00 ET decision binary tell.
+
+### Trade Ideas Screened (Wed 12/09 — each tagged per CLAUDE.md Decision Rule)
+
+**#1 — XLV (Healthcare SPDR) long — defensive rotation DEAD**
+- Catalyst: Fri +1.57% / Mon -0.02% / Tue -0.13% = **defensive bid was 1-session only**; failed to extend 2+ sessions
+- Entry: $185.50 limit | Stop: $172 (-7.3%) | Target: $200 (+7.8%) = R:R **1.07:1**
+- **DOES NOT QUALIFY — fails Test 2 (3-session confirmed no multi-session RS; defensive rotation theme DEAD).** Also Test 4 (R:R 1.07:1 < 2:1).
+
+**#2 — XLP (Staples SPDR) long — defensive rotation DEAD**
+- Catalyst: Fri +1.00% / Mon -0.18% / Tue -0.51% = **continuous fade 3 sessions**; close $91.98 well below $92.80 re-qualify trigger
+- **DOES NOT QUALIFY — fails Test 2 (regime DEAD; 3-session confirmed fade; below trigger 3rd consecutive).** Also Test 4 (R:R < 2:1).
+
+**#3 — XLK (Tech SPDR) long — Tue bounce + AVGO event today**
+- Catalyst: Tue +1.48% single-session bounce after Fri+Mon cumulative -5.90%; AVGO earnings TODAY = binary event-risk
+- Entry: $160 limit | Stop: $147 (-8.1%) | Target: $175 (+9.4%) = R:R **1.16:1**
+- Sector momentum: 1-session bounce is NOT multi-session RS confirm after 2-session confirmed negative RS; AVGO earnings today = binary pre-print event-risk; **FOMC today = macro binary layered on same session**
+- **DOES NOT QUALIFY — fails Test 2 (1-session bounce ≠ multi-session RS; AVGO+FOMC double binary same session).** Also Test 4 (R:R 1.16:1 < 2:1).
+
+**#4 — XLE (Energy SPDR) long — crude bounce**
+- WTI $82.37 +0.10%; **sub-$90 Day 29** structural block
+- **DOES NOT QUALIFY — fails Test 2 (direct-energy block Day 29).**
+
+**#5 — XLI (Industrials SPDR) long**
+- Fri -0.96% / Mon -2.19% / Tue -0.08% = 3-session negative/flat drift; DXY-headwind persists
+- **DOES NOT QUALIFY — fails Test 2 (3-session no RS lead; DXY/growth-scare adverse).** Also Test 4 (R:R capped by 52-wk high $177).
+
+**#6 — XLB (Materials SPDR) long**
+- Fri +0.75% / Mon -1.65% / Tue -1.14% = **3-session confirmed negative RS** post-Fri; DXY-strength persists
+- **DOES NOT QUALIFY — fails Test 2 (3-session confirmed negative RS; DXY-headwind structural).**
+
+**#7 — XLU (Utilities) long — dovish-pivot duration play**
+- Catalyst: Rate-cut-pivot direction theoretical duration bid
+- **DOES NOT QUALIFY — fails Test 2 (duration-sensitive defensives blocked on FOMC D-DAY; binary pre-decision; cannot take duration exposure into 14:00 ET).**
+
+**#8 — XLF ADD (scale existing position)**
+- **DOES NOT QUALIFY — fails Test 1 (not FRESH slot-consuming; already 10.47% mv / half of 20% max).** Also Test 2 (RS softening 3-session Fri→Tue; thesis compression into Fed decision).
+
+**#9 — AVGO/ADBE pre-earnings long**
+- Both report TODAY — binary event-risk; FOMC decision same session = double binary
+- **DOES NOT QUALIFY — fails Test 1 (earnings-plays prohibited per strategy; binary event-risk).** Also strategy excludes earnings gambles.
+
+**#10 — Defensive single-stocks (KO/PG/WMT/COST/JNJ/UNH/LLY)**
+- Sector defensive theme DEAD per 3-session confirmed XLV/XLP fade
+- **DOES NOT QUALIFY — fails Test 2 (sector defensive rotation 3-session failed; no RS backing).**
+
+**#11 — NVDA/TSLA oversold bounce**
+- Catalysts remain NEGATIVE (delayed filings, SpaceX merger break)
+- **DOES NOT QUALIFY — fails Test 1 (no bullish catalyst).** Also Test 2 (negative RS sector + single-name).
+
+**Summary:** 0/11 ideas qualify. All fail with SPECIFIC NAMED test per CLAUDE.md Decision Rule.
+
+**RESOLVE-NOW check applied:** All failures are structural pre-session — sector blocks (XLE Day 29, XLU FOMC D-DAY), confirmed 3-session negative/dead regime (XLV/XLP defensive-dead, XLB 3-session negative, XLI 3-session neg/flat drift, XLK 1-sess bounce ≠ multi-sess), binary event-risk prohibitions (AVGO/ADBE earnings same session), negative single-name catalysts (NVDA/TSLA). No checkable facts deferable to later-session resolution. AVGO/ADBE earnings is a same-session binary event-risk — not resolvable by waiting; trading earnings pre-print is prohibited per strategy.
+
+**NOT a flat-session violation** — every screened idea has specific failed test. Wk-27 FRESH 0/3 intact; 2-session window remains after today (Thu CPI/AVGO-aftermath / Fri). Per Decision Rule "macro events are SIZING inputs, not blockers" — FOMC D-DAY = HALF-SIZE enabling IF a qualifying setup emerges intraday post-decision; evaluated at market-open routine and especially midday post-14:00 ET. No pre-mkt qualifying setup to half-size.
+
+### Risk Factors — Wednesday 12/09 (FOMC D-DAY / CPI T-1 / AVGO+ADBE today)
+1. **FOMC rate-decision 14:00 ET + 2027 dot-plot** — binary vol trigger; sources frame as "25bp hike" vs market dovish-pivot pricing post-NFP → either path = large move
+2. **Powell presser 14:30 ET** — blackout-period sole Fed-voice; forward-guidance tone-shift = secondary binary
+3. **AVGO earnings today** — AI-infra bellwether; XLK beta driver; layered on FOMC = double-binary
+4. **ADBE earnings today** — software complex tell
+5. **CPI Nov Thu 12/10 08:30 ET T-1** — 18 hours after Fed decision; sequencing risk whipsaw
+6. **VIX 22.64 5th session >20** — re-expanded from Tue bounce low; pre-decision vol-bid
+7. **Futures fade pre-open ES -0.54% / NQ -0.91%** — risk-off positioning into decision
+8. **XLF trim trigger $55.90 proximity** — Wed pre-open $56.33 = **+0.77% above (TIGHTEST of phase)**; any Wed gap-down > -0.76% = 4th playbook activation
+9. **XLF 3-session RS drift** (Fri+120 → Mon+67 → Tue-27bps) — thesis softening into Fed decision
+10. **Crude sub-$90 Day 29** — persistent XLE block
+11. **Defensive rotation theme DEAD** (3-session confirmed XLV/XLP failure) — no remaining emerging sector momentum after 5-consecutive-screen session
+12. **NVDA delayed filings + TSLA/SpaceX break** — single-name XLK drags carry
+13. **Phase P&L -3.141% below -3% threshold** — direction locked to Fed/CPI/AVGO outcome midweek
+
+### Sector Posture (Wk-27 Day 3 pre-open)
+- **Owned:** XLF 10.47% mv (financials — bank-bid 3-session RS drift Fri→Tue, thesis compression into rate-cut-pivot direction; trim trigger +0.77% above, TIGHTEST of phase)
+- **5 structural slots open** / 89.53% cash / **Wk-27 FRESH 0/3 available** (2-session window remains after today Wed; Wed itself = FOMC D-DAY)
+- **Blocked (8):** Direct energy (crude sub-$90 Day 29), semi/chip (AVGO today event-dependent + XLK negative RS carryover), defense (reg-overhang), duration-sensitive defensives XLU (FOMC D-DAY block), gold miners, XLB 3-session confirmed negative RS, XLI 3-session no-lead + DXY-headwind, XLK 1-session bounce + AVGO/FOMC double-binary
+- **Defensive rotation theme DEAD** — 3-session confirmed XLV/XLP failure; removed from emerging-momentum watch
+- **Re-qualify triggers (updated):** XLP needs close above $92.80 with 2+ session RS lead (currently 3-sess below); XLV needs reclaim $186 + 2nd session green (currently 3-sess no-extend); XLK needs post-AVGO beat + reclaim $168+ for sentiment reversal (Wed AMC/Thu AM binary)
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine)
+- **No FRESH buy instructions today.** No qualifying setup Wed 12/09 pre-FOMC.
+- **Market-open routine Wed 09:30 ET:**
+  - **XLF gap-monitoring (TIGHTEST session yet):** If open < $55.90 (trim trigger breach; requires only -0.76% gap) → 4th playbook activate: trim 90 sh back to baseline (sell 1 leg, cancel its GTC); log decision to TRADE-LOG + notify ClickUp.
+  - If open gap < $54.036 (requires -4.07% gap from indication) → GTC server-side trailing stops fire automatically; routine confirms fills + updates TRADE-LOG.
+  - If open in $55.90-$60.04 range → NO ACTION; carry existing GTC state; log quote + gap %.
+  - If gap-up above $60.04 HWM → trailing stops auto-ratchet server-side; no manual action; log new HWM.
+- **Midday routine ~11:10 ET (pre-FOMC):** Position check + XLF trim-trigger monitor; **no new entries pre-14:00 ET** regardless of sector tape; log pre-decision posture.
+- **Post-FOMC window (not a scheduled routine):** If a qualifying setup emerges post-14:30 presser with clear sector-direction read, EOD routine evaluates at HALF-SIZE gate.
+- **EOD routine ~16:00 ET close:** position management + Wk-27 Day 3 FOMC outcome + CPI T-1 posture + AVGO AMC pre-print setup.
+- **Monitor conditions:** FOMC decision + dot-plot shift direction, Powell presser tone, AVGO/ADBE prints, XLF RS vs KRE/BKX (bank-thesis Fed-outcome tell), VIX direction post-decision, 10Y yield reaction, DXY reaction, TSLA/NVDA single-name tape.
+
+### Scheduler Health
+- **Pre-mkt research 06:00 ET Wed:** THIS entry fire; verify UTC/ET timing in EOD scheduler audit.
+- **Tue 12/08 scheduler recap:** pre-mkt FIRED (prior entry present); midday status UNKNOWN (no Tue midday entry observed from quick tail); EOD status UNKNOWN (no Tue EOD entry observed); market-open Tue status UNKNOWN.
+- **Compound anomaly carry:** Fri 12/04 EOD miss + Mon 12/07 pre-close EOD + Tue 12/08 unknowns = **rolling 3-wk tally 35+**. HIGH severity carry continues.
+- **Weekly review backlog:** Wk-16/17/18/22/23/24 (6 weeks pending) + Wk-25 (completed) + Wk-26 (verification required) + Wk-27 (current).
+- Data integrity: Alpaca account + positions + orders + market context + news (4 queries) all fetched cleanly; no exits 3/4 (no WebSearch fallback needed); balance_asof 2026-12-08 confirms Tue as last settle.
+
+### Wed 12/09 (Wk-27 Day 3) — Action Plan
+**Primary action: NONE — HOLD XLF full 180 sh, NO FRESH entries pre-FOMC**
+- XLF GTC trail 10% $54.036 both legs active (27 TD stable Wed); +4.25% buffer above 3% min; sole exit mechanism
+- Market-open 09:30 ET: XLF gap monitoring per runtime conditions above (no FRESH buy-list; TIGHTEST $55.90 margin of phase at +0.77%)
+- Midday 11:10 ET: pre-FOMC position check only; no new entries allowed
+- **14:00 ET FOMC decision + 14:30 ET Powell presser** — scheduler is pre-mkt/midday/EOD only; no dedicated FOMC routine; EOD captures outcome
+- EOD 16:00 ET: Wk-27 Day 3 FOMC outcome + CPI T-1 posture + AVGO AMC pre-print setup
+- Wk-27 FRESH 0/3 — 2-session window remains after today (Thu CPI AM / AVGO aftermath / Fri)
