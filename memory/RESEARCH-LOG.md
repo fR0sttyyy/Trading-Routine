@@ -13808,3 +13808,26 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **14:00 ET FOMC decision + 14:30 ET Powell presser** — scheduler is pre-mkt/midday/EOD only; no dedicated FOMC routine; EOD captures outcome
 - EOD 16:00 ET: Wk-27 Day 3 FOMC outcome + CPI T-1 posture + AVGO AMC pre-print setup
 - Wk-27 FRESH 0/3 — 2-session window remains after today (Thu CPI AM / AVGO aftermath / Fri)
+
+---
+
+## 2026-12-09 — Midday Addendum (Wk-27 Day 3 / FOMC D-DAY T-2h50m pre-decision)
+
+**Snapshot 11:10 ET:** XLF $56.52 (+0.27% intraday, lastday $56.37); +0.85% unrealized position P&L ($85.50 on $10,088.10 cost); market_value $10,173.60. +1.11% buffer above trim trigger $55.90; +4.60% buffer above GTC stop $54.036 (hwm $60.04, 28 TD stable through midday).
+
+**Midday action: NONE** — matches pre-mkt instruction ("pre-FOMC position check only; no new entries allowed").
+- Not at -7% cut (plpc +0.85%)
+- Not at +15%/+20% tighten tiers
+- Above trim trigger $55.90 (no 4th-playbook activation)
+- Thesis INTACT (bank-bid pre-decision hold)
+- No FRESH entries allowed pre-14:00 ET per Decision Rule half-size gate deferral
+
+**Pre-decision tape read:** XLF +0.27% intraday vs pre-open ES/NQ fade suggests financials holding RS into decision; no thesis-break signal. Trim trigger margin compressed to +1.11% (vs +0.77% at pre-open indication) — still TIGHTEST of phase.
+
+**Order state (unchanged from pre-mkt):**
+- XLF 90 sh (original 8bd5213b): trail 10% $54.036 hwm $60.04 GTC — active
+- XLF 90 sh (ADD bbf96d5f): trail 10% $54.036 hwm $60.04 GTC — active
+
+**Scheduler health:** Midday 11:10 ET fired on-time = healthy.
+
+**Carry-forward to EOD 16:00 ET:** FOMC 14:00 outcome + dot-plot shift, Powell 14:30 presser tone, AVGO/ADBE AMC earnings setup, CPI Thu T-1 posture, Wk-27 Day 3 close assessment.
