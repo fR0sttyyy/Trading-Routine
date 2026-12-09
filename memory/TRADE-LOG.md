@@ -7016,3 +7016,45 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 5. **FOMC event Wed 14:00 ET** — binary vol event; sizing input per Decision Rule (NOT a block); any qualifying setup pre-decision → HALF size with stop set; post-decision tape sets Thu+ tone.
 6. **Routine-miss remediation** — compound 3-consecutive-pre-close-EOD + 8-consecutive-market-open-skip carry; Fri 12/11 weekly review compound item.
 7. **Phase posture** — -3.143% drawdown entering FOMC D-day; direction set by Wed 14:00 ET decision tape.
+
+### Dec 09 — Market-Open Snapshot (Wk-27 Day 3, Wednesday — FOMC D-DAY / routine fired 08:35 ET ~55min PRE-open / XLF sole position / NO TRADES)
+**Portfolio:** $96,872.01 | **Cash:** $86,720.01 (89.52%) | **Day P&L (Tue 12/08 settle last_equity $96,866.61 → Wed 08:35 ET):** +$5.40 (+0.006%) | **Phase P&L:** -$3,127.99 (-3.128%)
+
+| Ticker | Shares | Entry | Pre-open | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $56.40 | +0.053% | +$63.90 (+0.633%) | $54.036 (both legs, hwm $60.04) |
+
+**Routine fired PRE-open:** Alpaca clock `is_open=false`, `next_open=2026-12-09T09:30:00-05:00`. Routine fired at 08:35 ET = **55 minutes PRE-market-open**. Per MARKET GATE rule in routine spec ("is_open == false → do NOT place entries"), no entries allowed. Per pre-mkt research plan, 0/11 ideas qualified → NO FRESH buy instructions today anyway. Convergent no-op: both scheduler gate + planned buy-list support no-action.
+
+**Scheduler-health note (POSITIVE):** This entry **breaks the 8-consecutive-market-open-skip pattern** flagged in prior snapshots. Market-open routine Wed 12/09 DID fire + persist. Timing anomaly remains (55min early vs 09:30 ET target); routine fires on scheduler cadence pre-open rather than at-open. Gap-monitoring per pre-mkt runtime conditions ($55.90 trim trigger) cannot evaluate on OPEN basis since routine fires before open — monitoring deferred to midday 11:10 ET routine on close-basis of Wed open print.
+
+**Pre-open gap scenarios (XLF $56.40 pre-mkt indication):**
+- Pre-mkt $56.40 vs $55.90 trim trigger = **+$0.50 / +0.89% above** (13-session reclaim streak intact on pre-mkt basis; +12bps margin improvement vs Tue EOD +0.77%)
+- Pre-mkt $56.40 vs $54.036 GTC stop = **+$2.364 / +4.19% buffer** (above 3% min; comparable to Tue EOD 4.045%; 27 TD stable since Nov 05 ratchet)
+- Pre-mkt $56.40 vs $52.122 cut flag = **+$4.278 / +8.21%** cushion (well clear of -7% cut threshold)
+- Pre-mkt $56.40 vs $60.04 HWM = **-$3.64 / -6.06% below** (no HWM ratchet; requires +6.46% gap-up)
+- Trim trigger activation requires 09:30 ET open print < $55.90 = gap > -0.89% from pre-mkt indication (NOT -0.76% from Tue close — current pre-mkt margin is slightly wider)
+
+**Rule checks (all clean — NO ACTION):**
+- **STEP 3 cut losers:** XLF unrl +0.633% >> -7% threshold → no cut
+- **STEP 4 tighten winners:** XLF unrl +0.633% << +15% first-tighten threshold → no tighten; GTC stays at trail 10% $54.036
+- **STEP 5 thesis check:** XLF thesis INTACT. Pre-mkt +0.053% day chg consistent with FOMC D-DAY pre-decision positioning; bank-bid/NIM-steepen thesis compressed 3-session RS drift (Fri+120 → Mon+67 → Tue-27bps) but not broken; Fed 14:00 ET decision binary tell. Not a thesis break.
+- **STEP 6 intraday research:** NOT triggered — no sharp unexplained move
+- **STEP 7 notification:** SKIPPED per spec (no trade placed)
+- **FRESH buys:** NONE — 0/11 ideas qualify per Wed 12/09 pre-mkt research (all fail specific named tests per CLAUDE.md Decision Rule). RESOLVE-NOW check: all failures are structural pre-session (sector blocks, confirmed 3-session dead regimes, binary event-risk prohibitions, negative single-name catalysts); no checkable facts deferable. FOMC D-DAY macro = HALF-SIZE enabling IF qualifying setup emerges post-decision 14:30 ET (evaluated at midday 11:10 ET pre-FOMC / EOD post-decision).
+
+**Sector posture (Wk-27 Day 3 pre-open — unchanged from Wed pre-mkt):** 1 financials ETF (XLF 10.48% mv — trim trigger +0.89% above on pre-mkt basis). 8 sectors blocked: Direct energy (crude sub-$90 Day 29), semi/chip (AVGO today event-dependent + XLK negative RS), defense (reg-overhang), duration-sensitive defensives XLU (FOMC D-DAY block), gold miners, XLB 3-session confirmed negative RS, XLI 3-session no-lead + DXY-headwind, XLK 1-session bounce + AVGO/FOMC double-binary same session. 5 structural slots open / Wk-27 FRESH 0/3 available / 3 sessions remain (Wed FOMC HALF-SIZE / Thu CPI + AVGO / Fri).
+
+**Trades today market-open:** NONE. 0 FRESH entries, 0 cuts, 0 tightens, 0 trims, 0 cancels. STEP 7 ClickUp notification skipped (no action taken). STEP 8 commit executed for scheduler-health documentation (first market-open-routine entry in log tail — breaks 8-consecutive-skip pattern).
+
+**Wk-27 running count (Wed market-open):** **0/3 FRESH slot-consuming trades used.** Mon 12/07 ✓ / Tue 12/08 ✓ / Wed 12/09 market-open ✓ — remaining: Wed midday pre-FOMC / Wed EOD post-FOMC / Thu CPI+AVGO / Fri.
+
+**Post-open order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 27 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Carry to midday ~11:10 ET:**
+- **09:30 ET open print** will be sole trim-trigger evaluation point (pre-mkt indication $56.40 vs $55.90 = +0.89% above, 0.76-0.89% margin band narrow; any -0.9% gap at open = 4th playbook activates)
+- **Midday routine:** position check + close-basis $55.90 monitor; no new entries allowed pre-14:00 ET FOMC decision regardless of sector tape
+- **Post-FOMC 14:00 ET + Powell presser 14:30 ET:** binary vol event; EOD routine captures outcome + sector-direction read
+- **AVGO + ADBE earnings today** (AMC/combined calendar window): binary event-risk layered on FOMC = double-binary same session; earnings-plays prohibited per strategy regardless
