@@ -7102,3 +7102,47 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 7. **Routine-miss remediation** — compound 4-consecutive pre-close EOD + 1-midday-skip-NEW + Fri weekly-review backlog; Fri 12/11 weekly review compound item requiring remediation plan.
 8. **Phase posture** — -3.201% drawdown (phase low watermark on post-FOMC fade); Thu CPI print + post-FOMC day-1 tape sets Fri/next-week tone.
 
+
+### Dec 10 — Market-Open Snapshot (Wk-27 Day 4, Thursday — CPI D-DAY 08:30 ET print digest / routine fired 08:35 ET ~55min PRE-open / XLF pre-mkt $55.80 BELOW $55.90 trim trigger on pre-mkt basis but gap-check is OPEN-basis / NO TRADES)
+**Portfolio:** $96,764.01 | **Cash:** $86,720.01 (89.62%) | **Day P&L (Wed 12/09 settle last_equity $96,836.01 → Thu 08:35 ET):** -$72.00 (-0.074%) | **Phase P&L:** -$3,235.99 (-3.236%)
+
+| Ticker | Shares | Entry | Pre-open | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| XLF | 180 | $56.045 | $55.80 | -0.712% | -$44.10 (-0.437%) | $54.036 (both legs, hwm $60.04) |
+
+**Routine fired PRE-open:** Alpaca clock `is_open=false`, `next_open=2026-12-10T09:30:00-05:00`. Routine fired 08:35 ET = **55 minutes PRE-market-open** (same pattern as Wed 12/09). Per MARKET GATE rule in routine spec ("is_open == false → do NOT place entries"), no entries allowed. Per pre-mkt research plan, 0/12 ideas qualified → NO FRESH buy instructions today anyway. Convergent no-op: both scheduler gate + planned buy-list support no-action. Pre-mkt quote ap $56.06 / bp $55.74 / mid $55.90; position API current_price $55.80 (-0.712% day chg vs Wed close $56.20).
+
+**$55.90 TRIM TRIGGER status — PRE-MKT INDICATION BELOW / OPEN-BASIS EVALUATION DEFERRED:** Thu 08:35 ET pre-open $55.80 vs $55.90 = **-$0.10 / -0.179% BELOW trigger**. Pre-mkt bp $55.74 mid $55.90 ap $56.06 = **STRADDLING trigger on pre-mkt basis**. Per pre-mkt research spec, trim-trigger evaluation is **OPEN-basis** ("If open < $55.90 → 4th playbook activate"); pre-mkt indication is NOT a close-basis or open-basis print. **14-session reclaim streak status PENDING 09:30 ET open print** — pre-mkt sub-$55.90 does NOT break the close-basis streak but is a CRITICAL warning signal for CPI-digest risk-off tape. **4th playbook activation DEFERRED to midday routine** (if 09:30 ET open print < $55.90, midday 11:10 ET evaluates on open-basis + close-basis).
+
+**Scheduler-health note:** 2nd-consecutive-session market-open routine fires + persists. Timing anomaly 55min early vs 09:30 ET target (same pattern Wed 12/09). Convention: pre-open gap-check cannot evaluate on OPEN basis; monitoring deferred to midday 11:10 ET.
+
+**Pre-open gap/buffer math (XLF $55.80 pre-mkt indication):**
+- Pre-mkt $55.80 vs $55.90 trim trigger = **-$0.10 / -0.179% BELOW** (vs Wed pre-open +0.89% above = **-107bps compression on CPI pre-print risk-off**; **first pre-mkt sub-trigger of phase**)
+- Pre-mkt $55.80 vs $54.036 GTC stop = **+$1.764 / +3.27% buffer** (above 3% min marginally; vs Wed pre-open 4.19% = -92bps compression; **narrowest pre-mkt GTC buffer of phase**)
+- Pre-mkt $55.80 vs $52.122 cut flag = **+$3.678 / +7.06% cushion** (vs Wed pre-open +8.21% = -115bps compression; still clear of -7% cut threshold but weakest of phase; very near flag now)
+- Pre-mkt $55.80 vs $60.04 HWM = **-$4.24 / -7.06% below** (no HWM ratchet; requires +7.60% gap-up)
+- Trim trigger activation requires 09:30 ET open print < $55.90 (currently indication IS below)
+
+**Rule checks (all clean — NO ACTION):**
+- **STEP 3 cut losers:** XLF unrl -0.437% >> -7% threshold → no cut
+- **STEP 4 tighten winners:** XLF unrl -0.437% << +15% first-tighten threshold → no tighten; GTC stays at trail 10% $54.036
+- **STEP 5 thesis check:** XLF thesis COMPRESSING but INTACT at pre-mkt read. Pre-mkt -0.712% day chg consistent with CPI-print risk-off positioning (ES -0.6% / NQ -0.9% pre-open per research); bank-bid/NIM-steepen thesis 5-session RS deterioration now (Fri+120 → Mon+67 → Tue-27 → Wed-31bps → Thu pre-mkt -71bps indicative) but not confirmed broken; needs Thu intraday CPI-digest tape + Fri weekly close for thesis-break confirmation. Not a thesis break on pre-mkt basis.
+- **STEP 6 intraday research:** NOT triggered — no sharp unexplained move; CPI print expected 08:30 ET (just occurred prior to routine fire 08:35 ET).
+- **STEP 7 notification:** SKIPPED per spec (no trade placed)
+- **FRESH buys:** NONE — 0/12 ideas qualify per Thu 12/10 pre-mkt research (all fail specific named tests per CLAUDE.md Decision Rule). RESOLVE-NOW: all failures structural; CPI print binary-event not deferable. Hawkish-Fed regime D+1 cap on multiples + R:R Test 4 binding constraint on all ETF screens.
+
+**Sector posture (Wk-27 Day 4 pre-open — unchanged from Thu pre-mkt):** 1 financials ETF (XLF 10.38% mv — trim trigger -0.179% BELOW on pre-mkt basis). 9 sectors blocked: Direct energy (WTI sub-$90 Day 30 + Brent $90 reclaim insufficient), semi/chip (AVGO post-beat R:R-fail + SMH ETF-math), defense (reg-overhang), duration-sensitive XLU (hawkish-regime structural DEAD), gold miners, XLB (single-session counter-trend + DXY-headwind), XLI (counter-trend single-session), XLK (R:R 1:1 ETF + hawkish-regime cap), XLV/XLP (defensive 4-session DEAD). 5 structural slots open / Wk-27 FRESH 0/3 available / 1-session window remains after today (Fri weekly-review day + HALF-size).
+
+**Trades today market-open:** NONE. 0 FRESH entries, 0 cuts, 0 tightens, 0 trims, 0 cancels. STEP 7 ClickUp notification skipped (no action taken). STEP 8 commit executes for scheduler-health documentation + pre-mkt sub-$55.90 indication warning.
+
+**Wk-27 running count (Thu market-open):** **0/3 FRESH slot-consuming trades used.** Mon 12/07 ✓ / Tue 12/08 ✓ / Wed 12/09 ✓ / Thu 12/10 market-open ✓ — remaining: Thu midday post-CPI / Thu EOD / Fri weekly-review-day HALF-size.
+
+**Post-open order state (2 GTC stops covering 1 position — UNCHANGED since Thu 11/05 AM ratchet, now 29 trading days stable):**
+- XLF 90 sh (original): trail 10% $54.036 hwm $60.04 (8bd5213b) — unchanged
+- XLF 90 sh (ADD): trail 10% $54.036 hwm $60.04 (bbf96d5f) — unchanged
+
+**Carry to midday ~11:10 ET:**
+- **09:30 ET open print** will be SOLE trim-trigger evaluation point (pre-mkt indication $55.80 sub-trigger; open print < $55.90 = 4th playbook ACTIVATE at midday 11:10 ET open-basis + close-basis)
+- **Midday routine:** CPI-digest re-screen + XLF open-basis trim check + close-basis $55.90 monitor; HALF-size gate enables IF qualifying post-CPI setup emerges with R:R >= 2:1
+- **CPI reaction tape** — binary vol event; direction locked to print vs consensus (-0.1% MoM / +0.3% core / +2.9% core YoY); hot = DXY-strong + bank-bid re-check / extended hawkish; cool = partial hawkish unwind + tech re-check
+- **AVGO + ADBE post-beat tape** — AI-infra/software sector-tailwind; XLK beta read
