@@ -14199,3 +14199,35 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **Weekly-review workflow Fri PM:** FORMAL XLF trim/cut decision + Wk-27 scorecard + Wk-28 posture + rolling-anomaly tally + 6-week-backlog remediation plan
 - **Expected weekly-review call:** Trim 90 sh (half-cut, cancel 1 GTC leg) if close < $55.90 — preserves optionality for Wk-28 reversal while reducing exposure on confirmed macro+price thesis-break. Full cut 180 sh if close < $54.50 (deeper break). Hold-with-Wk-28-trim-bias if close > $55.90 (price reclaim; macro thesis still damaged).
 - **Wk-27 FRESH 0/3 used** — 0-session window remains; HALF-SIZE enabling gate active today but R:R Test 4 + risk-off regime block all 15 screened ideas per specific named tests. "Flat week not success" rule logged — but every idea has specific failed test → NOT a rule violation.
+
+## 2026-12-11 — Midday Addendum (Wk-27 Day 5 / Fri 11:10 ET / weekly-review day / CPI D+1 / thesis-break deferred venue)
+
+**Account state at midday 11:10 ET:**
+- XLF 180 sh @ $56.045 → $54.85 current
+- Unrealized: **-$215.10 / -2.132%** (intraday **+0.329%** vs Thu close $54.67)
+- Market value $9,873 / cost basis $10,088.10
+- GTC trail 10% both legs active @ stop $54.036 / HWM $60.04 (2 x 90 sh, unchanged)
+
+**Intraday scenario resolved: trim-trigger 2nd-sub session (NOT GTC-fire, NOT reclaim)**
+- Open > $54.036 (gap-fire GTC scenario did NOT trigger — opened above indication)
+- Price $54.85 sits in $54.036-$55.90 band → **2nd consecutive sub-$55.90 sub-trigger session** confirmed intraday per pre-mkt plan
+- vs $54.036 GTC = **+$0.814 / +1.51% cushion** (slightly wider than Thu pre-close +1.58% buffer; sub-3% min holds)
+- vs $55.90 trim trigger = **-$1.05 / -1.88% below** (2nd consecutive sub-trigger confirmed)
+- vs $54.50 full-cut flag = **+$0.35 / +0.64% above**
+- vs $60.04 HWM = **-$5.19 / -8.65% below** (no HWM ratchet; requires +9.46% rally)
+
+**Rule checks (all clean — NO ACTION):**
+- **STEP 3 cut losers:** XLF unrl -2.132% >> -7% threshold → no cut
+- **STEP 4 tighten winners:** XLF NEGATIVE, nowhere near +15% → no tighten; GTC stays at trail 10% $54.036
+- **STEP 5 thesis check:** XLF thesis STRUCTURALLY DAMAGED confirmed (macro NIM-inverse + 5-session RS fade + 2nd-sub-trigger session), BUT per pre-mkt plan explicit framing: "NO market-open trim action — defer to weekly-review workflow venue." Midday routine = monitor + document, not execute. Formal trim/cut call = Fri PM weekly-review workflow. Not a thesis-break-ignore; thesis-break is confirmed and the venue for action is weekly-review per the pre-defined decision tree.
+- **STEP 6 intraday research:** NOT triggered — intraday +0.329% is a normal intraday move; no sharp unexplained action
+- **STEP 7 notification:** SKIPPED per spec (no trade placed)
+
+**Fresh buys:** NONE — Wk-27 FRESH 0/3 constraint holds; 0-session fresh-entry window remains after today (Fri is Wk-27 Day 5 final). Per pre-mkt 0/15 ideas qualify with specific failed tests per CLAUDE.md Decision Rule. HALF-SIZE enabling gate for weekly-review-day active but R:R Test 4 + risk-off hawkish-extension regime blocks all screened ideas. NOT a flat-session rule violation — each idea has specific named failed test.
+
+**Next venue:** EOD/weekly-review workflow Fri PM — formal XLF trim/cut decision point per pre-mkt plan:
+- Fri close < $54.50 → **FULL CUT 180 sh** (deeper close-basis break; both GTC legs cancel)
+- Fri close < $55.90 but > $54.50 → **TRIM 90 sh to baseline** (half-cut, cancel 1 GTC leg; preserve Wk-28 reversal optionality)
+- Fri close > $55.90 → **HOLD with Wk-28 trim bias** (price reclaim; macro thesis still damaged independent of price)
+
+**Current trajectory at 11:10 ET:** $54.85 close → trim 90 sh scenario; GTC buffer 1.51% stable; thesis-break arbiter call confirmed as deferrable to weekly-review PM venue.
