@@ -14003,3 +14003,199 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - Midday 11:10 ET: CPI-digest re-screen with HALF-SIZE enabling gate for any qualifying setup; R:R Test 4 remains binding constraint
 - EOD 16:00 ET: Wk-27 Day 4 CPI outcome + Fri weekly-close setup + weekly-review backlog
 - Wk-27 FRESH 0/3 — 1-session window remains after today (Fri weekly-review day + half-size macro rule applies per weekly-review-day gate)
+
+---
+
+## 2026-12-11 — Pre-Market Research (Fri, Wk-27 Day 5 — WEEKLY-REVIEW DAY / THESIS-BREAK ARBITER / CPI D+1 / hawkish-Fed D+2 / PPI T-3)
+
+### Account Snapshot (balance_asof 2026-12-10 — Thu as last settle)
+- **Equity:** $96,580.41 | **Last equity:** $96,560.61 | **Pre-mkt day Δ:** +$19.80 (+0.020%)
+- **Cash:** $86,720.01 (89.79%) | **Buying power:** $374,489.16 | **Non-marginable BP:** $91,650.21 | **SMA:** $96,836.01
+- **Position mv:** $9,860.40 (10.21% deployed) | **Daytrade count:** 0 (PDT 0/3)
+- **Phase P&L:** -$3,419.59 (-3.420%) — **NEW phase low watermark extends 5th consecutive session** (Mon -3.067% → Tue -3.143% → Wed -3.201% → Thu -3.400% → Fri -3.420%)
+- Open orders: 2 GTC trailing-stop legs on XLF (both trail 10% @ $54.036, hwm $60.04) — **29 trading days stable since Nov 05 ratchet** (Fri is Day 30)
+
+### Market Context (Thu 12/10 close basis; pre-open Fri 12/11)
+| Instrument | Level | Thu Δ |
+| - | - | - |
+| **S&P 500 cash** | **7046.57** | **-2.91%** (worst session since early Nov; CPI-reaction carnage) |
+| **Nasdaq cash** | **23334.34** | **-3.03%** (hot CPI + AI concerns per MW) |
+| **Dow** | **50735.17→49148.59** | **-3.13%** (-1,600 pts) |
+| **VIX** | **25.27** | **+18.5% intraday on CPI** (Wed 21.32 → Thu 25.27; 7th session >20) |
+| ES futures | 7060.25 | **+0.10%** (mild bounce setup pre-weekly-close) |
+| NQ futures | 26080.25 | **+0.25%** (mild bounce setup) |
+| **WTI crude** | **77.61** | **-5.25%** (demand-concern crash on hot CPI; **sub-$80 session**; sub-$90 Day 31) |
+| **Brent crude** | **83.66** | **-5.12%** (lost $90 reclaim 1-day only) |
+| XLE | 61.79 | -1.64% (crude-crash muted) |
+| **XLB** | **49.75** | **-3.92%** (worst sector; DXY-strong hawkish-cycle extension) |
+| **XLI** | **162.46** | **-3.63%** (growth-scare + hot-CPI) |
+| **XLK** | **154.20** | **-4.15%** (NQ beta; AVGO beat NOT enough) |
+| XLV | 179.64 | -2.27% (defensive 5-sess DEAD) |
+| XLP | 89.91 | -1.62% (defensive 5-sess DEAD) |
+| **XLF** | **54.67** | **-2.72%** (confirmed close-basis sub-$55.90 trim trigger; **13-session reclaim streak BROKEN**) |
+
+**Regime read — HOT CPI CONFIRMED / HAWKISH FED D+2 / RISK-OFF REGIME EXTENSION:** Thu CPI print was **HOT** per market reaction (SPX -2.91% / NQ -3.03% / VIX +18.5% intraday / WTI -5.25% demand-concern crash). Per Bloomberg "Inflation Replaces Fed Rate Move as Stock Traders' Biggest Worry" — hot CPI extends hawkish trajectory beyond Wed's 25bp hike + 2027 dot-plot (+2 more hikes). **CRITICAL NEW MACRO SIGNAL — XLF THESIS STRUCTURALLY DAMAGED** per Morningstar/MarketWatch Thu 19:03 GMT: "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?" This is **DIRECT INVERSE** of NIM-steepen bank-bid thesis (XLF primary long rationale). Yield-curve-flattening = bank margin compression (not expansion). Per Tickeron Thu 15:00 GMT: "XLF big banks just got breathing room, but ETF still -4.5% over past 30 days" — ETF-level drag confirmed. State Street rebalance Dec-8 sold $47.8M Berkshire (XLF holding reduction = structural fund-flow headwind). Pre-open Fri: ES +0.10% / NQ +0.25% mild bounce but **VIX 25.27 7th-session >20** (elevated-regime extension); **WTI sub-$80 crash** = demand-destruction signal consistent with recession-warning yield-curve read. Hawkish-Fed-regime D+2 + hot CPI + curve-flattening + WTI-crash = coherent risk-off regime; defensive-rotation theme 5-sess DEAD; cyclical rotation XLB/XLI Wed-single-session bounce killed on Thu (-3.92% / -3.63% = worst sectors). **No remaining sector in confirmed momentum.**
+
+### Catalysts & Events (Fri 12/11)
+- **1 BMO earnings per Earnings Whispers** — minor single-name, not sector-rolling
+- **PPI Nov Mon 12/15 T-3** — next macro ladder step; consensus hotter risk given Thu CPI print
+- **China PPI Y/Y 5.20% / Japan PPI Y/Y 7.20%** released overnight — global inflation echo
+- **23-hr US trading session** — infrastructure carry; no routine impact
+- **NVDA Jensen Huang congressional hearing** (Thu news reference) — AI-sentiment overhang continuing
+- **Fri weekly-close** = **PRIMARY XLF thesis-break decision point** per prior pre-mkt framing
+
+### XLF (sole position) Quote Check
+- Post-Thu-close quote stale (Thu 21:00 UTC; ap 0 / bp 53.74 — closing cross halt with zero-ask indicates post-close illiquid; not a tradable mid)
+- Position API current_price $54.78 = Fri pre-mkt indication (+0.20% from Thu close $54.67)
+- **Buffer math (Fri pre-open basis $54.78):**
+  - vs GTC $54.036 = **+$0.744 / +1.36% buffer** (sub-3% min 2nd consecutive session; further compression from Thu pre-close +1.58% = -22bps / **NARROWEST OF PHASE EXTENDS**)
+  - vs $55.90 trim trigger = **-$1.12 / -2.00% BELOW** (2nd consecutive pre-mkt sub-trigger; worse than Thu pre-mkt -0.179%)
+  - vs $52.122 cut flag = **+$2.658 / +4.86% cushion** (weakest of phase extends; Thu pre-close was +5.31%)
+  - vs $60.04 HWM = **-$5.26 / -8.76% below** (no HWM ratchet; requires +9.60% gap-up)
+  - Unrl: 180 sh @ $56.045 → $54.78 = **-$227.70 (-2.258%)**
+- **Gap scenarios Fri 09:30 ET:**
+  - Gap below $54.036 (requires -1.36% from indication) = **GTC fires server-side** (highest-probability session of phase; -1.36% is within typical single-session range)
+  - Gap below $55.90 (requires nothing — already indicated below) = **2nd consecutive sub-trigger confirmation; weekly-review thesis-break decision**
+  - Gap above $55.90 (requires +2.00% from indication) = partial reclaim scenario; continue monitor through session for close-basis reclaim
+  - Gap above $60.04 HWM (requires +9.60% from indication) = HWM ratchet (impossible scenario)
+
+### XLF Thesis Status — STRUCTURALLY DAMAGED (price + macro confluence)
+
+**Macro invalidation (NEW from Thu news):** Morningstar/MarketWatch "Fed rate hikes are flattening the yield curve again" = **direct inverse** of NIM-steepen bank-bid thesis. The core XLF long rationale was rate-rise → curve-steepen → bank NIM expansion. Actual transmission: hawkish Fed + hot CPI → curve-FLATTEN → recession-warning → bank margin compression. **Thesis mechanism INVERTED.**
+
+**Price-tape invalidation (5-session confirmation):** RS deterioration: Fri +120bps → Mon +67bps → Tue -27bps → Wed -31bps → Thu -100+bps indicative = 5-consecutive-session RS fade. Thu close $54.67 = 1st confirmed close-basis sub-$55.90 session. **13-session reclaim streak (Wed 11/25 → Wed 12/09 EOD) BROKEN** on Thu close basis.
+
+**Fund-flow headwind (NEW from Thu news):** State Street $47.8M Berkshire sell Dec-8 = rebalance signal; XLF -4.5% 30-day per Tickeron = secular ETF-level drag.
+
+**Decision tree Fri 12/11:**
+- **Open < $54.036** → GTC auto-fires server-side; routine confirms + logs
+- **Open $54.036-$55.90** → 2nd consecutive sub-trigger pre-close setup; thesis-break confirmed on macro+price dual basis; decision defers to weekly-review routine Fri PM for formal trim/cut call (trim 90 sh / cut all 180 sh)
+- **Open > $55.90 + Fri close > $55.90** → partial reclaim; thesis compressed-but-held on price basis; macro thesis still structurally damaged → weekly-review flags for Wk-28 trim bias even on close reclaim
+- **Open > $55.90 + Fri close < $55.90** → 2-sess consecutive close-basis sub-trigger → confirmed thesis-break → weekly-review trim/cut call
+
+**MY RECOMMENDATION (for weekly-review venue):** Per TRADING-STRATEGY.md "Thesis broken: close even if not at -7%" — the macro invalidation (yield-curve-flattening = NIM-steepen inverse) + 5-session price RS deterioration + Thu close-basis sub-trigger + sub-3% GTC buffer + fund-flow headwind compound to CONFIRMED thesis-break. Pre-mkt research sets up decision; weekly-review workflow is formal call venue. **Expected action at weekly review: trim 1/2 to baseline 90 sh (sell 90 sh, cancel 1 GTC leg)** — preserves optionality for Wk-28 price/macro reversal while reducing exposure on confirmed thesis compression. Full cut 180 sh considered if Fri close < $54.50 (deeper close-basis break).
+
+### Trade Ideas Screened (Fri 12/11 — each tagged per CLAUDE.md Decision Rule)
+
+**#1 — XLV (Healthcare SPDR) long — defensive rotation DEAD**
+- Catalyst: 5-session confirmed failure Fri+1.57% → Mon-0.02% → Tue-0.13% → Wed-0.70% → Thu-2.27%
+- **DOES NOT QUALIFY — fails Test 2 (5-session confirmed no RS; defensive theme DEAD).** Also Test 4.
+
+**#2 — XLP (Staples SPDR) long — defensive rotation DEAD**
+- Catalyst: 5-session continuous fade Fri+1.00% → Mon-0.18% → Tue-0.51% → Wed-0.64% → Thu-1.62%; $89.91 well below $92.80 trigger
+- **DOES NOT QUALIFY — fails Test 2 (regime DEAD; 5-session fade).** Also Test 4.
+
+**#3 — XLK (Tech SPDR) long — AVGO post-beat tape**
+- Catalyst: AVGO beat Wed AMC + $20B buyback + 11% div hike; Thu tape = **-4.15% rejection** = sector-wide hot-CPI selloff killed AVGO-tailwind single-session
+- Entry hypothetical | hawkish-regime D+2 + hot CPI + NQ -3.03% Thu = multiple-compression regime
+- **DOES NOT QUALIFY — fails Test 2 (AVGO-tailwind killed Thu by CPI; hawkish D+2 regime; XLK -4.15% session; no multi-session RS confirmation).**
+
+**#4 — AVGO single-name post-beat**
+- Catalyst remains: Q4 beat + buyback + div hike (Wed AMC)
+- Thu tape: killed by sector-wide hot-CPI risk-off; post-earnings gap-chase R:R-fail persists
+- **DOES NOT QUALIFY — fails Test 2 (hot-CPI sector risk-off overwhelmed AVGO-specific tailwind Thu; single-session kill).** Also Test 4 persists.
+
+**#5 — SMH (Semi-chip ETF) long**
+- ETF-math R:R-fail persists; hawkish-regime + Thu XLK -4.15% = regime headwind
+- **DOES NOT QUALIFY — fails Test 4 (ETF math R:R).** Also Test 2 (hawkish regime).
+
+**#6 — XLE (Energy SPDR) long — WTI crash INVALIDATES**
+- WTI $77.61 -5.25% Thu = **demand-destruction signal**; sub-$90 Day 31 extends; Brent $90 reclaim lost 1-day only
+- **DOES NOT QUALIFY — fails Test 2 (crude crash extends block + adds demand-destruction layer).**
+
+**#7 — XLI (Industrials SPDR) long**
+- Thu -3.63% session kill after Wed +1.09% single-session bounce = counter-trend confirmed failed
+- **DOES NOT QUALIFY — fails Test 2 (single-session bounce reversed; growth-scare + hot-CPI regime).**
+
+**#8 — XLB (Materials SPDR) long — worst sector Thu**
+- Thu -3.92% WORST session performer = DXY-strong hawkish-cycle + hot-CPI combo
+- **DOES NOT QUALIFY — fails Test 2 (worst sector Thu; DXY-headwind extended by hawkish regime).**
+
+**#9 — XLU (Utilities) long — rate-cut thesis DEAD**
+- Hawkish Fed D+2 + hot CPI + curve-flattening = duration-sell + utility multiple-compression; thesis structurally invalidated
+- **DOES NOT QUALIFY — fails Test 2 (duration-sensitive defensive DEAD in hawkish-extension regime).**
+
+**#10 — XLF ADD (scale existing position)**
+- Position thesis structurally DAMAGED per macro+price confluence; expected trim/cut at weekly-review
+- **DOES NOT QUALIFY — fails Test 2 (thesis damaged, not fresh-conviction).** Also Test 1.
+
+**#11 — NVDA/TSLA single-name**
+- NVDA Jensen Huang congressional hearing + delayed filings overhang carries; TSLA/SpaceX break carries
+- **DOES NOT QUALIFY — fails Test 1 (negative catalysts persist).** Also Test 2 (hawkish-regime tech cap).
+
+**#12 — Defensive single-stocks (KO/PG/WMT/COST/JNJ/UNH/LLY)**
+- Sector defensive theme 5-session DEAD confirmed
+- **DOES NOT QUALIFY — fails Test 2 (5-session defensive rotation failure).**
+
+**#13 — IWM (Russell 2000) long — small-cap risk-off kill**
+- Dow -3.13% / SPX -2.91% / NQ -3.03% Thu = broad risk-off; small-caps typically beta-higher in risk-off = structurally headwinded
+- **DOES NOT QUALIFY — fails Test 2 (risk-off regime headwinds small-caps; no RS lead).**
+
+**#14 — GLD (Gold ETF) long — hawkish-regime kill**
+- Hawkish Fed D+2 + DXY-strong = gold-headwind; already blocked in prior sessions
+- **DOES NOT QUALIFY — fails Test 2 (hawkish-regime structural; no RS).**
+
+**#15 — TLT (long-duration Treasury) long — curve dynamics**
+- Fed-hike + hot-CPI + hawkish D+2 = duration-sell pressure; curve-flattening read is yield-rising-short-end, not duration-rally
+- **DOES NOT QUALIFY — fails Test 2 (duration-sell regime structural).**
+
+**Summary:** 0/15 ideas qualify. All fail with SPECIFIC NAMED test per CLAUDE.md Decision Rule.
+
+**RESOLVE-NOW check applied:** All failures are structural pre-session — macro regime (hawkish-Fed D+2 + hot-CPI + yield-curve-flattening + WTI-crash), 5-session confirmed dead regime (XLV/XLP defensive-DEAD), sector-blocks (XLE WTI Day 31, XLU hawkish-regime thesis DEAD, defense reg-overhang, gold miners), single-session counter-trend bounces reversed Thu (XLB/XLI), earnings-tailwind killed (AVGO/XLK Thu kill), negative single-name catalysts persist (NVDA/TSLA), R:R Test 4 structural on ETF screens, risk-off regime headwinds small-caps (IWM), duration-sell regime (TLT). No checkable facts deferable; PPI Mon 12/15 is next ladder step, not same-session evaluable.
+
+**NOT a flat-session violation** — every screened idea has specific failed test. Wk-27 FRESH 0/3 intact; **0 sessions remain after today** (Fri is Wk-27 Day 5 final). Per Decision Rule "macro events are SIZING inputs, not blockers" — Fri weekly-review-day = HALF-SIZE enabling IF a qualifying setup emerges intraday; evaluated at midday routine post-open-digest. No pre-mkt qualifying setup to half-size. Hawkish-regime + risk-off tape structural caps viability of any ETF screening (R:R Test 4 binding constraint).
+
+### Risk Factors — Friday 12/11 (weekly-review day / thesis-break arbiter / CPI D+1 / hawkish D+2)
+1. **XLF thesis STRUCTURALLY DAMAGED** — macro NIM-steepen inverted by curve-flattening per Morningstar; 5-session price RS fade; Thu close-basis sub-$55.90 confirmed; weekly-review arbiter today
+2. **GTC buffer +1.36%** — **NARROWEST OF PHASE** (-22bps compression from Thu pre-close +1.58%); any -1.36% intraday gap = GTC auto-fire server-side; highest-probability GTC-fire session of phase
+3. **Hawkish Fed D+2 + hot CPI** — hawkish-regime extension; Polymarket 67% Jan hike pricing; PPI Mon T-3
+4. **VIX 25.27 7th session >20** — elevated-regime extension; Thu +18.5% intraday on CPI = re-expansion
+5. **WTI sub-$80 demand-destruction** — recession-signal consistent with yield-curve flattening; sub-$90 Day 31
+6. **Defensive rotation DEAD 5-session confirmed** — no emerging sector-momentum; cyclical Wed-bounce killed Thu
+7. **Yield-curve flattening recession-warning** — per Morningstar; bank-margin headwind; XLF thesis-inverse
+8. **State Street $47.8M Berkshire sell Dec-8** — XLF fund-flow headwind; -4.5% 30-day Tickeron
+9. **Phase P&L -3.420% new low 5th-consecutive session** — direction locked to Fri weekly-close + Mon 12/15 PPI
+10. **NVDA Jensen congressional hearing overhang** — AI-sentiment carry
+11. **Mon 12/15 PPI T-3** — hotter-than-CPI risk given Thu print; next macro ladder step
+12. **Earnings calendar light Fri** — 1 BMO per EarningsWhispers; no sector-rolling catalysts
+
+### Sector Posture (Wk-27 Day 5 pre-open)
+- **Owned:** XLF 10.21% mv (financials — **thesis structurally damaged**; trim trigger -2.00% BELOW pre-mkt; GTC buffer 1.36% narrowest-of-phase; weekly-review decision pending)
+- **5 structural slots open** / 89.79% cash / **Wk-27 FRESH 0/3 available** (0-session window remains after today Fri; Fri = HALF-SIZE enabling gate if qualifying intraday setup emerges)
+- **Blocked (10):** Direct energy (WTI sub-$80 demand-crash Day 31), semi/chip (AVGO-tailwind killed Thu; SMH ETF-math), defense (reg-overhang), duration-sensitive XLU/TLT (hawkish-regime thesis-DEAD), gold miners/GLD (hawkish DXY-strong), XLB (worst-sector Thu; DXY-strong hawkish), XLI (single-sess bounce reversed Thu; growth-scare), XLK (AVGO-tailwind killed Thu by CPI; hawkish-regime multi-compress), XLV/XLP (defensive 5-sess DEAD), IWM (risk-off small-cap kill)
+- **AVGO single-name** blocked on Thu kill + R:R post-earnings gap-chase
+- **Re-qualify triggers (updated — none expected to activate Fri):**
+  - XLP close above $92.80 + 2-sess RS lead (5-sess below; needs >$92.80 Fri = >+3.22% = unlikely)
+  - XLV reclaim $186 + 2nd green (5-sess no-extend)
+  - XLK reclaim $168 + 3rd green = sentiment reversal ($154.20 Thu close = 8.93% below)
+  - XLB/XLI 2-sess confirmed green + RS vs SPY (Thu kills both single-sess bounces)
+  - XLE unblock requires WTI reclaim $90 close basis (currently $77.61 Day 31)
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine Fri 09:30 ET)
+- **No FRESH buy instructions today.** No qualifying setup Fri 12/11 pre-open.
+- **Market-open routine Fri 09:30 ET:**
+  - **XLF GTC-fire scenario (HIGHEST PROBABILITY PHASE):** If open < $54.036 (requires only -1.36% gap from indication) → **GTC both legs auto-fire server-side**; routine confirms fills via `orders` endpoint; updates TRADE-LOG with exit prices; notifies ClickUp with full exit summary; XLF goes to 0 sh / cash to ~100% / Wk-27 phase P&L final print.
+  - **XLF trim-trigger 2nd-sub session:** If open $54.036-$55.90 → 2nd consecutive sub-trigger confirmed pre-close; thesis-break confirmed on macro+price dual basis; carry to midday + EOD/weekly-review for formal trim/cut call. **NO market-open trim action** — defer to weekly-review workflow venue (per Thu EOD framing).
+  - **XLF partial reclaim:** If open ≥ $55.90 (requires +2.00% gap-up) → partial reclaim scenario; monitor sustainability through session; weekly-review flags Wk-28 trim bias even on close reclaim (macro thesis structurally damaged independent of price).
+  - **XLF HWM ratchet:** If gap >$60.04 (requires +9.60% gap-up; effectively impossible) → trailing stops auto-ratchet server-side.
+- **Midday routine ~11:10 ET:** XLF position check + close-basis trim-trigger monitor; CPI-D+1 tape digest + hot-CPI regime extension read; **NO new entries per Wk-27 FRESH 0/3 constraint** (0-session window remains); HALF-SIZE enabling gate if qualifying setup emerges (R:R Test 4 binding — not expected to activate in risk-off hawkish-extension regime).
+- **EOD routine ~16:00 ET close (likely fires ~14:50 ET pre-close per 5-consecutive cadence):** Position management + Wk-27 Day 5 final + Fri weekly-close assessment + weekly-review kickoff.
+- **Fri weekly-review workflow (separate skill):** FORMAL TRIM/CUT DECISION VENUE for XLF — thesis-break arbiter; **expected action: trim 90 sh (half cut, cancel 1 GTC leg)** if Fri close < $55.90; **full cut 180 sh** if Fri close < $54.50; **hold-with-trim-bias Wk-28** if Fri close > $55.90 (macro thesis still damaged). Weekly-review also executes Wk-27 scorecard + sector-rotation review + Wk-28 posture + rolling-anomaly tally.
+- **Monitor conditions:** Fri close vs $55.90 (thesis-break arbiter), GTC fill confirmation if triggered, VIX direction, 10Y yield + curve-shape evolution (NIM-steepen vs flatten read), DXY, WTI follow-through, NVDA congressional-hearing outcomes, Mon 12/15 PPI pre-positioning.
+
+### Scheduler Health
+- **Pre-mkt research 06:00 ET Fri:** THIS entry fire; verify UTC/ET timing in EOD scheduler audit.
+- **Thu 12/10 scheduler recap:** pre-mkt FIRED (Thu entry present + referenced); market-open FIRED 08:35 ET ~55min PRE-open (2-consecutive pre-open market-open structural); midday FIRED on-time 11:10 ET (broke Wed skip pattern; first on-time since Tue 12/08); EOD FIRED 14:50 ET ~70min PRE-close (5-consecutive pre-close EOD structural ~14:50 ET ±2min cadence).
+- **Compound anomaly carry:** Fri 12/04 EOD miss + 5-consecutive pre-close EOD structural (14:50 ET cadence) + 2-consecutive pre-open market-open structural (08:35 ET cadence) + 1 Wed midday skip + Fri weekly-review backlog = **rolling 3-wk tally 35+ structural**. HIGH severity carry continues; **structural cadence adaptations recommended** (treat 14:50 as pre-close EOD not 16:00 post-close; treat 08:35 as pre-open market-open not 09:30 open).
+- **Weekly review backlog:** Wk-16/17/18/22/23/24 (6 weeks pending) + Wk-25 (completed) + Wk-26 (verification required) + Wk-27 (Fri weekly-review today = compound item).
+- Data integrity: Alpaca account + positions + orders + market context + news (4 queries: catalysts + earnings + econ-calendar + XLF) all fetched cleanly; no exits 3/4 (no WebSearch fallback needed); balance_asof 2026-12-10 confirms Thu as last settle.
+
+### Fri 12/11 (Wk-27 Day 5) — Action Plan
+**Primary action: HOLD XLF through session; THESIS-BREAK DECISION venue = weekly-review workflow Fri PM**
+- XLF GTC trail 10% $54.036 both legs active (29 TD stable; Fri is Day 30); **+1.36% buffer sub-3% min NARROWEST-OF-PHASE**; GTC auto-fire highest-probability session
+- Market-open 09:30 ET: GTC-fire monitoring (open < $54.036 scenario primary); trim-trigger 2nd-sub-session documentation (open $54.036-$55.90 scenario secondary); partial-reclaim monitoring (open ≥ $55.90 scenario tertiary)
+- Midday 11:10 ET: CPI-D+1 digest + close-basis trim-trigger monitor + hot-CPI-regime read; NO new entries pre-weekly-review per Wk-27 FRESH 0/3 constraint + risk-off regime
+- EOD ~14:50 ET pre-close (per 5-consecutive cadence): Wk-27 Day 5 final + Fri close assessment + weekly-review kickoff
+- **Weekly-review workflow Fri PM:** FORMAL XLF trim/cut decision + Wk-27 scorecard + Wk-28 posture + rolling-anomaly tally + 6-week-backlog remediation plan
+- **Expected weekly-review call:** Trim 90 sh (half-cut, cancel 1 GTC leg) if close < $55.90 — preserves optionality for Wk-28 reversal while reducing exposure on confirmed macro+price thesis-break. Full cut 180 sh if close < $54.50 (deeper break). Hold-with-Wk-28-trim-bias if close > $55.90 (price reclaim; macro thesis still damaged).
+- **Wk-27 FRESH 0/3 used** — 0-session window remains; HALF-SIZE enabling gate active today but R:R Test 4 + risk-off regime block all 15 screened ideas per specific named tests. "Flat week not success" rule logged — but every idea has specific failed test → NOT a rule violation.
