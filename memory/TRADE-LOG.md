@@ -7283,3 +7283,54 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 6. **Macro calendar** — post-CPI Day-4 + post-FOMC Day-3 digest week; PPI Thu 12/17 next tier-1 print; Fed-speak + retail-sales Wed 12/16; Treasury auctions; year-end positioning tape effects.
 7. **Phase posture** — -3.504% drawdown (5-consecutive new phase low watermarks extending: Mon → Tue → Wed → Thu → Fri); confirmed thesis-break single-position + flat-week confirmed + GTC expiry imminent + weekly-review compound backlog = Mon 12/14 is highest-action-density day of phase.
 8. **Challenge-window calendar** — Phase posture -3.504% vs S&P 500 benchmark Dec-to-date (requires retrieval); cumulative Phase drawdown 5-consecutive-session extension = material divergence vs flat-tape S&P.
+
+
+### Dec 14 — EOD Snapshot (Day 1, Monday — Wk-28 Day 1 / post-thesis-break-confirmation / **XLF FULL CUT 180 sh @ $54.20 at 11:12 ET** — thesis-break action executed by midday routine; both GTC legs cancelled then market sell / account now 100% CASH / 0 positions / routine fires 14:50 ET ~70min PRE-close per 6-consecutive cadence)
+**Portfolio:** $96,476.01 | **Cash:** $96,476.01 (100.00%) | **Day P&L (Dec 13 TRADE-LOG baseline $96,495.81 Fri settle → Mon Dec 14 settle):** -$19.80 (-0.021%) | **Phase P&L:** -$3,523.99 (-3.524% — new phase low watermark extends 6th-consecutive session)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| — | — | — | — | — | — | — |
+
+**Notes:** Wk-28 Day 1 post-thesis-break execution day. XLF 180 sh full-cut executed Mon 12/14 11:12 ET (16:12 UTC) at **$54.20 market sell** — (a) 8bd5213b original GTC leg cancelled 16:12:30 UTC; (b) bbf96d5f ADD GTC leg cancelled 16:12:30 UTC; (c) market sell 180 sh filled 16:12:41 UTC @ $54.20. **Realized P&L on XLF exit:** entry blended $56.045 → exit $54.20 = **-$1.845/sh × 180 = -$332.10 (-3.293% realized)**. Account state: equity $96,476.01 = cash $96,476.01 (100.00% cash; 0% deployed; 0/6 positions). `last_equity` $96,495.81 confirms Fri 12/11 settle baseline; `balance_asof 2026-12-11`. **Day P&L span IS clean 1-trading-day** (Fri 12/11 settle → Mon 12/14 settle; Sun 12/13 snapshot carried Fri settle values via `balance_asof` so prior-trading-day basis is Fri settle = Dec 13 TRADE-LOG equity $96,495.81). Day P&L -$19.80 = net effect of exit at $54.20 vs Fri close $54.31 = -$0.11/sh × 180 = -$19.80 (matches to the penny; no other P&L drivers today). Phase P&L -$3,523.99 / -3.524% = **6th-consecutive new phase low watermark** extending (Mon 12/07 -3.067% → Tue 12/08 -3.143% → Wed 12/09 -3.201% → Thu 12/10 -3.400% → Fri 12/11 settle -3.504% → Mon 12/14 -3.524%; -2bps session extension only given the trade was executed at $54.20 vs Fri close $54.31). Sector rotation: XLF fully exited = 2nd failed financials rotation (post-Sep add to pre-Dec thesis-break) = **financials-sector 2-failed-trades threshold triggered per TRADING-STRATEGY.md "Exit a sector after 2 failed trades"** — financials sector now blocked structural for Wk-28+ until re-qualification.
+
+**Routine coverage audit (Mon 12/14):**
+- **Pre-mkt research routine (06:00 ET target):** NOT persisted to repo (no commit; no RESEARCH-LOG entry observed for 2026-12-14). Routine may have fired but TRADE-LOG + repo state show no artifact. **MISSED or unpersisted — add to anomaly backlog.**
+- **Market-open routine (09:30 ET target):** NOT persisted to repo (no commit). **MISSED or unpersisted.**
+- **Midday routine (11:10 ET target):** EXECUTED THE TRADE (16:12 UTC = 11:12 ET fill) — order timing aligns with midday routine firing on-time (~2min post-target). Trade placed but **no commit landed** → TRADE-LOG + RESEARCH-LOG midday entries missing. Alpaca server-side state is canonical: GTC cancel + 180 sh market sell @ $54.20 confirmed via `scripts/alpaca.sh orders closed 2026-12-14`.
+- **EOD routine (this fire, 19:50 UTC = 14:50 ET):** 6th-consecutive pre-close EOD firing (~14:50 ET ±2min structural cadence extends: Thu 12/03 → Mon 12/07 → Tue 12/08 → Wed 12/09 → Thu 12/10 → Mon 12/14; Fri 12/11 was documented as missed from Sun weekend fire but git log shows weekly-review commit 324e46f Fri 12/11 — anomaly tally needs correction: Fri 12/11 weekly-review DID execute, Fri 12/11 EOD snapshot did NOT).
+- **Branch anomaly:** repo currently on `claude/funny-faraday-l85xsr` not `main`; prior Dec 13 EOD commit 4facca5 is on this branch ahead of `origin/main` by 1 commit. Per CLAUDE.md branch policy "ALWAYS commit and push directly to main" — must checkout main and fast-forward or merge the Dec 13 EOD commit, then land Dec 14 EOD.
+
+**Rule checks (XLF cut was per plan — no further action):**
+- STEP 3 cut losers: N/A (0 positions; XLF already cut)
+- STEP 4 tighten winners: N/A (0 positions)
+- STEP 5 thesis check: N/A — XLF thesis-break confirmed Fri close < $55.90 (2nd consecutive sub-trigger) → action taken Mon 11:12 ET (full cut); now moot.
+- STEP 6 GTC coverage: **ALL CLEAR** — 0 positions → no GTC required (prior TRADING-STRATEGY.md "10% trailing stop on every position" rule only applies when positions exist).
+- STEP 7 notification: EOD summary fires per spec (always-fire on EOD routine).
+
+**Sector posture (Wk-28 Day 1 EOD):** **0 positions / 100.00% cash / 0% deployed** — first session of phase with 0 positions since re-add Sep 21. Deployment range 75-85% target per TRADING-STRATEGY.md is now **-75pp BELOW floor** (0% vs 75% floor) — structural under-deployment flag now active. Financials sector **BLOCKED** post-2-failed-trades (XLF-Jul cut + XLF-Dec cut). 9 other sectors remain blocked per Thu 12/10 pre-mkt research (XLE WTI sub-$90, semi/chip R:R-fail, defense reg-overhang, XLU hawkish-regime DEAD, gold miners, XLB counter-trend, XLI counter-trend, XLK R:R 1:1, XLV/XLP defensive) = **10 of 11 S&P sectors structurally blocked**. 6 structural slots open / Wk-28 FRESH 0/3 available / 4 sessions remain (Tue 12/15 → Fri 12/18).
+
+**Trades today:** 1 action — **XLF 180 sh market sell @ $54.20 (11:12 ET)** closing financials position in full; **2 GTC cancels** (8bd5213b + bbf96d5f at 11:12 ET pre-sell). **0 FRESH entries** / 1 exit / 0 cuts-under-loss / 0 tightens / 0 trims / 0 new-cancels. Position count 1 → 0. Deployment 10.13% → 0.00%.
+
+**Wk-28 running count (Mon EOD):** **0/3 FRESH slot-consuming trades used.** XLF cut Mon 12/14 ✓ = exit (does NOT consume FRESH budget per weekly-trade cap being entry-side). Mon 12/14 ✓ — 4 sessions remain (Tue 12/15 / Wed 12/16 / Thu 12/17 / Fri 12/18).
+
+**Post-close order state (0 GTC stops / 0 positions):**
+- No open orders. All prior XLF GTC legs cancelled Mon 11:12 ET.
+
+**Scheduler health — Mon 12/14 EOD Wk-28 Day 1:**
+- **Pre-mkt research 06:00 ET:** NOT persisted (missing RESEARCH-LOG + commit for Dec 14). Add to anomaly backlog.
+- **Market-open routine 09:30 ET:** NOT persisted. Add to anomaly backlog.
+- **Midday routine 11:10 ET:** Trade executed on-time 11:12 ET (XLF cut) — **routine fired + took action but failed to persist commit**; TRADE-LOG + RESEARCH-LOG midday entries never landed. Anomaly: trade-without-commit persistence failure first-of-phase.
+- **EOD routine 14:50 ET (this fire):** 6th-consecutive pre-close EOD firing structural; fires ~70min PRE-close vs 16:00 ET target.
+- **Rolling anomaly tally:** 3-of-4 Mon 12/14 routines missing commits (pre-mkt + market-open + midday); 6-consecutive pre-close EOD structural; 2-consecutive pre-open market-open structural (pre-anomaly; Mon market-open missing so cannot extend streak); Fri 12/11 EOD miss persists; weekly-review Fri 12/11 DID execute per git log 324e46f (correction to Sun snapshot claim).
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `last_equity` $96,495.81 reflects Fri settle (no drift — markets settled Fri; `balance_asof 2026-12-11`).
+
+**Tue 12/15 (Wk-28 Day 2, Tuesday — post-XLF-cut / 0-position / post-CPI Day-5 + post-FOMC Day-4) plan:**
+1. **Pre-mkt research 06:00 ET** — Wk-28 Day 2 open; FULL universe sector screen (no XLF/financials); post-CPI Day-5 + post-FOMC Day-4 digest; year-end positioning read; PPI Thu 12/17 T-2 setup; RESEARCH-LOG + TRADE-LOG tail; **FRESH entry eligibility** vs 10 sectors blocked state (require 1 sector unblock OR new sector-leader emergence).
+2. **FRESH entry hunt** — 0 positions / 0 deployed → highest-priority item. Wk-28 FRESH 0/3 reset + no HALF-size gate (Mon is non-weekly-review day) → full-size eligible for any qualifying setup. CLAUDE.md Decision Rule 4 tests all binding; sector-momentum-leader test is the unlock gate given 10-of-11 sectors blocked.
+3. **Deployment-floor flag ACTIVE** — 0% cash vs 75% floor = -75pp below. Per TRADING-STRATEGY.md "75-85% capital deployed" target. While rule does not mandate forced-entry, the 0% posture is a FLAG for Wk-28 pre-mkt priority = must identify path back to 75-85% within Wk-28 or document structural-block rationale.
+4. **No GTC management** — 0 positions → nothing to monitor server-side.
+5. **Macro calendar** — PPI Thu 12/17 next tier-1 print; Fed-speak + retail-sales Wed 12/16; Treasury auctions; year-end positioning. No Tue events of tier-1 magnitude.
+6. **Routine-miss remediation** — Mon 12/14 3-of-4 routines missing commits + Fri 12/11 EOD still outstanding + branch policy violation (claude/* branch not main) + 6-consecutive pre-close EOD structural. Pre-mkt Tue should consolidate remediation.
+7. **Phase posture** — -3.524% drawdown (6-consecutive phase low watermarks extending); 0 positions / 100% cash / financials-sector blocked / 10-of-11 sectors blocked / Wk-28 FRESH 0/3 reset; cash-rich posture = re-entry optionality but under-deployment flag.
+8. **Challenge-window posture** — Phase P&L -$3,523.99 / -3.524%; realized loss on XLF cycle $332.10; need to deploy cash to sector-momentum leader or document continued full-cash defensive posture.
