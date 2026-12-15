@@ -7334,3 +7334,46 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 6. **Routine-miss remediation** — Mon 12/14 3-of-4 routines missing commits + Fri 12/11 EOD still outstanding + branch policy violation (claude/* branch not main) + 6-consecutive pre-close EOD structural. Pre-mkt Tue should consolidate remediation.
 7. **Phase posture** — -3.524% drawdown (6-consecutive phase low watermarks extending); 0 positions / 100% cash / financials-sector blocked / 10-of-11 sectors blocked / Wk-28 FRESH 0/3 reset; cash-rich posture = re-entry optionality but under-deployment flag.
 8. **Challenge-window posture** — Phase P&L -$3,523.99 / -3.524%; realized loss on XLF cycle $332.10; need to deploy cash to sector-momentum leader or document continued full-cash defensive posture.
+
+
+### Dec 15 — Market-Open Trade (Wk-28 Day 2, Tuesday — ORCL HALF-size entry per pre-mkt plan / PPI +0.3% in-line + ES not red + ORCL spread settled 1.10% / post-auction entry 09:39 ET)
+
+| Ticker | Side | Shares | Entry (avg fill) | Stop (initial) | Thesis | Target | R:R @ fill |
+| - | - | - | - | - | - | - | - |
+| ORCL | BUY | 95 | $107.3796 | $96.273 (trail 10%, hwm $106.97) | Q2 +38% rev beat → AI-infra sub-sector momentum reset; cloud/AI-infra double-digit growth; analyst band $180-$400 vs Mon close $98 → re-rating runway | $122 (plan — analyst low band) | 1.29:1 @ fill (plan was 2.74:1 @ $100.75 mid; pre-mkt gap-up compressed R:R below plan) |
+
+**Order IDs:**
+- Market buy: ee632069-1834-4edb-8fab-034789db3d85 (95 sh market day, submitted 14:38:51 UTC, filled 14:39:11 UTC avg $107.3796)
+- Trailing stop GTC: a88d6d89-4ffd-4342-9285-c112213e3320 (95 sh sell trail 10%, stop_price $96.273, hwm $106.97, expires 2027-03-15 20:00 UTC)
+
+**Runtime gate decisions (pre-mkt plan conditions re-validated at open):**
+- (a) ES not red > 0.5% → SPY $700.82 mid vs SPX Mon close 6984.58 (SPY implied +0.34%) → **PASS**
+- (b) Core PPI MoM ≤ +0.3% → Nov print +0.3% in-line → **PASS**
+- (c) ORCL no halt + tight spread → first-tick spread 8.4% (opening auction noise) → tightened to 1.10% by t+5min ($109.47/$108.27) → **PASS** (below plan's 1.5% abort threshold). Waited through auction before placing order.
+
+**STEP 3 hard-check — all pass:**
+- Positions after fill: 0 → 1 ≤ 6 ✓
+- Trades this week: 0 → 1 ≤ 3 ✓ (Wk-28 FRESH 1/3 used)
+- Position cost: $10,201.06 = **10.57% equity** ≤ 20% ✓
+- Position cost ≤ cash: $10,201.06 ≤ $96,475.79 ✓
+- Catalyst documented: ORCL Q2 earnings beat in RESEARCH-LOG 2026-12-15 ✓
+- PDT room: daytrade_count 0 + account equity $96,475 >> $25k PDT threshold → PDT not binding ✓
+- Instrument: stock ✓ (no options)
+
+**Plan deviation note — R:R compression on gap-up:** Pre-mkt plan computed R:R at $100.75 mid ($100 anchor for 95-sh HALF-size). At open, ORCL gapped +8.9% pre-first-trade and settled at ~$107 mid post-auction. Filled $107.3796 (near ask post-auction). Plan target $122 unchanged → reward $14.62/sh; stop at trail 10% = ~$10.70 risk/sh → R:R 1.29:1 at fill (vs plan 2.74:1). **Executed per task spec STEP 1 directive: "Do not re-litigate a qualifying idea with new caution here; this is the execution step, not a second judgment gate. Only the hard checks in STEP 3 may block a trade."** STEP 3 passes → trade executed. Thesis-break trigger ($93 OR PPI ≥ +0.5%) not hit → plan says proceed. Position cost ~10% equity remains HALF-size by cost %; share count held at plan's 95.
+
+**Account state post-trade:**
+- Equity: $96,475.79 → $96,428.80 (-0.05% on fill drag)
+- Cash: $96,475.79 → $86,274.73 (89.42%)
+- Positions: 0 → 1 (ORCL 10.53% mv)
+- Deployment: 0% → 10.53% (vs 75-85% target floor — under-deployment flag persists but partially mitigated)
+- GTC coverage: 1 trail-10% leg active (ORCL $96.273 hwm $106.97)
+
+**Sector posture (Wk-28 Day 2 post-open — unchanged from Mon EOD on blocks):** 1 AI-infra sub-sector position (ORCL 10.53% mv via XLK re-engagement on sub-sector momentum reset). Sectors blocked unchanged (XLE WTI sub-$90 Day 31+, semi/chip R:R-fail, defense reg-overhang, XLU hawkish-regime DEAD, gold miners, XLB counter-trend, XLI counter-trend, XLV/XLP defensive, financials 2-fail). 5 structural slots open / Wk-28 FRESH 1/3 used (2 remain) / 3 sessions remain (Wed 12/16 / Thu 12/17 / Fri 12/18).
+
+**Rule checks:** No cut-loser action (fresh entry; unrl -0.46% >> -7%); no tighten (unrl -0.46% << +15%); thesis intact (+8.9% gap from catalyst = thesis confirming, not breaking); GTC coverage established.
+
+**Watch items for midday/EOD:**
+- ORCL intraday range — first 30min gap-settlement volatility; trail 10% autocatches on any pullback below $96.27 (which would require -9.9% intraday reversal from current $106.97 hwm).
+- Plan thesis-break: if ORCL < $93, cut regardless of GTC.
+- R:R below 2:1 at this entry — tighter decision rules apply: cut at -7% ($99.86) manually if thesis invalidated pre-stop; no add.
