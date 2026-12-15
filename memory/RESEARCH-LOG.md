@@ -14323,3 +14323,33 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 
 ### Next Venue
 - **Market-open routine** (Tue 12/15 open): check PPI print, re-quote ORCL, verify ES, submit ORCL HALF-size (95 sh market buy) + $93 GTC stop if conditions hold. If any condition fails, log abort reason and hold cash.
+
+## 2026-12-15 — Midday Addendum (Wk-28 Day 2 / Tue 11:10 ET / post-ORCL-entry monitor / PPI-D0)
+
+**Account state at midday 11:10 ET:**
+- ORCL 95 sh @ $107.3796 avg → $108.2726 current
+- Unrealized: **+$84.84 / +0.832%** (intraday **+9.81%** vs Mon close $98.60 = catalyst-confirming gap)
+- Market value $10,285.90 / cost basis $10,201.06
+- GTC trail 10% active @ stop $97.938 / HWM $108.82 (id a88d6d89) — single leg, 95 sh reserved
+- Cash: ~$86,190 (89.3%) / Deployment 10.7% / Positions 1/6 / Wk-28 FRESH 1/3 used
+
+**Rule checks (all clean — NO ACTION):**
+- **STEP 3 cut losers:** ORCL unrl +0.832% >> -7% → no cut
+- **STEP 4 tighten winners:** ORCL unrl +0.832% << +15% → no tighten; GTC stays at trail 10% $97.938 (HWM $108.82)
+- **STEP 5 thesis check:** ORCL AI-infra momentum re-ignition thesis INTACT — price $108.27 well above $93 thesis-break level (+16.4% buffer); +9.81% intraday gap = catalyst confirmation, not break
+- **STEP 6 intraday research:** NOT triggered — ORCL +9.81% explained by overnight ORCL Q2 earnings catalyst (documented pre-mkt); no sharp unexplained action elsewhere (1 position only)
+- **STEP 7 notification:** SKIPPED per spec (no trade placed)
+
+**Entry note (retroactive from market-open routine):** Fill avg $107.38 was ~+6.6% above planned $100.75 midpoint — ORCL gapped harder than pre-mkt indication. Stop placed as 10% trailing ($97.938) rather than fixed $93; trailing stop provides HWM-ratchet upside vs fixed stop. R:R at current price: risk ~$10.33 to stop / reward ~$13.73 to $122 target = 1.33:1 (degraded from planned 2.74:1 by higher entry fill). Thesis-break level $93 unchanged.
+
+**Fresh buys at midday:** NONE — Wk-28 FRESH 1/3 used; 2 remain for Wed/Thu/Fri. No new qualifying setup emerged intraday: PPI print came in below/in-line (ORCL +9.81% gap confirms cool-side regime read), AI-infra sub-sector already captured via ORCL; AVGO/NVDA still fail Test 4 (R:R < 2:1) per pre-mkt analysis; no new catalyst-dated names on tape. HALF-SIZE enabling gate was activated at open (PPI event-day) — now consumed by ORCL fill. No rule-violation (each screened idea has specific named failed test).
+
+**Watch items for EOD:**
+- ORCL HWM ratchet above $108.82 → stop auto-ratchets above $97.938
+- +15% threshold = $123.49 (requires +14.0% further from current) → tighten-to-7% trigger
+- +20% threshold = $128.86 (requires +19.0% further from current) → tighten-to-5% trigger
+- Thesis-break intraday: ORCL < $93 → manual cut regardless of GTC (currently +16.4% buffer, no concern)
+- Sector read: XLK ETF recovery vs AI-infra sub-sector divergence
+- Wk-28 Day 2 EOD assessment: close vs midday + 2-sessions-remaining FRESH window (Wed 12/16, Thu 12/17, Fri 12/18)
+
+**Next venue:** EOD routine ~14:50-16:00 ET — ORCL close-basis assessment + any late-session HWM ratchet + Wk-28 Day 2 final.
