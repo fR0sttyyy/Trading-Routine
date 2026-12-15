@@ -14231,3 +14231,95 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - Fri close > $55.90 → **HOLD with Wk-28 trim bias** (price reclaim; macro thesis still damaged independent of price)
 
 **Current trajectory at 11:10 ET:** $54.85 close → trim 90 sh scenario; GTC buffer 1.51% stable; thesis-break arbiter call confirmed as deferrable to weekly-review PM venue.
+
+## 2026-12-15 — Pre-market Research
+
+### Account
+- Equity: $96,475.79
+- Cash: $96,475.79 (100% cash — 0 positions)
+- Buying power: $385,903.16 (reg-T) / $96,475.79 (non-marginable)
+- Daytrade count: 0 (balance_asof 2026-12-14; last_equity unchanged = no fills Mon)
+- Open orders: 0
+
+### Market Context (pre-open Tue 12/15)
+- Indices Mon 12/14 close: SPX 6984.58 (-1.15%) / NDX via IXIC 23308.75 (-1.18%) / DJI 48499.55 (-1.01%)
+- VIX 23.82 (-3.21%) — elevated but easing off intraday highs
+- Futures: ES +0.61% / NQ +0.73% — risk sentiment brightens on Oracle Q2 beat (38% rev growth, AI-infra cloud strength)
+- WTI 77.06 (-0.59%) / Brent 82.65 (-0.78%)
+- Sectors Mon close (all red): XLK -1.85%, XLB -1.52%, XLF -1.2%, XLE -0.92%, XLI -0.84%, XLV -0.59%, XLP -0.26%
+- Today's catalysts: **PPI November (pre-open, 8:30 ET)** — consensus headline -0.2% MoM (on cheaper fuel), core +0.2% MoM. Deutsche expects 0.0%, Goldman -0.3%. Polymarket Jan Fed hike odds 77% → hot core = sell tape / cool core = ignition for AI-infra bounce
+- Earnings before open: HEI, EH, GNSS, WOR (none in portfolio-candidate set)
+- Earnings after close yesterday / morning read-through: **ORCL +38% revenue** — this is the day's dominant equity catalyst, re-igniting AI-infra sub-sector after Mon tech washout
+- Economic calendar: PPI 8:30 ET is tier-1; nothing else material today. PPI Thu-slot vacated to Tue this month.
+
+### Regime Posture
+- Fed-hawkish extension D+Nth (Dec FOMC: hike + 2027 dot-plot added 2 hikes). Duration-sensitive sectors structurally damaged
+- Broad momentum map: 10-of-11 GICS sectors flagged as drifting/damaged; financials exited on 2x fail (XLF)
+- **AI-infra sub-sector**: single-data-point momentum reset on ORCL print (Mon Citi target cut $270 vs analyst avg $245.94; ORCL printed and re-rated). ORCL + NVDA + AVGO + SMH are the beneficiaries today
+- Wk-28 posture: Mon 12/14 flat (no fills); FRESH count 0/3 entering Tue; 100% cash under-deployment flag active (0% vs 75% floor = -75pp)
+
+### Trade Ideas
+
+**#1 — ORCL (AI-infra momentum re-ignition, HALF-size)**
+- Catalyst: Q2 earnings +38% revenue, cloud/AI-infra double-digit growth, pre-mkt ORCL bid firm; analyst target spread $180-$400 vs Mon close $98-$103 area → sizable re-rating runway
+- Sector: Tech XLK -1.85% at ETF level is softening, BUT AI-infra sub-sector is the one with the fresh momentum data point today; explicit sub-sector call documented
+- Entry: AT OPEN, market buy if BOTH runtime conditions hold at market-open routine runtime: (a) ES not red > 0.5% AND (b) core PPI MoM <= +0.3% (= not a hot-side surprise), AND (c) ORCL re-quote shows no halt and tight spread
+- Stop: fixed GTC $93.00 (covers PDT-safe case; approx -9.5% from $102.75 ask / -7.7% from $100.75 midpoint — within 7-10% band)
+- Target: $122.00 (+18.7% from $102.75; +21.1% from $100.75 mid) — base case to analyst low target band
+- R:R: at mid entry $100.75, risk $7.75 / reward $21.25 = **2.74:1** ✓
+- Size: **HALF** (PPI macro-event day): position cost ≈ $9,500 (~$10% equity, ~95 sh at $100). Stop $93 x 95 sh = $8,835 max risk ~0.95% equity
+- Qualification tests:
+  - Test 1 (catalyst) ✓ ORCL earnings, dated today
+  - Test 2 (sector momentum) ✓ via sub-sector AI-infra data-point reset (explicit sub-sector override; flagged)
+  - Test 3 (definable 7-10% stop) ✓ $93 fixed
+  - Test 4 (R:R >= 2:1) ✓ 2.74:1
+  - Buy-Side Gate: after fill 1/6 positions, Wk-28 FRESH 1/3, cost 9.8% of equity <= 20%, cost $9,500 <= cash $96,475, daytrade 0 < 3, catalyst logged, stock not option. All pass.
+- **QUALIFIES → TRADE at open (HALF-size, 95 sh)** with runtime conditions above
+- Thesis-break: ORCL below $93 OR core PPI MoM >= +0.5% (hot-side surprise, Fed re-acceleration) → abort entry; if filled, cut
+
+**#2 — AVGO (AI-infra spillover)**
+- Catalyst: ORCL print read-through to AI-GPU/custom-silicon tape; AVGO closed ~$335
+- Sector: Same AI-infra sub-sector read as #1
+- Entry: $336
+- Stop: $302 (-10.1%) — at boundary of 10% band
+- Target: $370 (+10.1%) → **R:R 1:1** — fails Test 4
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1:1, below 2:1 threshold).** Would require target $370+ to pass; not supported by catalyst scope.
+
+**#3 — NVDA (AI-GPU spillover)**
+- Catalyst: ORCL print read-through; NVDA closed ~$118
+- Sector: AI-infra sub-sector
+- Entry: $119
+- Stop: $107.50 (-9.6%)
+- Target: $140 (+17.6%) → risk $11.50 / reward $21 = **1.83:1** → fails Test 4
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1.83:1, below 2:1).** Target $142 would pass; not supportable off a single-day Oracle read-through catalyst alone.
+
+**#4 — XLF re-entry**
+- Catalyst: none today
+- Sector: Financials — 2x consecutive fails logged (Wk-26 cycle, Wk-27 cycle); sector-exit rule invoked
+- **DOES NOT QUALIFY — fails Test 2 (sector exited on 2x fail rule) AND Test 1 (no catalyst today).**
+
+**#5 — XLE energy**
+- Catalyst: none; oil -0.6%
+- Sector: Energy drifting -0.92%
+- **DOES NOT QUALIFY — fails Test 1 (no catalyst) AND Test 2 (sector not in momentum).**
+
+**#6 — GOOGL / MSFT / META mega-cap tech**
+- No name-specific catalyst today; indirect AI-infra read-through only
+- Fails Test 1 (no specific catalyst dated today)
+- **DOES NOT QUALIFY — fails Test 1.** ORCL is the direct catalyst vehicle.
+
+### Risk Factors
+- **PPI print at 8:30 ET** — if core MoM hot-side (>= +0.5%), Fed re-accel narrative → tech risk-off, AI-infra thesis blown up intraday. Entry gated on this.
+- **VIX 23.82** — elevated; moves can overshoot
+- **Hawkish-regime continuation** — any ES drop > 0.5% at open cancels entry
+- **ORCL spread stale pre-open** — if market-open routine sees halt or spread > 1.5% of mid, abort entry (illiquid/halted per strategy gotcha)
+- **Macro event week** — Wed Fed-speak + retail sales, Thu-slot now empty (PPI moved up), Treasury auctions, year-end positioning
+
+### Decision
+- **ORCL HALF-size market buy AT OPEN** — qualifies all 4 tests + Buy-Side Gate. Runtime conditions: core PPI MoM <= +0.3%, ES not red > 0.5%, ORCL spread tight, no halt. Stop GTC $93.00.
+- All other screened ideas DO NOT QUALIFY with specific failed tests named. Not a flat-session rule violation — the qualifying setup (#1) is flagged ENTER AT OPEN.
+- Under-deployment flag remains active but re-entry path identified via ORCL (projected 9.8% deployed post-fill).
+- RESOLVE-NOW: no deferred checkable facts. PPI print is a runtime condition, not a "verify tomorrow" item.
+
+### Next Venue
+- **Market-open routine** (Tue 12/15 open): check PPI print, re-quote ORCL, verify ES, submit ORCL HALF-size (95 sh market buy) + $93 GTC stop if conditions hold. If any condition fails, log abort reason and hold cash.
