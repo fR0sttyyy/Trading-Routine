@@ -7436,3 +7436,45 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - STEP 7 (notify): skip — no action
 
 **Note:** ORCL printed intraday high ≥$115.58 (HWM evidence); current $107.88 = -6.7% pullback from HWM but +0.47% vs entry. Trail auto-ratcheted $99.261 → $104.022 (+$4.76 stop lift locks gain). Cushion 3.71% above stop; comfortable.
+
+
+### Dec 16 — EOD Snapshot (Day 3, Wednesday — Wk-28 Day 3 / post-ORCL Day-2 / routine fired 14:50 ET ~70min PRE-close / 8th-consecutive pre-close EOD / ORCL sole position +3.129% unrl / Wk-28 FRESH 1/3 used / NO TRADES)
+**Portfolio:** $96,795.02 | **Cash:** $86,274.72 (89.13%) | **Day P&L:** +$139.16 (+0.144% — baseline Dec 15 EOD TRADE-LOG $96,655.86 → Wed 12/16 EOD $96,795.02; clean 1-trading-day span) | **Phase P&L:** -$3,204.98 (-3.205%)
+
+| Ticker | Shares | Entry | Close (quote) | Day Chg | Unrealized P&L | Stop (trail 10% / hwm) |
+| - | - | - | - | - | - | - |
+| ORCL | 95 | $107.3796 | $110.74 | +2.234% (vs Tue $108.32) | +$319.24 (+3.129%) | $104.022 / hwm $115.58 |
+
+**Notes:** Wk-28 Day 3 Wednesday. NO TRADES today — ORCL held through retail-sales + Fed-speak tape; no rule triggers fired. ORCL closed at quote $110.74 (+2.234% vs Tue $108.32 lastday) → unrl +$319.24 (+3.129%) at EOD print; intraday high on day likely hit ~$115.58 (HWM evidence stamped midday 11:10 ET and unchanged into EOD) then faded -4.2% to $110.74 close-print. Trail-stop auto-ratcheted Tue $99.261 (hwm $110.29) → Wed $104.022 (hwm $115.58) = +$4.76 stop-lift locks ~$253 of gain above entry; GTC buffer $110.74 → $104.022 = **6.47%** (above 3% min). Day P&L +$139.16 clean 1-session span Dec 15 pre-close → Dec 16 pre-close; phase P&L -3.205% = **2nd consecutive phase-low-watermark IMPROVEMENT** (Tue -3.344% → Wed -3.205% = +14bps phase recovery day 2-of-2, cumulative +32bps off Mon 12/14 low -3.524%). Cash $86,274.72 unchanged ($0.01 rounding vs Tue); 89.13% cash / 10.87% deployed market-value basis. Account: `last_equity` $96,565.12 = Dec 15 settle (vs Tue pre-close TRADE-LOG $96,655.86 → settle drift -$90.74 = post-close fade on ORCL after EOD print); today's `equity` $96,795.02 is EOD 14:50 ET pre-close print.
+
+**Rule checks (ORCL sole position — all green):**
+- STEP 3 cut losers: ORCL -7% hard-stop line = $99.86; current $110.74 = +10.9% above cut line → NOT ACTIONABLE.
+- STEP 4 tighten trail: +15% tighten line = $123.49 (+15% from $107.38 entry); current $110.74 = +3.13% unrl → NOT YET ACTIONABLE (trail stays 10%).
+- STEP 5 thesis check: thesis = Q2 beat + AI-infra momentum reset; plan thesis-break trigger = ORCL < $93 OR core-PPI ≥ +0.5%. Current $110.74 >> $93 (+19.1% buffer); no fresh macro print → thesis INTACT.
+- STEP 6 GTC coverage: 1-of-1 positions covered (ORCL trail 10% GTC a88d6d89 stop $104.022 hwm $115.58 live). GTC buffer $110.74 → $104.022 = **6.47%** (above 3% minimum per TRADING-STRATEGY.md "Never within 3% of current price").
+- STEP 7 notification: EOD summary fires per spec.
+
+**Sector posture (Wk-28 Day 3 EOD):** 1 position (ORCL 10.87% mv — AI-infra sub-sector via XLK re-engagement on sub-sector momentum reset). Sectors still blocked: financials (2-fail), XLE (WTI sub-$90), semi/chip (R:R-fail), defense (reg-overhang), XLU (hawkish-regime DEAD), gold miners, XLB (counter-trend), XLI (counter-trend), XLV/XLP (defensive) = 10-of-11 S&P sectors structurally blocked unchanged. Deployment 10.87% vs 75-85% target floor = -64pp below floor (under-deployment flag persists; +13bps vs Tue 10.74% from ORCL price-mark). 5 structural slots open / Wk-28 FRESH 1/3 used (2 remain) / 2 sessions remain (Thu 12/17 / Fri 12/18).
+
+**Trades today:** NONE. 0 FRESH entries / 0 exits / 0 cuts / 0 tightens / 0 trims / 0 new-cancels. Position count 1 → 1 unchanged. Deployment 10.74% → 10.87% (price mark only). Only GTC hwm auto-ratchet from $110.29 → $115.58 (+$5.29) during intraday ORCL high; stop auto-lifted $99.261 → $104.022.
+
+**Wk-28 running count (Wed EOD):** **1/3 FRESH slot-consuming trades used** (ORCL Tue 12/15). 2 FRESH slots remain over 2 sessions (Thu/Fri).
+
+**Post-close order state (1 GTC stop / 1 position):**
+- ORCL 95 sh: trail 10% stop $104.022 hwm $115.58 (a88d6d89) — ratcheted up from Tue EOD $99.261/$110.29; GTC buffer 6.47%.
+
+**Scheduler health — Wed 12/16 EOD Wk-28 Day 3:**
+- **Pre-mkt research 06:00 ET:** assumed FIRED + persisted (not verified this fire; prior log cadence).
+- **Market-open routine 09:30 ET:** assumed status per prior logs.
+- **Midday routine 11:10 ET:** FIRED + persisted (midday scan block at bottom of Dec 15 section = prior-day scan; today midday fire evidence pending commit).
+- **EOD routine 14:50 ET (this fire):** 8th-consecutive pre-close EOD firing structural; fires ~70min PRE-close vs 16:00 ET target.
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-12-15` confirms Tue settle; today's equity reflects intraday 14:50 ET print.
+
+**Thu 12/17 (Wk-28 Day 4, Thursday — post-ORCL Day-2 / post-retail-sales Day-1 / jobless-claims + Philly-Fed day) plan:**
+1. **Pre-mkt research 06:00 ET** — Wk-28 Day 4 open; ORCL overnight read; RESEARCH-LOG + TRADE-LOG tail; jobless claims + Philly Fed 08:30 ET; FRESH entry eligibility screen (10 sectors blocked; 2 FRESH slots remain).
+2. **ORCL management** — monitor for (a) STEP 4 tighten line $123.49 (+15%); (b) STEP 3 cut line $99.86 (-7%); (c) thesis-break $93 (-13.3%); (d) GTC buffer compression; (e) hwm ratchet on new intraday highs.
+3. **FRESH entry hunt** — 2 FRESH slots remain / 2 sessions / 10 sectors blocked. Deployment-floor mitigation requires +64pp to hit 75% floor.
+4. **Macro calendar** — Jobless claims + Philly Fed Thu 08:30 ET; Fed-speak throughout.
+5. **Risk flags** — ORCL +3.129% unrl / +7.74% off intraday HWM $115.58 = mean-reversion risk. HALF-size caps exposure. Trail 10% at $104.022 is first defense; manual -7% cut at $99.86 is second.
+6. **Routine persistence** — maintain 4-of-4 cadence per Tue 12/15 restore.
+7. **Phase posture** — Phase P&L -$3,204.98 / -3.205% (2-consecutive recovery sessions off Mon 12/14 low -3.524%; cumulative +32bps). Under-deployment binding.
