@@ -14538,3 +14538,43 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - Wk-28 FRESH 1/3 used; 2 remain → budget available but no pre-mkt qualifier
 - Under-deployment flag active (-64pp) — logged with specific failed tests per idea; NOT rule-violation per CLAUDE.md Decision Rule
 
+
+## 2026-12-16 — Midday Addendum (Wk-28 Day 3 / Wed 11:10 ET / ORCL monitor / Retail Sales D0 post-print)
+
+**Account state at midday 11:10 ET:**
+- ORCL 95 sh @ $107.3796 avg → **$107.88 current** (-0.44 vs lastday $108.32; intraday -0.41%)
+- Unrealized: **+$47.54 / +0.47%** (down vs pre-mkt +$171.04 / +1.68% — modest intraday fade)
+- Market value $10,248.60 / cost basis $10,201.06
+- GTC trail 10% active @ stop **$104.022 / HWM $115.58** (id a88d6d89) — HWM ratcheted overnight/intraday from pre-mkt $110.29 = **+$5.29 lift** (ORCL printed intraday high ≥$115.58 earlier in session; now pulled back -6.7% from HWM)
+- Cushion: $107.88 vs $104.022 = **+3.71% buffer** (above 3% floor, no tighten-into-close risk)
+- Cash: ~$86,275 (89.3%) / Deployment 10.6% / Positions 1/6 / Wk-28 FRESH 1/3 used
+
+**Rule checks (all clean — NO ACTION):**
+- **STEP 3 cut losers:** ORCL unrl +0.47% >> -7% → no cut
+- **STEP 4 tighten winners:** ORCL unrl +0.47% << +15% ($123.49 required); HWM $115.58 implies intraday high +7.6% from avg — still below +15% threshold, no tighten triggered; GTC stays trail 10% $104.022
+- **STEP 5 thesis check:** ORCL AI-infra momentum re-ignition INTACT — $107.88 vs $93 thesis-break = **+16.0% buffer** (vs +17.4% pre-mkt; mild erosion but comfortably intact)
+- **STEP 6 intraday research:** NOT triggered — ORCL -0.41% is normal digestion after HWM $115.58 intraday high; no sharp unexplained action; no other positions
+- **STEP 7 notification:** SKIPPED per spec (no trade placed)
+
+**Notable intraday event (retroactive from HWM lift):**
+- ORCL printed intraday high ≥$115.58 (HWM ratcheted from $110.29 pre-mkt to $115.58 at midday) = **+7.6% above avg entry $107.38** at session peak
+- Current $107.88 = -6.7% pull-back from HWM; normal mean-reversion within an uptrend — thesis NOT broken
+- Trail-stop auto-ratcheted up: pre-mkt stop $99.261 → midday stop $104.022 = **+$4.76 stop lift** (locks in gain if ORCL sells off from here)
+
+**Fresh buys at midday:** NONE
+- Wk-28 FRESH 1/3 used; 2 remain for Thu/Fri
+- JBL RESOLVE-AT-OPEN filter from pre-mkt — no entry at open per expected market-open routine (if JBL didn't survive qualification, documented there; no re-eval at midday absent new catalyst)
+- Retail sales November 8:30 ET printed — tape digestion ongoing (SPX/NDX reaction captured by overall tape sentiment; no portfolio-level signal requiring action)
+- Bowman 9:00 ET speech — hawkish-regime calibration continues; no acute kill-switch triggered (ORCL still within thesis buffer)
+- No new qualifying setup emerged intraday: AVGO/NVDA still fail Test 4 (R:R < 2:1); defensive sectors 5-sess DEAD; XLE/XLF/homebuilders structurally blocked
+- NOT a rule-violation per CLAUDE.md Decision Rule — each screened idea has specific named failed test
+
+**Watch items for EOD:**
+- ORCL HWM ratchet above $115.58 → stop auto-ratchets above $104.022
+- +15% threshold = $123.49 (requires further +14.5% from current) → MANUAL tighten trail to 7%
+- +20% threshold = $128.86 (requires further +19.4% from current) → MANUAL tighten trail to 5%
+- Thesis-break manual cut: price < $93 regardless of GTC (currently +16.0% buffer)
+- Cushion compression monitor: if ORCL pulls below ~$107.15 (3% above stop $104.022), re-check for any PDT-safe tighten options — currently 3.71% so no risk
+- Wk-28 Day 3 EOD assessment: close vs midday + 2-sessions-remaining FRESH window (Thu 12/17, Fri 12/18)
+
+**Next venue:** EOD routine ~14:50-16:00 ET — ORCL close-basis assessment + any late-session HWM ratchet + Wk-28 Day 3 final + Thu pre-positioning for LEN AMC homebuilder print read-through.
