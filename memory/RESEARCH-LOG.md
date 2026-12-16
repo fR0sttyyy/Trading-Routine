@@ -14353,3 +14353,188 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - Wk-28 Day 2 EOD assessment: close vs midday + 2-sessions-remaining FRESH window (Wed 12/16, Thu 12/17, Fri 12/18)
 
 **Next venue:** EOD routine ~14:50-16:00 ET — ORCL close-basis assessment + any late-session HWM ratchet + Wk-28 Day 2 final.
+
+## 2026-12-16 — Pre-market Research
+
+### Account
+- Equity: $96,646.82 (+$81.70 vs last_equity $96,565.12 Tue settle)
+- Cash: $86,274.72 (89.3% cash)
+- Buying power: $374,140.76 (reg-T) / $91,460.77 (non-marginable)
+- Daytrade count: 0 (balance_asof 2026-12-15)
+- Positions: 1/6 — ORCL 95 sh @ $107.38 avg → $109.18 current (+1.68% / +$171.04)
+- Open orders: 1 — ORCL trailing stop 10% GTC, stop $99.261, HWM $110.29 (ratcheted overnight from $108.82 Tue midday)
+
+### Market Context (pre-open Wed 12/16)
+- Indices Tue 12/15 close: SPX 6893.46 (-1.3%) / IXIC 23106.43 (-0.87%) / DJI 47713.51 (-1.62%)
+- VIX 24.59 (-3.19%) — elevated 8th session >20
+- Futures: ES +0.56% / NQ +1.12% — risk sentiment firms; AI-infra tape carryover from Tue ORCL alpha
+- WTI 77.29 (+1.59%) / Brent 83.12 (+1.64%) — modest crude bounce off recent lows (sub-$80 Day 35+)
+- Sectors Tue close (all red): XLE -2.26% (worst), XLB -2.24%, XLI -1.83%, XLF -1.58%, XLV -1.41%, XLP -1.29%, **XLK -0.78% (least-bad; AI-infra sub-sector held relative)**
+- Today's catalysts: **Retail Sales November 8:30 ET** (tier-1 consumer-demand print) + **Fed VC Bowman speech 9:00 ET** at Yale CEO Summit on monetary policy. NY Fed Williams mentioned "further tightening" — hawkish extension continues.
+- Earnings before open: JBL (Jabil), TTC (Toro), ABM — none AI-infra or portfolio candidates
+- Earnings after close: LEN (Lennar) — homebuilder, rate-sensitive; hawkish headwind
+- Economic calendar: Retail sales 8:30 ET tier-1; Bowman 9:00 ET; Treasury auctions; Flash PMIs (global) ahead of central bank decisions
+
+### Regime Posture
+- Fed-hawkish extension D+Nth continues (Dec FOMC hike + 2027 dot-plot added 2 hikes). Hawkish-rhetoric carry via Williams "further tightening" Tue
+- VIX 24.59 8th session >20 elevated regime
+- 10-of-11 GICS sectors damaged/drifting; XLK least-bad Tue (-0.78%) confirms AI-infra sub-sector relative strength
+- Wk-28 posture: Day 3; FRESH 1/3 used (ORCL Tue); 2 remain for Wed/Thu/Fri
+- Deployment 10.7% vs 75% floor = -64pp under-deployment flag active; exit path identified via any additional qualifying setup
+
+### Trade Ideas Screened (Wed 12/16 — each tagged per CLAUDE.md Decision Rule)
+
+**#1 — ORCL ADD (scale existing 95 sh to 2x)**
+- Catalyst: carryover Mon AMC earnings + Tue analyst applause; CNBC "Oracle pops 10% as analysts applaud earnings momentum"
+- Position after add: $20.6k+ cost basis = >21% of $96.6k equity = **BREACHES 20% position cap**
+- Also: catalyst already captured at initial fill; no NEW dated catalyst
+- **DOES NOT QUALIFY — fails Buy-Side Gate (position cost >20% equity cap). Also Test 1 (no fresh dated catalyst — Mon earnings already consumed by Tue entry).**
+
+**#2 — JBL (Jabil) pre-open earnings**
+- Catalyst: Q1 earnings 8:30 ET today — electronics manufacturing (enterprise/AI-adjacent server fabrication)
+- Print unknown at pre-mkt venue; cannot compute R:R or sector-momentum transmission pre-print
+- **DOES NOT QUALIFY — fails Test 1 at pre-mkt (catalyst exists but outcome unknown until 8:30 ET print). Market-open routine can re-evaluate post-print if print supports AI-infra read-through; flagged as RESOLVE-AT-OPEN candidate contingent on print + tape.**
+
+**#3 — LEN (Lennar) AMC earnings**
+- Homebuilder — rate-sensitive sector
+- Hawkish regime D+Nth + Williams "further tightening" rhetoric = sector structurally headwinded
+- **DOES NOT QUALIFY — fails Test 2 (homebuilder sector in hawkish-regime damaged momentum). Also Test 1 (catalyst = AMC print, not actionable at pre-mkt venue for same-session entry).**
+
+**#4 — AVGO (AI-infra spillover continuation)**
+- Catalyst: ORCL tape read-through; NQ futures +1.12% pre-open
+- Entry hypothetical ~$336, stop ~$302 (-10.1%), target ~$370 (+10.1%) → **R:R 1:1**
+- Unchanged from Tue pre-mkt: target $400+ not supportable off single-day ORCL read-through catalyst alone
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1:1, below 2:1 threshold).**
+
+**#5 — NVDA (AI-GPU spillover continuation)**
+- Catalyst: ORCL tape read-through; NQ +1.12% pre-open
+- Entry hypothetical ~$119, stop ~$107.50 (-9.6%), target ~$140 (+17.6%) → **R:R 1.83:1**
+- Same as Tue — target $142+ needed to pass Test 4; not supportable off single read-through
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1.83:1, below 2:1 threshold).**
+
+**#6 — XLE / Energy single-names**
+- Catalyst: WTI +1.59% Tue → Wed modest bounce, but sub-$80 Day 35+; Tue XLE -2.26% = sector-worst
+- **DOES NOT QUALIFY — fails Test 2 (XLE sector-worst Tue; WTI sub-$80 demand-destruction regime continues) AND Test 1 (no sector-specific catalyst dated today).**
+
+**#7 — XLF re-entry**
+- Catalyst: none today
+- Sector: 2x consecutive fail rule invoked (Wk-26 cycle, Wk-27 cycle); sector-exit active
+- **DOES NOT QUALIFY — fails Test 2 (sector exited on 2x fail rule) AND Test 1 (no catalyst).**
+
+**#8 — Crypto-adjacent (COIN, MARA)**
+- Tavily: "declines in crypto stocks" Tue = NEGATIVE catalyst
+- **DOES NOT QUALIFY — fails Test 1 (negative catalyst) AND Test 2 (sector in damaged momentum).**
+
+**#9 — Defensive (XLV, XLP, XLU)**
+- 5+ session confirmed DEAD from Wk-27 analysis; Tue extended (XLV -1.41%, XLP -1.29%)
+- **DOES NOT QUALIFY — fails Test 2 (defensive rotation 5+ session DEAD confirmed).**
+
+**#10 — IWM (small-caps)**
+- Risk-off regime + hawkish extension; Dow -500 pts Tue = broad risk-off; small-caps high-beta down
+- **DOES NOT QUALIFY — fails Test 2 (risk-off regime headwinds small-caps; no RS lead).**
+
+**#11 — Retail (XRT, WMT, COST, TGT) — retail sales pre-mkt runtime**
+- Catalyst: Retail sales November 8:30 ET — post-print unknown pre-open
+- Sector: Consumer discretionary/staples in hawkish-regime damaged momentum (XLP -1.29% Tue, defensive 5-sess DEAD)
+- **DOES NOT QUALIFY — fails Test 1 at pre-mkt (print outcome unknown) AND Test 2 (sector not in momentum).**
+
+**Summary:** 0/11 ideas qualify. All fail with SPECIFIC NAMED test per CLAUDE.md Decision Rule.
+
+**RESOLVE-NOW check applied:**
+- JBL #2 — print at 8:30 ET is runtime-resolvable at market-open routine (post-print + tape + R:R); flagged for routine re-evaluation
+- All other failures are structural pre-session (sector regime, Test 4 R:R math, Test 1 missing catalyst); no deferrable checkable facts
+- No "verify tomorrow" deferrals needed
+
+**NOT a flat-session violation** — every screened idea has specific failed test; ORCL position actively held with intact thesis + GTC trailing.
+
+### Position Management (ORCL)
+
+**Current state:** 95 sh @ $107.38 avg → $109.18 current / +1.68% / +$171.04 unrl
+- GTC trail 10% $99.261 (HWM $110.29, ratcheted overnight from Tue midday $108.82 = +$1.47 HWM lift)
+- Cushion: $109.18 vs $99.261 = +9.97% buffer (within 3% min easily; no tighten triggered)
+- Thesis-break level $93.00 — current $109.18 = +17.4% buffer = INTACT
+
+**Rule checks:**
+- STEP 3 cut losers: +1.68% >> -7% → no cut
+- STEP 4 tighten winners: +1.68% << +15% → no tighten; GTC stays trail 10% $99.261
+- Thesis intact per overnight analyst applause reinforcement (CNBC + heygotrade coverage)
+
+**Ratchet thresholds (for runtime monitoring):**
+- HWM ratchet above $110.29 → stop auto-ratchets above $99.261
+- +15% threshold = $123.49 (requires further +13.1% from current) → tighten trail to 7%
+- +20% threshold = $128.86 (requires further +18.0% from current) → tighten trail to 5%
+- Thesis-break manual cut: price < $93 regardless of GTC
+
+### Risk Factors — Wed 12/16 (Wk-28 Day 3 / Retail Sales D0 / Fed-speak day)
+1. **Retail Sales November 8:30 ET** — hot print (strong consumer) = Fed re-accel signal, hawkish extension headwind; cold print = recession-flag headwind. Dual-risk asymmetric.
+2. **Fed VC Bowman 9:00 ET** — hawkish speaker; "monetary policy" theme at Yale CEO Summit; Williams "further tightening" Tue rhetoric carry
+3. **VIX 24.59 8th session >20** — elevated-regime; intraday overshoots likely
+4. **Hawkish-regime D+Nth continuation** — 10-of-11 sectors damaged; AI-infra sub-sector sole momentum pocket via ORCL
+5. **ORCL stale quote spread** — pre-open quote ap $115.28 / bp $104.51 = ~9.8% of mid; runtime re-quote required before any ORCL action
+6. **WTI sub-$80 Day 35+** — demand-destruction signal consistent with recession-warning yield-curve
+7. **LEN AMC earnings** — homebuilder rate-sensitive; market read for Thu-session positioning
+8. **Flash PMIs global** — ahead of central bank decisions; equity-tape secondary read
+9. **Crypto stocks declining** — risk-sentiment mild headwind
+10. **Under-deployment 10.7% vs 75% floor = -64pp** — flagged; exit path via future qualifying setups Wed/Thu/Fri
+11. **PDT clean (daytrade 0)** — no constraint
+
+### Sector Posture (Wk-28 Day 3 pre-open)
+- **Owned (10.7% mv):** ORCL 95 sh (AI-infra sub-sector; thesis INTACT; +1.68% unrl; GTC trail 10% $99.261 cushion +9.97%)
+- **5 structural slots open** / 89.3% cash / **Wk-28 FRESH 2/3 available** for Wed/Thu/Fri
+- **Blocked (10):** XLE (WTI sub-$80 Day 35+), XLF (2x fail sector-exit), XLV/XLP/XLU (defensive 5+ sess DEAD), XLB/XLI (hawkish-regime damaged), IWM (risk-off small-cap), GLD/TLT (hawkish duration-sell), crypto (negative catalyst), homebuilders (hawkish rate-sensitive)
+- **AI-infra adjacency Test 4 math-blocked:** AVGO (R:R 1:1), NVDA (R:R 1.83:1) — single-day ORCL read-through not catalyst-scope enough
+- **Re-qualify triggers for watchlist:**
+  - JBL 8:30 ET print + AI-infra server fabrication tape confirmation = RESOLVE-AT-OPEN candidate
+  - ORCL continuation above $115 with tight spread + accompanying AI-infra sub-sector RS lead = adjacency re-math
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine Wed 09:30 ET)
+
+**No FRESH buy instructions today pre-open.** 0/11 ideas qualify at pre-mkt venue.
+
+**Market-open routine Wed 09:30 ET conditional checks:**
+
+1. **ORCL position monitor (PRIMARY):**
+   - If price < $99.261 → GTC auto-fires server-side; routine confirms fill via `orders` endpoint, updates TRADE-LOG with exit, posts ClickUp exit summary
+   - If price > $110.29 → HWM ratchets; stop auto-lifts above $99.261 (server-side)
+   - If price > $123.49 (+15% threshold) → MANUAL tighten trail to 7% (cancel existing GTC, submit new trailing_stop trail=7%)
+   - If price < $93.00 → MANUAL cut (thesis-break); cancel GTC, submit market sell 95 sh; log thesis-break
+   - Else: HOLD; no action
+
+2. **JBL post-print evaluation (SECONDARY — contingent):**
+   - Resolve at market-open after 8:30 ET print lands
+   - QUALIFIES only if ALL: (a) JBL print beats (EPS + rev); (b) AI-infra read-through plausible (server/network fabrication commentary); (c) R:R >= 2:1 computable with 7-10% stop; (d) sector-momentum confirmation via XLK + ORCL morning tape; (e) retail sales not hot-side shock (core > +0.6% MoM = Fed re-accel kill-switch); (f) Bowman 9:00 ET not aggressively hawkish beyond Williams baseline
+   - If QUALIFIES: HALF-SIZE (macro-event day with retail sales + Bowman) → approx $9.5k cost at computed entry; stop at computed 7-10% below; GTC trailing
+   - If DOES NOT QUALIFY: log specific failed test per Decision Rule; hold cash
+
+3. **Retail sales shock monitor:**
+   - Hot-side (core > +0.6% MoM): expect tech risk-off; ORCL thesis-pressure (monitor $93 break risk); defer any add
+   - Cold-side (headline < 0% MoM): expect defensive bid (but 5-sess DEAD = fade likely); monitor
+
+**Midday routine ~11:10 ET:**
+- ORCL position check (unrl, cushion, HWM ratchet)
+- Post-Bowman digest (hawkish-regime calibration)
+- Retail-sales D0 tape read
+- Fresh buys: ONLY if JBL #2 or new emergent qualifier survived market-open filter
+- Wk-28 FRESH 2/3 remain → full week-slot budget available for Wed/Thu/Fri
+
+**EOD routine (expected ~14:50-16:00 ET per rolling cadence):**
+- ORCL Wk-28 Day 3 close assessment + HWM final print
+- Wed close vs Tue close delta (momentum confirmation vs fade)
+- Thu-session pre-positioning (LEN AMC print read-through)
+
+### Scheduler Health
+- **Pre-mkt research 06:33 ET Wed 12/16:** THIS entry fire (fired 12:33 UTC = 07:33 ET, actually ~2 hrs post-schedule — note structural drift)
+- **Tue 12/15 recap:** pre-mkt (Tue entry present); market-open (ORCL fill confirmed at 09:39 ET per order timestamp 14:39 UTC); midday (Tue addendum present); EOD inferred present (Wk-28 Day 2 close captured in Tue addendum)
+- **Carry:** 6-week weekly-review backlog persists (Wk-16/17/18/22/23/24 + Wk-25 completed + Wk-26 verification + Wk-27 compound item). HIGH severity carry continues.
+- Data integrity: Alpaca account + positions + orders + context + ORCL quote + 4 news queries (catalysts + earnings + econ-cal + ORCL) all fetched cleanly; no exits 3/4 (no WebSearch fallback); balance_asof 2026-12-15 confirms Tue settle.
+
+### Wed 12/16 (Wk-28 Day 3) — Action Plan
+**Primary action: HOLD ORCL; MONITOR runtime conditions; NO pre-mkt orders**
+
+- ORCL 95 sh / +1.68% unrl / GTC trail 10% $99.261 HWM $110.29 (ratcheted overnight)
+- Market-open 09:30 ET: ORCL continuation + JBL post-print filter (RESOLVE-AT-OPEN) + retail sales shock monitor + Bowman 9:00 ET digest
+- Midday 11:10 ET: ORCL check + post-Bowman + retail-sales D0 tape + fresh buy only if JBL filter survives
+- EOD ~14:50-16:00 ET: ORCL Day-3 close + Thu pre-positioning for LEN AMC
+- Wk-28 FRESH 1/3 used; 2 remain → budget available but no pre-mkt qualifier
+- Under-deployment flag active (-64pp) — logged with specific failed tests per idea; NOT rule-violation per CLAUDE.md Decision Rule
+
