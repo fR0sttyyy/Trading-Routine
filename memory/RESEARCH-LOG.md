@@ -14578,3 +14578,207 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - Wk-28 Day 3 EOD assessment: close vs midday + 2-sessions-remaining FRESH window (Thu 12/17, Fri 12/18)
 
 **Next venue:** EOD routine ~14:50-16:00 ET — ORCL close-basis assessment + any late-session HWM ratchet + Wk-28 Day 3 final + Thu pre-positioning for LEN AMC homebuilder print read-through.
+
+
+## 2026-12-17 — Pre-market Research
+
+### Account
+- Equity: $97,283.32 (+$328.70 vs last_equity $96,954.62 Wed settle)
+- Cash: $86,274.72 (88.7% cash) / Buying power: $375,922.96 (reg-T) / $91,779.02 (non-marginable)
+- Daytrade count: 0 (balance_asof 2026-12-16 = confirmed Wed settle)
+- Positions: 1/6 — ORCL 95 sh @ $107.3796 avg → $115.88 current (+7.92% / +$807.54 unrl)
+- Open orders: 1 — ORCL trailing stop 10% GTC, stop $104.022, HWM $115.58 (id a88d6d89; ratcheted from Tue $99.261/$110.29 → Wed $104.022/$115.58 overnight; now at parity with current price — any further ratchet triggers stop lift above $104.022)
+
+### Market Context (pre-open Thu 12/17)
+- Indices Wed 12/16 close: SPX 6974.08 (-0.15%) / IXIC 23448.498 (**+1.48%**) / DJI 47916.42 (-1.20%) — tech leadership diverging from blue-chip + cyclical
+- VIX **21.95 (-7.66%)** — FIRST sub-22 close since Wk-26 start; vol-regime 8-session >20 streak BROKEN; risk-on signal
+- Futures: ES **+1.31%** / NQ **+1.97%** — strong tech-led risk-on open setup
+- WTI **79.92 (+2.54%)** / Brent 86.57 (+2.33%) — crude bounces off sub-$80 Day 35; **first retest of $80 psychological level in 36 sessions**
+- Sectors Wed close: **XLK +2.99% (BEST)** / XLF +0.68% / XLI +0.58% / XLE +0.40% / XLV +0.26% / XLB -0.13% / XLP -0.20% — tech-led session with cyclical bid + defensive drag
+- Today's catalysts: **Jobless Claims 08:30 ET (tier-1 labor print)** + Philly Fed Mfg Index 08:30 ET + **MU Q1 FY2027 earnings AMC (binary print)** + NKE Q2 earnings AMC
+- Earnings AMC: **MU (Micron)** — options pricing ~10-15% move; see MU-Apple $8.5B deal catalyst below. **NKE (Nike)** — options pricing 8.4% move. **LEN print landed Wed AMC** (homebuilder, no portfolio read).
+- News catalyst (confirmed): **Micron + Apple expand partnership — $8.5B direct commitments** for Virginia-made memory for Apple 5G modems (press release 08:15 UTC Wed). MU +7.9% Wed close; **SOX +6%** sector-wide; NVDA +3.4%; AMD/AVGO bid in sympathy. US reportedly open to expanded chip exports to China = secondary catalyst.
+- Counter: "Nvidia hits new lows" Wed reporting — analyst targets being cut (StoneX $270→$200). Semi-rally divergence: MU-specific vs NVDA-weakening = mixed sub-sector read.
+
+### Regime Posture
+- **Vol-regime 8-sess >20 streak BROKEN** (VIX 21.95 Wed close = first sub-22 in month+) — risk-on signal
+- NQ +1.97% pre-open + XLK +2.99% Wed = tech momentum confirmation Day 1
+- Semi/chip sub-sector: Wk-28 Day 4 fresh catalyst (MU-Apple deal + policy) = **single-day rally**; needs follow-through for Test 2 sector-momentum unlock
+- WTI retest $80 after 36 sessions sub-$80 = potential XLE regime-shift Day 1 (not confirmed; needs multi-session hold above $80)
+- Wk-28 posture: Day 4; FRESH 1/3 used (ORCL Tue); 2 remain for Thu/Fri
+- Deployment 11.3% vs 75% floor = -64pp under-deployment flag active
+
+### Trade Ideas Screened (Thu 12/17 — each tagged per CLAUDE.md Decision Rule)
+
+**#1 — ORCL ADD (scale 95 → 170 sh)**
+- Catalyst: Wed close $110.74 → $115.88 current (+4.6% overnight); "Oracle vs Meta: the funding question just changed hands" Seeking Alpha Thu 11:00 UTC
+- Position after add: 170 sh × $115 ≈ $19.6k cost = **20.1% of $97.3k equity = BREACHES 20% position cap**
+- Also: catalyst scope = Mon Q2 earnings already consumed at Tue entry fill; no fresh name-specific Thu catalyst
+- **DOES NOT QUALIFY — fails Buy-Side Gate (position cost >20% equity cap) AND Test 1 (catalyst = continuation narrative not fresh dated catalyst).**
+
+**#2 — NVDA (semi-rally spillover)**
+- Catalyst: SOX +6% Wed on MU-Apple + US-China chip export expansion
+- Wed close ~$123 (NVDA +3.4% rally day); bp $117.91 / ap $130.14 post-close stale spread
+- Entry $123, stop $111 (-9.8%, within 7-10% band), target $146 → R:R = $23/$12 = **1.92:1** → **fails Test 4** (below 2:1)
+- To pass Test 4: target $148+ needed (+20% from entry); 1-day semi-catalyst doesn't support +20% without follow-through; **counter-narrative** = "NVDA new lows" analyst cuts Wed (StoneX $270→$200)
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1.92:1 below 2:1 threshold).**
+
+**#3 — AVGO (AI-infra + semi spillover)**
+- Catalyst: ORCL continuation + semi-rally beta
+- Midpoint ~$363 (bp $344.28 / ap $381.36 stale)
+- Entry $363, stop $327 (-10%), target $399 (+10%) → **R:R 1:1** fails Test 4
+- Unchanged from Tue/Wed — target $400+ not supportable on single-day semi catalyst
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1:1).**
+
+**#4 — AMD (semi-rally participant)**
+- Catalyst: SOX +6% Wed; AMD up in sympathy
+- Midpoint ~$454 (bp $431.28 / ap $477.18 stale)
+- Entry $454, stop $408 (-10%), target $500 (+10%) → **R:R 1:1** fails Test 4
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1:1).**
+
+**#5 — MU (Micron — Apple deal creator + AMC earnings tonight)**
+- Catalyst: MU-Apple $8.5B deal Wed 08:15 UTC + MU Q1 FY2027 earnings AMC today
+- **Binary event risk** — earnings print tonight; options pricing ~10-15% move = asymmetric gap risk either direction
+- Pre-print entry = NOT a defined-risk setup (10% stop insufficient vs event gap risk)
+- **DOES NOT QUALIFY — fails Test 3 (cannot definably stop within 7-10% band through binary earnings print) AND Test 4 (R:R math uncomputable pre-print).**
+- **RESOLVE-NOW flag applied:** post-print analysis moves to Fri 12/18 pre-mkt routine. If MU prints beat + guides up AND tape confirms +5-15% post-print without exceeding +20% gap, Fri ENTER AT OPEN candidate with recomputed R:R.
+
+**#6 — SMH / SOXX semi ETF basket**
+- Catalyst: SOX +6% Wed broad semi rally (MU-Apple + policy)
+- SOXX cleanest quote: bp $137.36 / ap $137.56 (0.15% spread) ≈ $137.46
+- Entry $137.50, stop $123.75 (-10%), target $165 (+20%) → R:R = $27.50/$13.75 = **2.00:1** at threshold
+- Catalyst scope question: single-day SOX +6% supporting ETF +20% over swing window (~2-3 weeks) is ambitious; recent SOXX high context unknown; without confirmation of structural semi recovery, +20% lacks catalyst scope
+- **DOES NOT QUALIFY — fails Test 4 (R:R 2.00:1 exactly at threshold but requires ambitious +20% move not justified by single-day catalyst scope; threshold-grazing fails spirit of Test 4).** Also Test 1 — SOXX has no name-specific catalyst (ETF basket read through).
+
+**#7 — NKE (Nike AMC earnings)**
+- Catalyst: Nike Q2 AMC earnings; options pricing 8.4% move
+- **Binary event risk** pre-print — same analysis as MU
+- Consumer discretionary not in confirmed momentum (XLY not top-3 Wed; defensive 5-sess DEAD)
+- **DOES NOT QUALIFY — fails Test 3 (binary print = stop undefinable at 7-10%) AND Test 2 (sector momentum weak).**
+
+**#8 — XLE re-engagement (WTI $80 retest)**
+- Catalyst: WTI +2.54% to $79.92 = first retest of $80 in 36 sessions
+- XLE +0.4% Wed — muted response to oil rally; sector-level confirmation weak
+- Fails Test 2 structurally — WTI retest-only not break-and-hold; need multi-session WTI > $80 confirmation + XLE outperformance before Test 2 unlocks
+- **DOES NOT QUALIFY — fails Test 2 (sector still in damaged regime; WTI retest Day 1 not confirmation).**
+
+**#9 — XLF re-entry**
+- 2x consecutive fail rule invoked (Wk-26 cycle, Wk-27 cycle) → sector-exit active
+- **DOES NOT QUALIFY — fails Test 2 (sector exited on 2x fail rule) AND Test 1 (no catalyst).**
+
+**#10 — Defensive (XLV, XLP, XLU)**
+- Confirmed DEAD 5+ sessions; Wed muted (XLV +0.26%, XLP -0.20%) = no momentum signal
+- **DOES NOT QUALIFY — fails Test 2 (defensive rotation DEAD confirmed).**
+
+**#11 — IWM small-caps / crypto-adjacent**
+- Risk-on tape pre-open but no small-cap RS lead; crypto not surveyed today
+- **DOES NOT QUALIFY — fails Test 1 (no dated catalyst) AND Test 2 (no sector RS confirmation).**
+
+**Summary:** 0/11 ideas qualify. All fail with SPECIFIC NAMED test per CLAUDE.md Decision Rule.
+
+**RESOLVE-NOW check applied:**
+- MU #5 — binary print tonight; Fri 12/18 ENTER AT OPEN candidate pending post-print. NOT a deferrable checkable fact for Thu session — print happens AMC, can only be evaluated Fri.
+- NKE #7 — same binary analysis; Fri 12/18 candidate
+- All other failures structural (R:R math, sector regime, Test 1 missing catalyst); no deferrable facts
+
+**NOT a flat-session violation** — every screened idea has specific failed test; ORCL position actively held with intact thesis + GTC trailing stop at HWM parity (ratchet-primed on any new intraday high).
+
+### Position Management (ORCL)
+
+**Current state:** 95 sh @ $107.38 avg → $115.88 current / +7.92% / +$807.54 unrl
+- GTC trail 10% $104.022 (HWM $115.58 — price now at/above HWM; auto-ratchet primed)
+- Cushion: $115.88 vs $104.022 = **+11.4% buffer** (well above 3% min)
+- Thesis-break level $93.00 — current $115.88 = **+24.6% buffer** = INTACT (strongest buffer since entry)
+
+**Rule checks:**
+- STEP 3 cut losers: +7.92% >> -7% → no cut
+- STEP 4 tighten winners: +7.92% << +15% ($123.49 needed) → no tighten yet; GTC stays trail 10% $104.022
+- STEP 5 thesis check: AI-infra momentum re-ignition INTACT; "ORCL vs META: funding question changed hands" Seeking Alpha Thu reinforces thesis-positive narrative; no fresh bearish datapoint
+- STEP 6 GTC coverage: 1-of-1 positions covered; ratchet-primed
+
+**Ratchet thresholds (runtime monitoring):**
+- HWM ratchet above $115.58 → stop auto-ratchets above $104.022
+- +15% threshold = $123.49 (+$7.61 further / +6.6%) → tighten trail to 7% MANUAL
+- +20% threshold = $128.86 (+$12.98 further / +11.2%) → tighten trail to 5% MANUAL
+- Thesis-break manual cut: price < $93 regardless of GTC
+
+### Risk Factors — Thu 12/17 (Wk-28 Day 4 / Jobless Claims D0 / MU + NKE AMC prints)
+1. **Jobless Claims 08:30 ET** — tier-1 labor print; hot (< 215k) = Fed re-accel signal / hawkish; soft (> 240k) = recession-warning signal. Dual-asymmetric for tech.
+2. **Philly Fed Mfg Index 08:30 ET** — secondary industrial read
+3. **MU AMC earnings** — binary print; 10-15% options-implied move = post-close tape mover; carries into Fri open via AH futures
+4. **NKE AMC earnings** — 8.4% options-implied; consumer discretionary read-through
+5. **VIX 21.95 regime-shift Day 1** — just broke 8-session >20 streak; fragility risk if tech-led rally fails
+6. **NVDA counter-narrative** — analyst downgrades Wed (StoneX $270→$200 "hasn't bottomed") = semi-rally sustainability flag
+7. **WTI $80 retest** — energy regime-shift Day 1; failed retest = sub-$80 D37+
+8. **ORCL +11.4% stop cushion** — healthy but ratchet-primed on new HWM; any -11.4% intraday reversal auto-fires GTC
+9. **Under-deployment 11.3% vs 75% floor = -64pp** — flagged; exit path via Fri MU/NKE post-print qualifier or continued structural block
+10. **PDT clean (daytrade 0)** — no constraint
+11. **Year-end positioning** — Dec 17 = 5 trading sessions remaining in 2026; window-dressing + tax-loss harvesting flows active
+
+### Sector Posture (Wk-28 Day 4 pre-open)
+- **Owned (11.3% mv):** ORCL 95 sh (AI-infra sub-sector / XLK; thesis INTACT; +7.92% unrl; GTC trail 10% $104.022 cushion +11.4%)
+- **5 structural slots open** / 88.7% cash / **Wk-28 FRESH 2/3 available** for Thu/Fri
+- **Sector unlock watch:** XLK +2.99% Wed sector-best + NQ +1.97% pre-open = Day 1 tech momentum confirmation (prior session XLK -0.78% Tue was least-bad red; Wed confirms RS lead)
+- **Semi sub-sector within XLK:** SOX +6% Wed = sub-sector RS lead; MU-Apple deal = name-level catalyst but single-day; needs follow-through for structural unlock
+- **Blocked (10):** XLE (WTI retest-only Day 1), XLF (2x fail exit), XLV/XLP/XLU (defensive DEAD), XLB/XLI (hawkish damaged), IWM (no RS lead), GLD/TLT (hawkish duration-sell), crypto, homebuilders (LEN post-print read not actioned)
+- **Re-qualify triggers for Fri watchlist:**
+  - MU post-print beat + guide-up + +5-15% AH move → Fri ENTER AT OPEN candidate with recomputed R:R
+  - NKE post-print beat + consumer-discretionary read-through → Fri candidate (less-clean sector)
+  - WTI > $80 hold Day 2 + XLE RS confirmation → XLE unlock candidate
+  - SOX follow-through Day 2 + ORCL joins semi-adjacent rally → AVGO/NVDA R:R re-math
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine Thu 09:30 ET)
+
+**No FRESH buy instructions today pre-open.** 0/11 ideas qualify at pre-mkt venue.
+
+**Market-open routine Thu 09:30 ET conditional checks:**
+
+1. **ORCL position monitor (PRIMARY):**
+   - If price < $104.022 → GTC auto-fires server-side; routine confirms fill, updates TRADE-LOG with exit, posts ClickUp exit summary
+   - If price > $115.58 → HWM ratchets; stop auto-lifts above $104.022
+   - If price > $123.49 (+15% threshold) → **MANUAL tighten trail to 7%** (cancel existing GTC, submit new trailing_stop trail=7%)
+   - If price > $128.86 (+20% threshold) → MANUAL tighten trail to 5%
+   - If price < $93.00 → MANUAL cut (thesis-break); cancel GTC, submit market sell 95 sh; log thesis-break
+   - Else: HOLD; no action
+
+2. **Jobless claims shock monitor:**
+   - Hot-side (< 215k): expect tech risk-off; ORCL thesis-pressure (monitor $104.022 stop + $93 break risk); hold
+   - Soft-side (> 240k): recession-warning; monitor defensive sector response (expect fade)
+   - In-line (215-240k): no incremental signal; tape digestion
+
+3. **No fresh entry candidates** — every screened idea fails a specific test; MU/NKE binary prints are Fri-session candidates post-AMC
+
+**Midday routine ~11:10 ET:**
+- ORCL position check (unrl, cushion, HWM ratchet)
+- Post-jobless digest
+- Semi-rally Day-2 tape read (SOX follow-through vs fade)
+- Fresh buys: NONE unless market-open develops a qualifier (no setup on current data)
+- Wk-28 FRESH 2/3 remain → full week-slot budget available for Thu/Fri (likely Fri after MU/NKE prints)
+
+**EOD routine ~14:50-16:00 ET:**
+- ORCL Wk-28 Day 4 close assessment + HWM final print
+- MU/NKE AMC earnings post-print read for Fri pre-mkt routine
+- Fri pre-positioning: MU post-print R:R check + NKE consumer read-through
+
+### Scheduler Health
+- **Pre-mkt research 07:33 ET Thu 12/17:** THIS fire (12:33 UTC = 07:33 ET — structural ~90min drift from 06:00 target)
+- **Wed 12/16 recap:** pre-mkt (commit 1665ccd); midday (midday scan block present); EOD (Wed EOD snapshot captured in TRADE-LOG tail); market-open (not independently verified — per CLAUDE.md branch policy EOD commit landed on main)
+- **Carry:** 6-week weekly-review backlog persists (Wk-16/17/18/22/23/24 + Wk-25 completed + Wk-26 verification + Wk-27 compound). HIGH severity.
+- **Branch policy:** routine commits directly to `main` per task spec (session default `claude/stoic-newton-qonhio` ignored).
+- Data integrity: Alpaca account + positions + orders + context + ORCL quote + 4 news queries + semi quotes (SMH SOXX NVDA AVGO AMD MU) all fetched cleanly; no exits 3/4 (no WebSearch fallback); balance_asof 2026-12-16 confirms Wed settle.
+
+### Thu 12/17 (Wk-28 Day 4) — Action Plan
+**Primary action: HOLD ORCL; MONITOR runtime conditions; NO pre-mkt orders**
+
+- ORCL 95 sh / +7.92% unrl / GTC trail 10% $104.022 HWM $115.58 (ratchet-primed at parity)
+- Market-open 09:30 ET: ORCL continuation + jobless claims shock monitor + semi-rally Day 2 tape read
+- Midday 11:10 ET: ORCL check + MU/NKE pre-print positioning + SOX follow-through read
+- EOD ~14:50-16:00 ET: ORCL Day-4 close + MU/NKE AMC print read for Fri pre-mkt
+- Wk-28 FRESH 1/3 used; 2 remain → budget available but no Thu qualifier; Fri candidates = MU/NKE post-print
+- Under-deployment flag active (-64pp) — logged with specific failed tests per idea; NOT rule-violation per CLAUDE.md Decision Rule
+
+### DECISION
+- **ORCL HOLD** (all rule-checks clean; cushion +11.4%; thesis buffer +24.6%)
+- **NO FRESH PRE-MKT BUYS** — 0/11 ideas qualify at pre-mkt venue; all failures have specific named test
+- **RESOLVE-NOW:** MU + NKE flagged for Fri 12/18 pre-mkt post-AMC-print review; no Thu-session resolvable deferrals
+- **Flat-session violation check:** NOT a violation — qualifying setups absent; closest candidate (SOXX) fails Test 4 on catalyst-scope spirit; closest single-name (NVDA) fails Test 4 at 1.92:1
