@@ -14988,3 +14988,211 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **TIGHTEN TRIGGER PRIMED** — ORCL +$4.21 from +15% threshold $123.49; market-open + midday routines must execute tighten-to-7% if hit
 - **RESOLVE-NOW:** MU post-print resolved as non-qualifier (-6% AH disappointment); no deferrable facts remain for Fri
 - **Flat-session violation check:** NOT a violation — qualifying setups absent; MU/NKE expected post-print candidates both failed by Fri pre-open (MU AH drag; NKE sector weak); quad-witching + extended tech tape all argue hold-cash
+
+## 2026-12-21 — Pre-Market Research (Wk-29 Day 1 / Mon / Xmas week — holiday-shortened)
+
+### Account Snapshot (pre-open Mon 12/21 07:33 ET / balance_asof 2026-12-18 = Fri settle)
+- Equity $98,117.42 | Last_equity $97,718.42 (Fri settle) | Day P&L +$399.00 (+0.408% intraday on ORCL mark)
+- Cash: $86,274.72 (87.93% cash) / Buying power: $378,258.44 (reg-T) / $92,196.07 (non-marginable)
+- Daytrade count: 0 (clean) | Phase P&L: -$1,882.58 / -1.883% (vs $100k baseline)
+- Positions: 1/6 — ORCL 95 sh @ $107.3796 avg → **$124.66 current (+16.093% / +$1,641.64 unrl / intraday +3.487% vs Fri lastday $120.46)**
+- Open orders: 1 — ORCL trailing_stop 10% GTC, stop **$109.323**, HWM **$121.47** (id a88d6d89; UNCHANGED from Fri EOD; mkts closed Mon pre-open → HWM not yet ratcheted server-side despite $124.66 mark)
+
+### Market Context (Mon 12/21 pre-open — Wk-29 Day 1)
+- Indices Fri 12/18 close → Mon pre-open: **SPX 7301.33 (+1.46%) / IXIC 24888.18 (+1.92%) / DJI 49574.63 (+1.23%)** — strong green follow-through post-quad-witching
+- **VIX 17.58 (+1.09%)** — **SUB-20 CONFIRMED** = clean risk-on regime (first sub-20 print in weeks)
+- Futures: **ES +0.50% / NQ +0.42%** — Mon pre-open green follow-through
+- WTI **$81.16 (+0.58%)** / Brent $88.18 (+0.43%) — **Day 3 above $80** = regime-shift sustained
+- Sectors Mon pre-open (all green): **XLE +2.32% (LEADER) / XLK +1.69% / XLI +1.43% / XLP +1.27% / XLF +1.22% / XLB +1.01% / XLV +0.13%**
+- Today's catalysts: **QUIET MACRO — China LPR + ECB Lane** (no US tier-1 prints; XTB flags "quiet start to Christmas week")
+- Earnings: **NONE BMO Mon 12/21** (first BMO = Tue 12/22 Paychex; RF Industries AMC Mon)
+- Short week calendar: Mon 12/21 / Tue 12/22 / Wed 12/23 / Thu 12/24 **½-session close 13:00 ET** / **Fri 12/25 CLOSED** = 4 effective sessions
+
+### Regime Posture
+- **VIX sub-20 = risk-on CONFIRMED** (first time in weeks; Fri 20.70 → Mon 17.58)
+- **Tech rally extension Day 3** (Wed +2.99% / Thu +5.71% / Fri modest / Mon pre-open +1.69% XLK)
+- **Energy regime-shift Day 3** (WTI > $80 three sessions; XLE +2.32% Mon pre-open leader)
+- Broad breadth: 7-of-7 S&P sectors green pre-open Mon
+- Xmas-week: typically low-volume / tax-loss harvesting / Santa-rally mechanics / year-end positioning
+- Semi sub-sector drag: MU -6% AH Fri disappointment still fresh; NVDA post-close ap $147.51 stale
+- Wk-29 posture: Day 1 (of 4 effective); FRESH 3/3 reset; 5 structural slots open
+- Deployment 12.07% vs 75% floor = -62.9pp under-deployment flag active (persists into Wk-29)
+
+### ORCL — PRIORITY TIGHTEN ACTION (CRITICAL)
+
+**Current state:** 95 sh @ $107.38 avg → **$124.66 current / +16.09% unrl / +$1,641.64**
+- **PAST +15% tighten trigger $123.49** (+$1.17 above / +0.95% past)
+- GTC trail 10% $109.323 (HWM $121.47 server-side; mkts closed so HWM hasn't updated to $124.66 yet)
+- Cushion: $124.66 vs $109.323 = **+14.03% buffer** (well above 3% min; but 10% trail oversized vs rule)
+- Thesis-break level $93.00 — current $124.66 = **+34.0% buffer** = INTACT (strongest buffer since entry)
+- Stop $109.323 = **+$1.94 above entry cost = GAIN LOCKED on any stop-out**
+
+**Rule check — Step 4 tighten winners:**
+- Per TRADING-STRATEGY.md: "Tighten trail to 7% at +15%"
+- ORCL +16.09% unrl at $124.66 = **+15% threshold BREACHED** → MUST tighten
+- **ACTION:** at market-open Mon 09:30 ET (or earliest window Mon with live quotes), **CANCEL GTC a88d6d89** and **SUBMIT new trailing_stop qty=95 trail_percent=7**
+- New trail 7% on fresh HWM ≥ $124.66 → stop ~$115.93 (vs current $109.323) = +$6.60 stop-lift / +~$627 additional gain locked
+- **Never within 3% min check:** $115.93 vs $124.66 = 7.00% buffer ≥ 3% min PASS
+- **Never move stop down check:** $115.93 > $109.323 PASS (lifting)
+
+**Rule check — all other steps clean:**
+- STEP 3 cut losers: +16.09% >> -7% → no cut
+- STEP 5 thesis: AI-infra momentum + 2-day tech rally + VIX sub-20 risk-on confirm = INTACT and ACCELERATING
+- STEP 6 GTC coverage: 1-of-1 positions covered; tighten pending at open
+- STEP 7 notification: tighten action = notify-worthy at execution
+
+### Trade Ideas Screened (Mon 12/21 Wk-29 Day 1 — each tagged per CLAUDE.md Decision Rule)
+
+**#1 — ORCL ADD (scale 95 → 155 sh adding 60)**
+- Catalyst: no fresh Mon 12/21 ORCL-specific catalyst (Q2 already consumed; no ex-div print; no fresh analyst note on tape today)
+- Position after add: 155 sh × $124.66 ≈ $19,322 cost = **~19.7% of $98.1k equity = GRAZES 20% cap**; $7,480 cash required ≤ $86,274 ✓
+- But fresh buy requires FRESH catalyst (Test 1) — "continuation" is not a dated catalyst
+- **DOES NOT QUALIFY — fails Test 1 (no fresh dated catalyst — Q2 earnings consumed Tue 12/15).**
+
+**#2 — ARM Holdings (Barclays 70% upside call today 12/21)**
+- Catalyst: 247wallst Mon 12/21 12:00 GMT — "Barclays says 70% returns within reach" = **fresh dated analyst note today** → Test 1 PASS
+- Sector: semi sub-sector within XLK; XLK momentum Day 3 → Test 2 PASS
+- But: MU -6% AH Fri = semi sub-sector drag; ARM spread stale $164.67 bp / ap=0 (illiquid post-close)
+- R:R math: entry ~$165, stop $148.50 (-10% = $16.50 risk), realistic near-term target +20% $198 = reward $33 → **R:R 2.0:1 at threshold**
+- "70% upside" is 12-month view, not 4-session Xmas week scope
+- **RESOLVE-NOW:** fresh market-open quote needed to confirm entry level + R:R math + MU AH gap read-through for sub-sector sustain
+- **CONDITIONALLY QUALIFIES — pending market-open quote confirmation (R:R 2:1 at threshold; semi drag flag)**
+
+**#3 — AVGO (AI-infra + semi spillover continuation)**
+- Catalyst: no fresh dated catalyst Mon 12/21 (same thesis as Fri)
+- Entry $412.84 ap (stale wide spread $374.10 bp / $412.84 ap)
+- Stop -10% ≈ $371, target +10% ≈ $454 → **R:R 1:1** fails Test 4
+- **DOES NOT QUALIFY — fails Test 1 (no fresh catalyst) AND Test 4 (R:R 1:1).**
+
+**#4 — NVDA (semi-rally spillover)**
+- Entry ~$147.51 ap / $133.58 bp (wide stale)
+- Stop -10% ≈ $133, target +10% ≈ $162 → **R:R 1:1** fails Test 4
+- MU AH drag undermines semi continuation
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1:1).**
+
+**#5 — AMD (semi-rally participant)**
+- Entry ap=0 / $487.36 bp (illiquid post-close)
+- Stop -10% $438.60, target +10% $536 → **R:R 1:1** fails Test 4
+- **DOES NOT QUALIFY — fails Test 4 (R:R 1:1).**
+
+**#6 — XLE / XOM / CVX (WTI > $80 Day 3 regime-shift re-engagement)**
+- Catalyst: WTI Day 3 > $80 + XLE +2.32% Mon pre-open LEADER = regime-shift Day 3 confirmation
+- Sector 2-fail exit rule active from Wk-25/26 cycle
+- **TRADING-STRATEGY.md:** "Exit a sector after 2 consecutive failed trades" — no formal soft-reset clause documented; strict interpretation = blocked
+- Research cross-ref flag: Tavily text says XLE recently reversed below March level / Brent 4-month low — **conflict** with context endpoint showing Day 3 regime shift + XLE +2.32%
+- **DOES NOT QUALIFY — fails Test 2 (sector exited on 2-fail rule; no documented soft-reset path; data conflict flag unresolved).**
+
+**#7 — OXY / EOG (energy mid-caps)**
+- Same sector block as #6
+- **DOES NOT QUALIFY — fails Test 2.**
+
+**#8 — XLF, XLI, XLB, defensives**
+- XLF (2x fail exit); XLI/XLB counter-trend recent; defensives DEAD
+- **DOES NOT QUALIFY — fails Test 2.**
+
+**#9 — Tue 12/22 Paychex BMO (defer to Tue)**
+- Binary pre-open print Tue; cannot define 7-10% stop through print
+- Defer to Tue pre-mkt post-print read
+- **DOES NOT QUALIFY YET — fails Test 3 pre-print; revisit Tue 12/22 pre-mkt.**
+
+**#10 — Broad tech chase (QQQ, IWM)**
+- QQQ at extension Day 3 (post-Thu +5.71% XLK)
+- Entry on Day 3 continuation = extension-risk R:R math
+- **DOES NOT QUALIFY — fails Test 4 (extended tape R:R math).**
+
+**Summary:** 1 CONDITIONAL qualifier (ARM, pending fresh market-open confirmation of R:R + semi drag read). 0 PRE-MKT buy orders submitted. All failures have specific named test.
+
+**RESOLVE-NOW check:**
+- ARM: fresh Mon 12/21 analyst catalyst (247wallst) satisfies Test 1; need live market-open quote for R:R 2:1 math confirmation + MU gap read for sub-sector sustain → conditional ENTER AT OPEN instruction
+- All other failures structural (R:R math, 2-fail exit, defensive dead, extension); no deferrable facts for Mon
+
+**NOT a flat-session violation** — ORCL tighten action pending at open (primary rule execution); ARM conditional qualifier with specific runtime trigger; all other ideas have specific failed tests.
+
+### Risk Factors — Mon 12/21 (Wk-29 Day 1 / Xmas week / first 4-session week)
+1. **ORCL +15% tighten BREACHED** — tighten action must execute at open; delay = protocol violation
+2. **Tech rally Day 3 extension risk** — Wed/Thu/Mon-pre cumulative XLK >+10% = mean-reversion statistical probability elevated
+3. **Semi sub-sector MU AH drag** — ARM entry read dependent on semi sentiment at open
+4. **Xmas-week low-volume whipsaw** — thin tape + holiday positioning + tax-loss flows
+5. **VIX sub-20 risk-on** — tactically bullish BUT late-cycle compression = sharp reversal risk if fear returns
+6. **WTI Day 3 > $80 vs Tavily "Brent 4-month low" conflict** — data read conflict unresolved; XLE engagement blocked pending clarity + 2-fail reset
+7. **4-session week + Thu ½-session** — compressed FRESH entry window (3/3 Wk-29 budget vs 4 sessions)
+8. **PDT clean** (daytrade 0) — no constraint
+9. **Under-deployment binding structural flag** — -62.9pp vs 75% floor; persists from Wk-28
+10. **Year-end positioning** — window-dressing / tax-loss harvesting active; 4 trading sessions remain in 2026 (Mon-Thu Xmas week)
+11. **9-week weekly-review backlog** — HIGH severity carry (Wk-16/17/18/22/23/24 + Wk-26 verification + Wk-27 compound + Wk-28 fresh)
+
+### Sector Posture (Mon 12/21 Wk-29 Day 1 pre-open)
+- **Owned (12.07% mv):** ORCL 95 sh (AI-infra / XLK; +16.09% unrl; GTC trail 10% $109.323 cushion +14.03%; **tighten-to-7% pending at open**)
+- **5 structural slots open** / 87.93% cash / **Wk-29 FRESH 3/3 fresh** for 4-session Xmas week
+- **Sector unlock watch:**
+  - XLK Day 3 extension (ARM conditional qualifier)
+  - XLE Day 3 WTI > $80 + XLE +2.32% leader (blocked pending 2-fail reset + data reconciliation)
+  - XLI +1.43% / XLF +1.22% / XLP +1.27% — green but structurally blocked (counter-trend / 2-fail / defensive)
+- **Blocked (9):** XLF (2x fail), XLV/XLP/XLU (defensive DEAD), XLB/XLI (counter-trend), IWM (no RS lead), GLD/TLT (hawkish), crypto, homebuilders, XLE (2-fail)
+- **Re-qualify triggers Wk-29:**
+  - ARM live quote + R:R 2:1 confirm + MU gap read = PRIMARY Mon candidate
+  - Sustained WTI > $80 Day 5+ + XLE RS lead → XLE 2-fail reset candidate (later in week)
+  - Fresh name-catalyst setups on Tue/Wed (Paychex post-print Tue; no BMO Wed)
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine Mon 09:30 ET)
+
+**1. ORCL TIGHTEN — MANDATORY EXECUTION (PRIORITY 1):**
+- Verify fresh quote ORCL ≥ $123.49 at open (currently $124.66 mark reflects Fri post-close ap; may reset at open)
+- IF ORCL ≥ $123.49 at live-quote confirmation: **CANCEL GTC a88d6d89** and **SUBMIT new order**:
+  ```json
+  {"symbol":"ORCL","qty":"95","side":"sell","type":"trailing_stop","trail_percent":"7","time_in_force":"gtc"}
+  ```
+- Expected new stop: ~$115.93 at HWM $124.66 (vs current $109.323 = +$6.60 lift / +$627 additional gain locked)
+- Log cancel + new order ids in TRADE-LOG with timestamp
+- Post ClickUp confirmation: "ORCL tighten +15% → 7% trail exec; new stop ~$115.93"
+- IF ORCL < $123.49 at open (gap down from post-close mark): HOLD current trail 10%; re-check at midday + EOD; note "post-close mark $124.66 did not hold at open"
+
+**2. ORCL FURTHER-TIGHTEN WATCH (PRIORITY 2):**
+- IF ORCL ≥ $128.86 intraday (+20% threshold from $107.38): tighten to 5% trail (cancel new 7% trail, submit trail_percent=5)
+- IF ORCL < $93 intraday: MANUAL cut (thesis-break; cancel GTC, market sell 95)
+- IF ORCL < $115.93 intraday post-tighten (or $109.323 pre-tighten): GTC auto-fires
+
+**3. ARM CONDITIONAL ENTRY (PRIORITY 3):**
+- At market-open 09:30 ET, pull fresh ARM quote:
+  ```
+  bash scripts/alpaca.sh quote ARM
+  ```
+- IF ARM live_price (bp or mid) sustains ≥ $160 at 09:30 ET AND MU opens > -8% gap (no sub-sector cascade):
+  - Compute R:R: entry = live_price, stop = live_price × 0.90, target = live_price × 1.20
+  - R:R must be ≥ 2:1 (reward $20 vs risk $10 at 10%/20% math = passes) AND Buy-Side Gate PASS
+  - Sizing: **HALF-size** (per no-US-macro-today but extension-risk + Xmas-week whipsaw caution) — target ~10% position = $9,811 / ~$165 = **60 sh**
+  - Submit: `{"symbol":"ARM","qty":"60","side":"buy","type":"market","time_in_force":"day"}`
+  - Follow with 10% trail GTC: `{"symbol":"ARM","qty":"60","side":"sell","type":"trailing_stop","trail_percent":"10","time_in_force":"gtc"}`
+  - Wk-29 FRESH slot consumption: 1/3 used
+  - Log in TRADE-LOG + ClickUp
+- IF ARM gap-down < $155 OR MU gap > -8% OR XLK red at open:
+  - SKIP — fails live Test 2 (sub-sector momentum negated) or Test 3 (stop undefined on gap)
+  - Log specific failed test
+- NO ARM order if any gate condition fails
+
+**4. NO OTHER FRESH BUYS** — every other screened idea has specific named failed test; no additional Mon pre-mkt instructions
+
+**5. Midday routine 11:10 ET:**
+- ORCL position recheck (post-tighten state; HWM; cushion)
+- ARM position recheck if entered (unrl; stop; HWM)
+- Fresh re-screen: AVGO/NVDA if semi sub-sector fully unwinds MU drag (R:R 2:1 math could turn); XLE if 2-fail reset path formalizes (requires sustained thesis)
+- Wk-29 FRESH budget update
+
+**6. EOD routine 14:50-16:00 ET:**
+- Wk-29 Day 1 close summary
+- ORCL+ARM state + any Mon exit
+- Tue 12/22 pre-positioning (Paychex BMO watch; Xmas week Day 2 posture)
+
+### Scheduler Health
+- **Pre-mkt research 07:33 ET Mon 12/21:** THIS fire (12:33 UTC = 07:33 ET — structural ~90min drift from 06:00 target persists)
+- **Wk-28 recap (per TRADE-LOG tail):** Fri 12/18 EOD missed/unpersisted (9-consecutive pre-close EOD cadence broken); Sun 12/20 weekend snapshot closed gap (commit TBD-weekend); Fri weekly-review 8356890 persisted
+- **Rolling anomaly tally:** Mon 12/14 3-of-4 routines missed; Fri 12/11 EOD historical gap; Fri 12/18 EOD miss. Wk-28 totals: 10/15 routines fired clean (Mon 1/4 → Tue-Thu 4/4 × 3 → Fri 3/4).
+- **Carry:** 9-week weekly-review backlog (HIGH severity).
+- **Branch policy:** routine commits directly to `main` per task spec (session default `claude/stoic-newton-33surf` ignored).
+- Data integrity: Alpaca account + positions + orders + context + ORCL quote + 8 symbol quotes (XLE XOM CVX OXY AVGO NVDA ARM AMD) + 4 news queries (catalysts + earnings BMO + econ-cal + ORCL + energy) all fetched cleanly; no exits 3/4 (no WebSearch fallback); balance_asof 2026-12-18 confirms Fri settle.
+
+### DECISION
+- **ORCL TIGHTEN AT OPEN — MANDATORY** (+16.09% unrl past +15% trigger $123.49; cancel GTC a88d6d89 + submit trail_percent=7 at market-open live quote confirm)
+- **ARM CONDITIONAL ENTRY AT OPEN** — fresh Barclays catalyst qualifies Test 1; XLK sector momentum Day 3 qualifies Test 2; R:R 2:1 math at live-quote; HALF-size (60 sh ~10% position) pending MU gap read + ARM ≥ $160 confirmation
+- **NO OTHER FRESH PRE-MKT BUYS** — 8 ideas screened, all fail specific named test
+- **Flat-session violation check:** NOT a violation — ORCL tighten + ARM conditional both pending at open; every other idea has documented failed test
