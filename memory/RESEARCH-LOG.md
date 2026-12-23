@@ -15196,3 +15196,173 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **ARM CONDITIONAL ENTRY AT OPEN** — fresh Barclays catalyst qualifies Test 1; XLK sector momentum Day 3 qualifies Test 2; R:R 2:1 math at live-quote; HALF-size (60 sh ~10% position) pending MU gap read + ARM ≥ $160 confirmation
 - **NO OTHER FRESH PRE-MKT BUYS** — 8 ideas screened, all fail specific named test
 - **Flat-session violation check:** NOT a violation — ORCL tighten + ARM conditional both pending at open; every other idea has documented failed test
+
+## 2026-12-23 — Pre-Market Research (Wk-29 Day 3 / Wed / Xmas week — 2 effective sessions remain after today)
+
+### Account Snapshot (pre-open Wed 12/23 07:32 ET / balance_asof 2026-12-22 = Tue settle)
+- Equity $97,472.76 | Last_equity $97,490.42 (Tue settle) | Day P&L -$17.66 (-0.018% intraday on ORCL mark)
+- Cash: $86,274.72 (88.51% cash) / Buying power: $376,453.39 (reg-T) / $91,873.73 (non-marginable)
+- Daytrade count: 0 (clean) | Phase P&L: -$2,527.24 / -2.527% (vs $100k baseline)
+- Positions: 1/6 — ORCL 95 sh @ $107.3796 avg → **$117.8741 current (+9.773% / +$996.98 unrl / Tue intraday -0.157%)**
+- Open orders: 1 — ORCL trailing_stop 7% GTC, stop **$112.86015**, HWM **$121.355** (id 21204e6c; TIGHTEN EXECUTED Mon 12/21 14:52 ET — post-Mon-tighten state confirmed on tape)
+
+### Market Context (Wed 12/23 pre-open — Wk-29 Day 3 / Core-PCE day)
+- Indices Tue 12/22 close → Wed pre-open: **SPX 7318.07 (+0.23%) / IXIC 24745.98 (-1.08%) / DJI 49781.23 (+0.42%)** — breadth split: Dow/SPX green, Nasdaq RED; tech rolling over Day 4
+- **VIX 17.14 (-1.21%)** — SUB-20 risk-on regime holding (despite XLK -2.28% Tue); fear not spiking
+- Futures: **ES +0.16% / NQ -0.01%** — flat-to-slightly-green pre-open Wed
+- WTI **$81.94 (-2.85%)** / Brent $88.89 (-2.68%) — oil pullback Day 1, but still > $80 regime (Day 5 above threshold; 2.85% pullback is intraday noise not regime break)
+- Sectors Tue close: **XLE +1.49% (LEADER Day 5) / XLP +0.80% / XLF +0.55% / XLV +0.27% / XLB +0.08% / XLI -0.19% / XLK -2.28% (DRAG)**
+- Today's catalysts: **CORE PCE 08:30 ET** (headline PCE 3.7% YoY est; core MoM 0.2% est / core YoY 3.2-3.3% est — Fed's preferred inflation gauge; "most important report of the week" per Nasdaq.com) + **Final GDP Q3** + **Durable Goods Orders** + **Personal Income/Spending** (all 08:30 ET bundled)
+- Earnings: **NONE BMO Wed 12/23** (StockAnalysis.com confirms no scheduled pre-open reports)
+- Short week calendar: Mon 12/21 ✓ / Tue 12/22 ✓ / **Wed 12/23 (TODAY — Core PCE day)** / Thu 12/24 ½-session close 13:00 ET / Fri 12/25 CLOSED = **2 effective sessions remain after Wed**
+
+### Regime Posture
+- **VIX sub-20 = risk-on intact** (17.14 unchanged from Mon despite XLK -2.28%; fear not spiking confirms orderly profit-taking vs panic)
+- **Tech rally FADE confirmed Day 4** — Wed +2.99% / Thu +5.71% / Fri modest / Mon flat / Tue **-2.28%** = extension unwind; XLK momentum Test 2 **NEGATED** for fresh tech entries
+- **Energy regime Day 5 holding** — WTI $81.94 > $80 for 5 sessions; XLE +1.49% Tue leader; -2.85% WTI today is intraday, not regime break
+- Semi sub-sector: MU post-print drag unresolved; NVDA $120.94 bp stale post-close (no live Wed quote)
+- Xmas-week Day 3: tax-loss harvesting + year-end positioning active; thin volume whipsaw risk elevated
+- Wk-29 posture: Day 3 of 4; FRESH 3/3 **UNUSED** (ARM conditional entry Mon 09:30 ET did NOT execute per TRADE-LOG — ARM did not hit conditional trigger; Tue session also 0/3 fresh)
+- Deployment 11.49% vs 75% floor = **-63.5pp under-deployment** flag persists Day 3
+
+### ORCL — PRIORITY MONITOR (post-tighten state)
+
+**Current state:** 95 sh @ $107.38 avg → **$117.8741 current / +9.773% unrl / +$996.98**
+- GTC trail 7% $112.86015 server-side; HWM $121.355 (set Mon 14:52 ET tighten exec)
+- **Cushion: $117.87 vs $112.86 = +4.44% buffer** (above 3% min; compressed from Mon +14% after Tue tech selloff -2.28%)
+- Thesis-break level $93.00 — current $117.87 = +26.8% buffer = INTACT
+- Stop $112.86 = **+$5.48 above entry cost = GAIN LOCKED $520.60** on any stop-out
+
+**Rule check — all steps clean:**
+- STEP 3 cut losers: +9.77% >> -7% → no cut
+- STEP 4 tighten winners:
+  - +15% trigger $123.49 → already breached Mon, 7% trail executed; current $117.87 below trigger (post-pullback)
+  - +20% trigger $128.86 → $10.99 further (9.3%); no action
+- STEP 5 thesis: AI-infra demand intact per Seeking Alpha 12/21 "turning bullish"; tech sector pullback = beta drag not thesis break
+- STEP 6 GTC coverage: 1-of-1 positions covered at 7% trail
+- STEP 7 notification: no action notify-worthy pre-open
+
+### Trade Ideas Screened (Wed 12/23 Wk-29 Day 3 — each tagged per CLAUDE.md Decision Rule)
+
+**#1 — ORCL ADD (scale up)**
+- No fresh dated catalyst Wed 12/23; Q2 earnings already consumed Tue 12/15; Seeking Alpha note stale from Mon
+- **DOES NOT QUALIFY — fails Test 1 (no fresh dated catalyst Wed).**
+
+**#2 — ARM Holdings (Mon Barclays note re-engage)**
+- Catalyst: Mon 12/21 Barclays 70% upside call now **48h stale** = NOT fresh dated catalyst for Wed 12/23 → Test 1 FAIL
+- Sector: XLK -2.28% Tue broke Day-3 momentum → Test 2 FAIL (momentum negated Day 4)
+- **DOES NOT QUALIFY — fails Test 1 (stale catalyst) AND Test 2 (XLK momentum broken Day 4).**
+
+**#3 — NVDA / AVGO / AMD (semi continuation)**
+- No fresh dated catalyst Wed; XLK -2.28% Tue negated sector momentum
+- **DOES NOT QUALIFY — fails Test 1 AND Test 2.**
+
+**#4 — XOM / CVX / XLE (energy Day 5 regime engagement)**
+- Catalyst: WTI $81.94 Day 5 > $80 + XLE +1.49% Tue LEADER Day 5 = regime-shift sustained
+- Sector 2-fail exit from Wk-25/26 — no documented soft-reset clause in TRADING-STRATEGY.md
+- STRICT interpretation: 2-fail exit still binding → Test 2 **structurally blocked** (no re-qualify path documented)
+- WTI -2.85% today pullback adds entry-timing risk (not regime break, but Day-1 of pullback = momentum pause)
+- **DOES NOT QUALIFY — fails Test 2 (sector exited; no soft-reset path; -2.85% WTI pullback Day 1 adds entry-timing risk).**
+
+**#5 — OXY / EOG (energy mid-caps)**
+- Same sector block as #4
+- **DOES NOT QUALIFY — fails Test 2.**
+
+**#6 — XLF / XLI / XLB / defensives (XLV, XLP)**
+- XLF (2x-fail exit); XLI -0.19% Tue (counter-trend, no RS lead); XLB +0.08% (flat, counter-trend); XLV +0.27% / XLP +0.80% (defensives historically DEAD this cycle)
+- No fresh name-specific catalyst in any sector
+- **DOES NOT QUALIFY — fails Test 1 AND Test 2 (defensives DEAD / sectors structurally blocked).**
+
+**#7 — IWM (small-cap rotation on potential dovish PCE)**
+- Speculative pre-PCE positioning = no fresh dated catalyst; relies on PCE outcome
+- Core-PCE binary event pre-position = Test 3 FAIL (stop undefined through event)
+- **DOES NOT QUALIFY — fails Test 1 AND Test 3 (binary event; stop undefined through print).**
+
+**#8 — Post-PCE reactive entry (defer to midday)**
+- Core PCE 08:30 ET = BEFORE market open; tape reaction fully priced by 09:30 open
+- IF PCE cool (core MoM < 0.2% or YoY < 3.2%) → dovish risk-on bid → tech / growth bounce could re-engage XLK momentum
+- IF PCE hot (core MoM > 0.3% or YoY > 3.4%) → hawkish selloff → defensive / cash preservation
+- CORE-PCE REACTION = runtime-conditional for market-open routine; cannot pre-commit at pre-mkt
+- **DEFERRED — resolve at market-open routine runtime; Pre-open cannot pre-commit without PCE read.**
+
+**Summary:** 0 pre-mkt qualifiers. All 7 structural ideas fail specific named test. 1 reactive idea (#8) legitimately deferred to post-PCE runtime at 09:30 ET market-open.
+
+**RESOLVE-NOW check:**
+- ORCL ex-div / halt / earnings check Wed 12/23: no scheduled event (confirmed via Tavily news query); position clean
+- ARM Mon catalyst 48h stale — no fresh news on tape Wed; genuinely stale not deferrable-today
+- Energy sector 2-fail reset clause: NOT in strategy document → structural block persists (requires explicit strategy revision, not a research-session task)
+- No deferrable facts that can be resolved this session for a Wed pre-open order
+
+**NOT a flat-session violation** — 0 qualifying setups; every failure named with specific test; Core-PCE binary event = legitimate half-size gate requires post-print read; ORCL position monitor active.
+
+### Risk Factors — Wed 12/23 (Wk-29 Day 3 / Core-PCE day)
+1. **CORE PCE 08:30 ET BINARY EVENT** — Fed's preferred inflation gauge; tape-moving potential > 1% in either direction; headline 3.7% YoY est / core MoM 0.2% est
+2. **XLK -2.28% Tue** = Day-4 tech-rally fade confirmed; semi/AI-infra beta drag on ORCL cushion
+3. **ORCL cushion compressed to +4.44%** (vs Mon +14%) — any -4.44% intraday reversal fires GTC
+4. **WTI -2.85% pullback Day 1** — not regime break, but entry-timing headwind for energy re-engage
+5. **Xmas-week Day 3 thin volume** — whipsaw risk elevated on PCE reaction; stops get run harder in thin books
+6. **Short-week compression** — only Thu ½-session + Fri CLOSED remaining = 1.5 sessions of carry
+7. **VIX sub-20** — tactically risk-on BUT compressed vol = sharp spike potential on hawkish PCE
+8. **PDT clean** (daytrade 0) — no constraint
+9. **Under-deployment binding structural flag** — -63.5pp vs 75% floor; persists Wk-29 Day 3
+10. **Year-end positioning** — tax-loss harvesting + window-dressing + Santa rally mechanics all compete
+11. **9-week weekly-review backlog** — HIGH severity carry persists
+
+### Sector Posture (Wed 12/23 Wk-29 Day 3 pre-open)
+- **Owned (11.49% mv):** ORCL 95 sh (AI-infra / XLK; +9.77% unrl; GTC trail 7% $112.86 cushion +4.44%; **compressed buffer watch**)
+- **5 structural slots open** / 88.51% cash / **Wk-29 FRESH 3/3 unused** (Mon ARM conditional did not fire; Tue flat)
+- **Sector momentum map Wed:**
+  - XLE Day 5 regime (leader Tue +1.49%; WTI -2.85% today Day-1 pullback) — structurally blocked by 2-fail
+  - XLK Day-4 fade (Tue -2.28%) — momentum **NEGATED**
+  - XLF / XLI / XLB / XLV / XLP — various mild moves, all structurally blocked or no RS lead
+- **Blocked (10):** XLF (2-fail), XLV/XLP/XLU (defensive DEAD), XLB/XLI (counter-trend / no RS), IWM (no RS), GLD/TLT (hawkish rate posture), crypto, homebuilders, XLE (2-fail)
+- **Re-qualify triggers Wk-29 Day 3+:**
+  - Post-PCE reactive: dovish print → XLK recovery read for AI-infra / semi re-engage (reactive conditional)
+  - XLE 2-fail reset: requires strategy-doc revision (not a session task)
+  - Fresh name-specific catalyst on Thu ½-session or defer to Wk-30 Mon
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine Wed 09:30 ET)
+
+**1. ORCL POSITION MONITOR (PRIORITY 1):**
+- Verify fresh ORCL quote at 09:30 ET
+- IF ORCL < $112.86 at open or intraday → GTC auto-fires server-side; routine confirms fill, logs exit, posts ClickUp
+- IF ORCL < $93.00 intraday → MANUAL cut (thesis-break; cancel GTC, submit market sell 95 sh)
+- IF ORCL ≥ $128.86 (+20% trigger) → tighten to 5% trail (cancel GTC 21204e6c, submit trail_percent=5)
+- IF ORCL new intraday HWM > $121.355 → GTC HWM ratchets server-side; stop auto-lifts above $112.86
+- ELSE: HOLD; log cushion + HWM state
+
+**2. CORE PCE 08:30 ET REACTION READ (PRIORITY 2 — reactive):**
+- Market-open routine fires AFTER PCE print digested
+- Pull fresh quote on major indices (SPY, QQQ) at 09:30 to read tape direction post-print
+- IF PCE cool (ES gaps up > +0.5% post-print): re-screen XLK / AI-infra for fresh momentum signal; ORCL cushion restoration watch
+- IF PCE hot (ES gaps down > -0.5% post-print): ORCL cushion compression watch; defensive posture; no fresh adds
+- IF PCE in-line: continue structural posture; no reactive change
+
+**3. NO PRE-COMMITTED FRESH BUYS** — every screened idea fails specific test; pre-mkt pre-PCE cannot pre-commit without binary event read
+
+**4. Midday routine ~11:10 ET:**
+- ORCL position check (post-PCE cushion / HWM / unrl)
+- Post-PCE market digestion read (hour-1 price action vs PCE print direction)
+- Fresh re-screen: IF XLK recovered post-cool-PCE → AI-infra name re-screen (ORCL add vs fresh name); IF XLK further sold off → defensive hold
+- Wk-29 FRESH 3/3 budget update (unused through Day 3)
+
+**5. EOD routine ~14:50-16:00 ET:**
+- Wk-29 Day 3 close summary
+- ORCL state + any Wed exit
+- Thu ½-session pre-positioning (Xmas Eve 13:00 ET close)
+- Fri CLOSED (Xmas Day)
+- Mon 12/28 Wk-30 pre-positioning
+
+### Scheduler Health
+- **Pre-mkt research 07:32 ET Wed 12/23:** THIS fire (12:32 UTC = 07:32 ET — structural ~90min drift from 06:00 target persists; stable cadence)
+- **Wk-29 recap through Tue:** Mon 12/21 pre-mkt commit 48897af + Mon EOD 9503918 + Tue EOD 90e8831 persisted on main; **Tue 12/22 pre-mkt MISSED** (no RESEARCH-LOG entry; routine did not fire or crashed pre-commit); ORCL 7% trail GTC (id 21204e6c) live on tape confirms Mon market-open tighten exec went through
+- **Carry:** 9-week weekly-review backlog persists (HIGH severity)
+- **Branch policy:** routine commits directly to `main` per task spec (session default `claude/stoic-newton-ewdab9` ignored)
+- Data integrity: Alpaca account + positions + orders + context + ORCL quote + 5 symbol quotes (XOM CVX XLE NVDA ARM) + 6 news queries (catalysts + earnings BMO + econ-cal + ORCL + ORCL-ex-div + PCE-preview + Santa-rally + XLK-selloff) all fetched cleanly; no exits 3/4 (no WebSearch fallback); balance_asof 2026-12-22 confirms Tue settle
+
+### DECISION
+- **ORCL HOLD** — all rule-checks clean (+9.77% unrl; cushion +4.44% above 3% min; thesis buffer +26.8%; stop $112.86 locks +$520.60 gain)
+- **NO FRESH PRE-MKT BUYS** — 7 ideas screened, all fail specific named test (6 structural + 1 binary-event timing); 1 reactive idea legitimately deferred to post-PCE market-open runtime
+- **CORE PCE 08:30 ET = RUNTIME GATE** — market-open routine reads tape direction before any reactive move; qualifying post-PCE XLK re-engagement would be HALF-SIZE per macro-event rule
+- **RESOLVE-NOW:** ORCL ex-div / halt / earnings check resolved (no scheduled event Wed); all structural ideas have named failed tests; no deferrable facts remain pre-open
+- **Flat-session violation check:** NOT a violation — ORCL monitor active; 0 qualifying pre-mkt setups with specific failed tests documented; Core-PCE legitimate binary gate; deployment -63.5pp flag persists structurally (not a decision-rule violation per CLAUDE.md)
