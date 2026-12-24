@@ -7785,3 +7785,48 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - Thu close = 3-day carry into Mon 12/28 Wk-30 Day-1 open (gap risk)
 
 **Scheduler health:** Midday 16:00 UTC / 11:00 ET fires 2h before Thu ½-session 13:00 ET close (normal cadence; Thu-specific timing holds). Pre-mkt research 07:33 ET Thu persisted (commit 285ff25 on main). Branch policy: session arrived on `claude/tender-franklin-6mvz08` default → CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced; midday commit on main.
+
+
+### Dec 24 — EOD Snapshot (Day 4, Thursday — Wk-29 Day 4 / Xmas-eve ½-SESSION post-close 13:00 ET / post-ORCL Day-8 / routine fired 19:50 UTC = 14:50 ET ~1h50m POST-close / ORCL +1.08% intraday lift / NO TRADES / FINAL Wk-29 SESSION)
+**Portfolio:** $97,588.59 | **Cash:** $86,274.72 (88.41%) | **Day P&L:** +$74.42 (+0.0763% — baseline Wed 12/23 EOD snapshot $97,514.17 → Thu 12/24 post-close $97,588.59; clean 1-trading-day span; Alpaca last_equity $97,467.62 cross-check = +$120.97 / +0.1241%) | **Phase P&L:** -$2,411.41 (-2.411%)
+
+| Ticker | Shares | Entry | Close (quote) | Day Chg | Unrealized P&L | Stop (trail 7% / hwm) |
+| - | - | - | - | - | - | - |
+| ORCL | 95 | $107.3796 | $119.0934 | +1.081% (vs Wed $117.82) | +$1,112.81 (+10.909%) | $112.86015 / hwm $121.355 |
+
+**Notes:** Wk-29 Day 4 Thursday / Xmas-eve ½-session (closed 13:00 ET). **NO ACTIONS TODAY** — ORCL gained +1.081% intraday on thin ½-session volume (mark $119.0934 vs Wed close $117.82); unrealized lifted from Wed +10.18% → +10.91% (+73bps intraday / +$120.97 last_equity-basis / +$74.42 log-basis vs Wed EOD snapshot). GTC trail 7% held (no new HWM; $121.355 unchanged since Mon 12/21). Current GTC buffer $119.0934 → $112.86015 = **5.23%** (above 3% min; improved from Wed EOD 4.61%). Cash $86,274.72 unchanged (no trades). Deployment 11.59% mv (vs Wed 11.52%, +7bps on ORCL price lift; -63.4pp vs 75% floor flag persists).
+
+**Rule checks (ORCL sole position):**
+- STEP 3 cut losers: ORCL -7% hard-stop line = $99.86; current $119.0934 = +19.3% above cut line → NOT ACTIONABLE.
+- STEP 4 tighten trail: +15% tighten line = $123.49 (hwm $121.355 = -1.73% below, cur $119.0934 = -3.56% below) → already executed Mon 12/21 (trail 10% → 7%). Next trigger +20% at $128.86 (hwm $121.355 = -5.82% below, cur $119.0934 = -7.58% below) → NOT YET actionable. If any Wk-30 session hits $128.86 → MUST cancel GTC 21204e6c + resubmit trail_percent=5.
+- STEP 5 thesis check: thesis = Q2 beat + AI-infra momentum reset; plan thesis-break trigger = ORCL < $93 OR core-PPI ≥ +0.5%. Current $119.09 >> $93 (+28.1% buffer); no fresh bearish macro print Thu (GDP Q3 revision in-line / thin ½-session) → thesis INTACT. Modest recovery day consistent with Xmas-eve constructive drift.
+- STEP 6 GTC coverage: 1-of-1 positions covered (ORCL trail 7% GTC 21204e6c stop $112.86015 hwm $121.355 live). GTC buffer 5.23% (improving vs Wed 4.61%). Stop $112.86015 = +$5.48 above entry cost = GAIN LOCKED above breakeven (+$520.60 if stopped).
+- STEP 7 notification: EOD summary fires per spec.
+
+**Sector posture (Wk-29 Day 4 EOD — FINAL Wk-29 session):** 1 position (ORCL 11.59% mv — AI-infra sub-sector via XLK). 10-of-11 S&P sectors structurally blocked unchanged (financials 2-fail / XLE WTI sub-$90 / semi R:R-fail / defense reg-overhang / XLU hawkish-DEAD / gold miners / XLB counter-trend / XLI counter-trend / XLV+XLP defensive). Deployment 11.59% vs 75% floor = -63.4pp below floor (under-deployment binding structural flag persists into Wk-30). 5 structural slots open / Wk-29 FRESH **0/3 used — 3 slots EXPIRE unused** (Fri 12/25 CLOSED; Wk-30 Mon 12/28 resets 3/3).
+
+**Trades today:** NONE — 0 FRESH / 0 exits / 0 cuts / 0 trims / 0 tighten. Position count 1 → 1. Deployment 11.52% → 11.59% (price mark only).
+
+**Wk-29 FINAL running count (Thu EOD — week closed):** **0/3 FRESH slot-consuming trades used** (Mon tighten was cancel+replace, non-slot-consuming). **3 FRESH slots EXPIRE unused** (Fri 12/25 CLOSED). 1 trade this week (ORCL trail 10%→7% tighten Mon 12/21). Wk-30 reset: 3/3 FRESH slots live Mon 12/28 open.
+
+**Post-close order state (1 GTC stop / 1 position):**
+- ORCL 95 sh: trail 7% stop $112.86015 hwm $121.355 (21204e6c) — unchanged from Mon tighten; GTC buffer 5.23% (improving); expires 2027-03-19.
+
+**Scheduler health — Thu 12/24 EOD Wk-29 Day 4 (Xmas-eve ½-session):**
+- **Pre-mkt research 07:33 ET:** FIRED + persisted (commit 285ff25 on main).
+- **Midday routine 11:00 ET:** FIRED + persisted (commit 93d5770 on main) — 2h pre-close; passive hold documented.
+- **Market-open routine 09:30 ET:** NOT FIRED / UNPERSISTED (no commit visible between pre-mkt + midday; ORCL gapped +$1.19 at open to $119.01, no rule-threshold crossings).
+- **EOD routine 14:50 ET (this fire):** fires ~1h50m POST-close (vs Mon-Wed cadence 70min PRE-close) — Thu Xmas-eve ½-session timing adjustment (market closed 13:00 ET).
+- **Rolling anomaly tally (updated):** Thu 12/24 = 3-of-4 routines fired (pre-mkt + midday + EOD; market-open missed); Wed 12/23 3/4; Tue 12/22 cadence uncertain; Mon 12/21 2/4; Fri 12/18 EOD historical miss. Wk-29 Day-4 cadence restored to 3/4 modal ratio.
+- **Branch anomaly:** session arrived on `claude/funny-faraday-ysz4qm` (per-session default); CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced — checkout main + ff-pull (0b263de..93d5770 = pre-mkt + midday commits) + append EOD snapshot on main.
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-12-23` = Wed settle (last_equity $97,467.62); today's post-close equity $97,588.59 reflects Thu ½-session close print; unrealized_intraday_pl +$120.97 cross-confirms Day P&L direction.
+
+**Mon 12/28 (Wk-30 Day 1, Monday — post-Xmas Fri-CLOSED / 3-day weekend gap / full session) plan:**
+1. **Pre-mkt research 06:00 ET** — Wk-30 Day-1 open; ORCL overnight 3-day-gap read; RESEARCH-LOG + TRADE-LOG tail; Wk-30 calendar (full week; year-end positioning / Santa-rally continuation / tax-loss harvesting tail); FRESH entry eligibility screen (10 sectors blocked; 3/3 Wk-30 slots live).
+2. **ORCL management — 3-DAY GAP WATCH** — ORCL +10.91% unrl at Thu ½-close / HWM $121.355 held / mark $119.0934. 3-day carry Fri+Sat+Sun. Watch for: (a) Mon gap-down through $112.86 stop (5.23% buffer); (b) Mon gap-up re-takes $121.355 HWM → ratchet stop higher; (c) +20% trigger $128.86 (-7.58% away) → cancel+replace to trail 5%; (d) cut $99.86 (-16.2% away); (e) thesis-break $93 (-22.0% away).
+3. **FRESH entry hunt — Wk-30 live** — 3 FRESH slots / 5-session full week. 5 structural slots open. Deployment floor mitigation needs +63.4pp to hit 75% floor (not achievable with 3 slots at HALF-size caps). Document structural block rationale if no new leader emerges from Wk-29 scan rotation.
+4. **Macro calendar** — Wk-30 (12/28-1/1): Mon housing data / Tue consumer confidence / Wed pending home sales / Thu jobless claims / Fri 1/1 CLOSED New Year. Year-end window-dressing / Santa-rally tail / January-effect positioning watch.
+5. **Risk flags** — ORCL +10.91% unrl = profit at risk if 3-day-gap-down Mon through $112.86 stop. Trail 7% at $112.86015 is first defense (+$5.48 above entry = GAIN LOCKED); manual -7% cut at $99.86 is second. 3-day-weekend gap risk + thin year-end liquidity.
+6. **Routine persistence** — Wk-29 modal 3/4 ratio (market-open consistently missed Mon-Wed-Thu). Mon Wk-30 Day-1 cadence targets 4-of-4 fire ratio. Market-open 09:30 ET should re-enter cadence after holiday-week disruption.
+7. **Phase posture** — Phase P&L -$2,411.41 / -2.411% (vs Wed EOD -$2,485.83 / -2.486%; **+$74.42 modest recovery**; net Phase vs Mon 12/14 low -3.524% = +111bps still above low). **Wk-29 net**: baseline Fri 12/18 settle $97,718.42 → Thu 12/24 close $97,588.59 = **-$129.83 / -0.133%** (4-session: Mon +$42.75 / Tue -$322.19 / Wed +$75.19 / Thu +$74.42). Challenge-window posture: Wk-29 CLOSED with 0 FRESH entries / 1 tighten / 1 open position in profit / under-deployment binding structural flag carries forward into Wk-30; Wk-30 opens with 3/3 FRESH slots live + 5-session full week.
+
