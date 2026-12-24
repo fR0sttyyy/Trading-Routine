@@ -7758,3 +7758,30 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 5. **Risk flags** — ORCL +10.18% unrl = profit at risk if gap-down Thu through $112.86 stop. Trail 7% at $112.86015 is first defense (+$5.48 above entry = GAIN LOCKED); manual -7% cut at $99.86 is second. ½-session thin-liquidity whipsaw risk elevated.
 6. **Routine persistence** — Wed 3/4 fire ratio (market-open missed). Thu ½-session routine cadence: pre-mkt + market-open + midday (likely consolidated given short session) + EOD (adjust to ~12:15 ET given 13:00 close? — or run at normal 14:50 UTC 70min pre-close = 09:50 ET ???). Scheduler may need Thu-specific timing override.
 7. **Phase posture** — Phase P&L -$2,485.83 / -2.486% (vs Tue EOD -$2,561.02 / -2.561%; **+$75.19 modest recovery**; net Phase vs Mon 12/14 low -3.524% = +104bps still above low). Challenge-window posture: Wk-29 Day-3 passive hold; 1 position in profit; GTC buffer improving to 4.61%; under-deployment binding structural flag carries forward into final Wk-29 session (Thu½).
+
+
+## 2026-12-24 — Midday Scan (Wk-29 Day 4 / Thu Xmas-eve ½-session / 11:00 ET / 2h to 13:00 close)
+
+**State:** 1/6 positions / 88.37% cash / Wk-29 FRESH 0/3 used / daytrade 0
+- ORCL 95 sh @ $107.3796 avg → $119.625 / +11.40% unrl / +$1,163.31 (intraday +1.53% vs lastday $117.82)
+- Market value $11,364.85 → 11.64% deployed (equity $97,639.57)
+- GTC trail 7% stop $112.86015, HWM $121.355 (id 21204e6c) — qty_available=0 full coverage
+
+**Actions:** NONE
+- STEP 3 (cut -7%): skip — +11.40% not triggered (cut line $99.86; cushion +19.8%)
+- STEP 4 (tighten winners): skip — +15% trail 7% already executed Mon 12/21; next +20% trigger $128.86 is -7.2% below current ($119.625). HWM $121.355 is -5.8% below +20%.
+- STEP 5 (thesis): INTACT — $119.625 vs $93 break = +28.6% buffer; AI-infra thesis holds; intraday +1.53% is constructive on near-HWM
+- STEP 6 (research): skip — no sharp dislocation; +1.53% intraday is in-range Xmas-eve ½-session drift; pre-mkt research covered 24Shell/catalysts
+- STEP 7 (notify): skip — no action
+
+**Note:** Midday fires 16:00 UTC = 11:00 ET on Thu ½-session (closes 13:00 ET / 18:00 UTC). ORCL mark $119.625 is up +$1.805 vs Wed close $117.82 (+1.53% intraday); approaching HWM $121.355 (-1.43% below = $1.73 further rally would ratchet GTC). Day P&L +$171.95 (equity $97,639.57 vs last_equity $97,467.62). GTC buffer $119.625 → $112.86015 = **5.99%** (well above 3% min; improved from Wed EOD 4.61% on intraday price lift). HWM unchanged (no new intraday high yet; trail only ratchets up). Stop $112.86015 locks +$5.48 above entry cost = +$520.60 GAIN if stopped. Position fully covered (qty_available=0 → all 95 sh reserved to GTC).
+
+**Phase P&L context:** -$2,360.43 (-2.360% vs $100k start; improved from Wed EOD -$2,485.83 by +$125.40). Still above Mon 12/14 low -3.524%. Deployment 11.64% vs 75% floor = -63.4pp under-deployment flag persists Day 4. Wk-29 FRESH 0/3 used (3 unused slots expire today; realistic ½-session + 2h-to-close = 0 FRESH entries; pre-mkt research documented 8 ideas all failing specific named test / Test 3 structural ½-session Xmas-gap penalty).
+
+**½-session watch items (2h to 13:00 ET close):**
+- HWM breakout watch: ORCL $121.355 (+$1.73 further = 1.45% move) → GTC auto-ratchet server-side
+- +20% trigger: $128.86 (-7.17% away; very unlikely in 2h ½-session)
+- Xmas-eve thin-liquidity whipsaw risk through 13:00 close
+- Thu close = 3-day carry into Mon 12/28 Wk-30 Day-1 open (gap risk)
+
+**Scheduler health:** Midday 16:00 UTC / 11:00 ET fires 2h before Thu ½-session 13:00 ET close (normal cadence; Thu-specific timing holds). Pre-mkt research 07:33 ET Thu persisted (commit 285ff25 on main). Branch policy: session arrived on `claude/tender-franklin-6mvz08` default → CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced; midday commit on main.
