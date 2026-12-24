@@ -15366,3 +15366,162 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **CORE PCE 08:30 ET = RUNTIME GATE** — market-open routine reads tape direction before any reactive move; qualifying post-PCE XLK re-engagement would be HALF-SIZE per macro-event rule
 - **RESOLVE-NOW:** ORCL ex-div / halt / earnings check resolved (no scheduled event Wed); all structural ideas have named failed tests; no deferrable facts remain pre-open
 - **Flat-session violation check:** NOT a violation — ORCL monitor active; 0 qualifying pre-mkt setups with specific failed tests documented; Core-PCE legitimate binary gate; deployment -63.5pp flag persists structurally (not a decision-rule violation per CLAUDE.md)
+
+## 2026-12-24 — Pre-Market Research (Wk-29 Day 4 / Thu / Xmas-eve HALF-SESSION / 13:00 ET close / Fri 12/25 CLOSED)
+
+### Account Snapshot (pre-open Thu 12/24 07:33 ET / balance_asof 2026-12-23 = Wed settle)
+- Equity $97,726.02 | Last_equity $97,467.62 (Wed settle) | Day P&L +$258.40 (+0.265% intraday on ORCL mark)
+- Cash: $86,274.72 (88.28% cash) / Buying power: $377,162.52 (reg-T) / $92,000.37 (non-marginable)
+- Daytrade count: 0 (clean) | Phase P&L: -$2,273.98 / -2.274% (vs $100k baseline)
+- Positions: 1/6 — ORCL 95 sh @ $107.3796 avg → **$120.54 current (+12.26% / +$1,250.24 unrl / intraday +2.31% vs Wed lastday $117.82)**
+- Open orders: 1 — ORCL trailing_stop 7% GTC, stop **$112.86015**, HWM **$121.355** (id 21204e6c; no HWM update yet pre-open; current $120.54 = -0.67% below HWM = near breakout)
+
+### Market Context (Thu 12/24 pre-open — Wk-29 Day 4 / Xmas-eve ½-session / 13:00 ET close)
+- Wed 12/23 close → Thu pre-open: **SPX 7378.44 (+0.83% Wed) / IXIC 25028.96 (+1.14%) / DJI 50106.46 (+0.62%)** — broad rebound off Tue selloff; XLK +1.26% recovered Tue's -2.28% fade
+- **VIX 15.57 (-0.7%)** — compressed further into Xmas; risk-on regime intact
+- Futures: **ES +0.25% / NQ +0.27%** — continuation bid pre-open Thu
+- WTI **$80.84 (-0.55%)** / Brent $87.99 (-0.52%) — holding > $80 Day 6 (compressed range Day 2)
+- Sectors Wed close: **XLI +1.28% / XLK +1.26% / XLB +0.86% / XLV +0.68% / XLF +0.49% / XLP +0.47% / XLE +0.15%** — broad rebound; cyclicals + tech leading; XLE no leadership Day 1 (end of Day-5 energy regime leadership?)
+- Today's catalysts: **QUIET DATA DAY** — No CPI/PPI/FOMC/jobs/PCE scheduled (next: Jan 8 Jobs per Instagram econ-calendar feed; one scraped source conflictingly claimed CPI+jobs Dec 24 but countered by multiple other feeds showing "no release today")
+- Earnings: **NO MATERIAL US BMO** — only micro-cap Taiwan names (LUNG YEN, HON CHUAN, BioLASCO, singlewell, C-TECH — all 5530/9939/6662/3490/3625 TWO/TW listings, zero US tape impact)
+- ½-session calendar: **Thu 12/24 close 13:00 ET / Fri 12/25 CLOSED Xmas / Wk-30 opens Mon 12/28 full session**
+
+### Regime Posture
+- **VIX 15.57 sub-20 risk-on compressed** — tactically green but any shock priced thin; Xmas-eve ½-session = highest whipsaw risk week
+- **XLK momentum RE-ENGAGED Wed +1.26%** — but 1-session bounce after 4-day fade = not yet confirmed resumption (needs ≥ 2 sessions follow-through); still too thin to call momentum re-qualified
+- **Energy regime Day 6** — WTI $80.84 > $80 holding; XLE +0.15% Wed = no leadership this session; sector-2-fail structural block still binding
+- **Semi sub-sector**: NVDA/AVGO/AMD no fresh Thu catalyst
+- **Xmas-eve Day 4**: tax-loss harvesting winding down; year-end positioning / Santa rally mechanics; thin volume peaks today
+- Wk-29 posture: Day 4 of 4 (final); FRESH 3/3 **UNUSED** (Mon ARM conditional did not fire; Tue+Wed flat); ½-session limits realistic deployment to 0-1 FRESH max
+- Deployment 11.72% vs 75% floor = **-63.3pp under-deployment** flag persists Day 4
+
+### ORCL — PRIORITY MONITOR (near-HWM breakout watch)
+
+**Current state:** 95 sh @ $107.38 avg → **$120.54 current / +12.26% unrl / +$1,250.24**
+- GTC trail 7% $112.86015 server-side; HWM $121.355 (set Mon 12/21 14:52 ET tighten exec)
+- **Cushion: $120.54 vs $112.86 = +6.37% buffer** (above 3% min; IMPROVING from Wed 4.61% as price lifted)
+- Current $120.54 vs HWM $121.355 = -0.67% away → **near breakout**; any intraday tick > $121.355 ratchets GTC server-side and lifts stop
+- Thesis-break level $93.00 — current $120.54 = +29.6% buffer = INTACT
+- Stop $112.86 = +$5.48 above entry cost = GAIN LOCKED $520.60 on any stop-out
+
+**Rule check — all steps clean:**
+- STEP 3 cut losers: +12.26% >> -7% → no cut (cut line $99.86; +20.7% above)
+- STEP 4 tighten winners:
+  - +15% trigger $123.49 → already executed Mon 12/21 (trail 10% → 7%); current $120.54 = -2.4% below trigger
+  - +20% trigger $128.86 → current $120.54 = -6.5% below ($8.32 away); **NOT yet actionable**; if intraday hits $128.86 → MUST cancel GTC 21204e6c + resubmit trail_percent=5
+- STEP 5 thesis: AI-infra demand intact; Oracle24Shell flaw disclosed Sat 12/19 + patch released = 5-day-old known risk already in tape; no fresh bearish catalyst Thu
+- STEP 6 GTC coverage: 1-of-1 positions covered at 7% trail; buffer 6.37% (above 3% min)
+- STEP 7 notification: no action notify-worthy pre-open
+
+### Trade Ideas Screened (Thu 12/24 Wk-29 Day 4 Xmas-eve ½-session — each tagged per CLAUDE.md Decision Rule)
+
+**#1 — ORCL ADD (scale up at near-breakout)**
+- No fresh dated catalyst Thu 12/24; Q2 earnings consumed Tue 12/15 (9 sessions stale); 24Shell flaw disclosed Sat 12/19 (5 sessions stale)
+- **DOES NOT QUALIFY — fails Test 1 (no fresh dated catalyst Thu).**
+
+**#2 — ARM / NVDA / AVGO / AMD (semi/AI-infra resumption on XLK +1.26% Wed)**
+- Catalyst: XLK Wed +1.26% bounce is 1-session move after 4-day fade; not yet 2-session confirmation → **Test 2 momentum not yet re-qualified**; also no NAME-specific catalyst Thu for any individual semi
+- **DOES NOT QUALIFY — fails Test 1 (no fresh name catalyst) AND Test 2 (sector momentum needs 2nd confirmation session before re-qualifying).**
+
+**#3 — XLI / XLB (cyclical rotation on XLI +1.28% / XLB +0.86% Wed)**
+- Catalyst: 1-session cyclical bid; no name-specific catalyst Thu
+- Test 2: XLI/XLB historically counter-trend to challenge posture; 1-session bounce not confirmed momentum
+- **DOES NOT QUALIFY — fails Test 1 AND Test 2 (1-session move insufficient; no RS leadership pattern).**
+
+**#4 — XOM / CVX / XLE (energy Day 6 regime)**
+- WTI $80.84 > $80 Day 6, but XLE +0.15% Wed = NO leadership (Day-5 energy leadership broken by XLE finishing last of all green sectors Wed)
+- Sector 2-fail exit still binding (no documented reset clause)
+- **DOES NOT QUALIFY — fails Test 2 (sector exited + leadership broken Wed).**
+
+**#5 — Defensive XLV / XLP / XLU**
+- XLV +0.68% / XLP +0.47% Wed; defensives historically DEAD this cycle
+- No name-specific catalyst
+- **DOES NOT QUALIFY — fails Test 1 AND Test 2.**
+
+**#6 — XLF (financials)**
+- 2-fail exit (Wk-27 KRE/WFC); +0.49% Wed = no leadership
+- **DOES NOT QUALIFY — fails Test 2 (2-fail).**
+
+**#7 — IWM (small-cap Xmas-eve Santa rally positioning)**
+- Catalyst = calendar seasonal = NOT a dated name-specific catalyst
+- Thin ½-session liquidity = Test 3 risk (stop whipsaw)
+- **DOES NOT QUALIFY — fails Test 1 (seasonal not a dated catalyst) AND Test 3 (½-session stop whipsaw risk).**
+
+**#8 — Any new initiation Thu ½-session**
+- ½-session structural barriers: closes 13:00 ET = only 3.5 hours; thin volume peaks today (worst entry liquidity of calendar year); 1-day-overnight-into-Xmas gap risk → Test 3 stop-definition compromised
+- **DOES NOT QUALIFY — fails Test 3 structurally (½-session + Xmas gap risk compromises 7-10% stop definability; whipsaw stop-out probability elevated; no catalyst worth accepting the structural entry penalty).**
+
+**Summary:** 0 qualifying setups Thu ½-session. All 8 ideas fail specific named test. Ideas #2 (semi/AI-infra) + #3 (cyclicals) are the most-watchable for Wk-30 Mon 12/28 re-screen if XLK/XLI confirm Day-2 of rebound.
+
+**RESOLVE-NOW check:**
+- ORCL ex-div / halt / earnings Thu 12/24: no scheduled event; 24Shell patch news is ongoing but non-thesis-impacting
+- No name-specific catalysts on screened ideas that are deferrable-today
+- XLK Day-2 confirmation requires actual Thu tape read; can't be pre-committed pre-open
+- No RESOLVE-NOW facts that unblock any Thu qualifier
+
+**NOT a flat-session violation** — 0 qualifying setups; every failure named with specific test; Xmas-eve ½-session structural entry penalty documented (Test 3 fail); ORCL position monitor active.
+
+### Risk Factors — Thu 12/24 (Wk-29 Day 4 Xmas-eve ½-session)
+1. **½-SESSION 13:00 ET CLOSE** — 3.5-hour tape; thin volume peaks today; worst entry liquidity week
+2. **3-DAY CARRY INTO XMAS WEEKEND** (Thu close → Mon 12/28 open) — gap risk on any name entered Thu
+3. **ORCL cushion +6.37%** — healthy but any -6.37% intraday reversal fires GTC; HWM near breakout = ratchet available if up-leg continues
+4. **Oracle24Shell patch** — 5-day-old known risk; already in tape; monitoring for fresh exploit disclosures (none found Thu pre-open)
+5. **Xmas-eve ½-session whipsaw** — stops get run harder in thin books; particularly dangerous for new entries with undefined-through-gap stops
+6. **VIX 15.57 compressed** — low fear + Xmas truncation = sharp spike risk on any surprise
+7. **PDT clean** (daytrade 0) — no constraint
+8. **Under-deployment binding structural flag** — -63.3pp vs 75% floor; persists Wk-29 Day 4; realistic floor mitigation path = Wk-30 Mon fresh screens
+9. **Year-end positioning climax** — final ½-session before Xmas long weekend; mechanical flows peak
+10. **9-week weekly-review backlog** — HIGH severity carry persists
+
+### Sector Posture (Thu 12/24 Wk-29 Day 4 pre-open)
+- **Owned (11.72% mv):** ORCL 95 sh (AI-infra / XLK; +12.26% unrl; GTC trail 7% $112.86 cushion +6.37%; near-HWM $121.355 breakout watch)
+- **5 structural slots open** / 88.28% cash / **Wk-29 FRESH 3/3 unused** (final day)
+- **Sector momentum map Thu:**
+  - XLK Day-4 fade reversed Wed +1.26% = 1-session rebound; needs 2nd confirmation Thu/Mon
+  - XLI/XLB cyclicals +1.28%/+0.86% = 1-session bounce; no RS pattern
+  - XLE Day 6 energy flat +0.15% = leadership lost; structurally blocked anyway
+  - XLV/XLP/XLF defensives/financials modest green = structurally blocked
+- **Blocked (10):** XLF (2-fail), XLV/XLP/XLU (defensive DEAD), XLB/XLI (counter-trend / no RS confirmed), IWM (seasonal only), GLD/TLT (hawkish rate posture), crypto, homebuilders, XLE (2-fail)
+- **Re-qualify triggers Wk-30 Day 1 Mon 12/28:**
+  - XLK Day-2 confirmation if Thu ½-session holds +0.5%+ → AI-infra / semi name-specific screen
+  - Fresh name-specific catalysts on Mon pre-mkt
+  - Energy 2-fail reset: requires strategy-doc revision (not a session task)
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine Thu 09:30 ET)
+
+**1. ORCL POSITION MONITOR (PRIORITY 1 — only active instruction):**
+- Verify fresh ORCL quote at 09:30 ET
+- IF ORCL < $112.86 at open or intraday → GTC auto-fires server-side; routine confirms fill, logs exit, posts ClickUp
+- IF ORCL < $93.00 intraday → MANUAL cut (thesis-break; cancel GTC, submit market sell 95 sh)
+- IF ORCL ≥ $128.86 (+20% trigger) → tighten to 5% trail (cancel GTC 21204e6c, submit trail_percent=5)
+- IF ORCL new intraday HWM > $121.355 → GTC HWM ratchets server-side; stop auto-lifts above $112.86 (monitor near-breakout watch; $120.54 = -0.67% away)
+- ELSE: HOLD; log cushion + HWM state
+
+**2. NO FRESH BUYS THU** — every screened idea fails specific named test; ½-session + Xmas gap = structural Test 3 fail even on names with latent catalysts; best use of ½-session = position monitor only
+
+**3. Midday routine ~11:10 ET (or adjusted earlier for ½-session):**
+- ORCL cushion / HWM / unrl recheck
+- Any intraday HWM break > $121.355 → confirm GTC server-side ratchet; log new stop level
+- +20% trigger $128.86 watch (unlikely intraday given current +12.26% / $8.32 further run needed in 3.5 hours)
+- Wk-29 FRESH 3/3 budget unused final-day confirmation
+
+**4. EOD routine — SPECIAL SCHEDULE WATCH:**
+- Thu ½-session closes 13:00 ET = 18:00 UTC
+- Standard EOD cadence fires 14:50 ET / 19:50 UTC = AFTER market closed on Thu; EOD will capture final close prices
+- OR: if routine fires at normal UTC time 19:50 UTC = 14:50 ET = 1h50m POST-close = fine for EOD snapshot
+- Confirm scheduler fires + captures Thu final close
+- Wk-30 Mon 12/28 pre-positioning: XLK Day-2/3 confirmation screen; fresh name-specific catalyst hunt; ORCL year-end mark
+
+### Scheduler Health
+- **Pre-mkt research 07:33 ET Thu 12/24:** THIS fire (12:33 UTC = 07:33 ET — structural ~90min drift from 06:00 target persists; stable cadence)
+- **Wk-29 recap through Wed:** Mon 12/21 pre-mkt 48897af + Mon EOD 9503918 + Tue EOD 90e8831 + Wed pre-mkt b693462 + Wed midday 0593eba + Wed EOD 0b263de persisted on main; Tue 12/22 pre-mkt MISSED; market-open routines Mon-Wed unverified (no commit); midday Tue MISSED (Wed restored); fire ratio Mon 2/4, Wed 3/4
+- **Carry:** 9-week weekly-review backlog persists (HIGH severity; Wk-29 Thu ½-session is likely Wk-29 close = weekly-review Fri 12/25 CLOSED → Sun/Mon catch-up window)
+- **Branch policy:** session default `claude/stoic-newton-5k9el9` → CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced; checked out main + will commit here
+- Data integrity: Alpaca account + positions + orders + context + ORCL quote (close-price $120.54; live quote stale b=$111.10 a=$0 ap=0 = pre-mkt pre-open quote; z=A reg-hours-not-yet-open) + 3 news queries (catalysts + earnings BMO + econ-cal + ORCL) all fetched cleanly; no exits 3/4 (no WebSearch fallback); balance_asof 2026-12-23 confirms Wed settle
+
+### DECISION
+- **ORCL HOLD** — all rule-checks clean (+12.26% unrl; cushion +6.37% above 3% min; thesis buffer +29.6%; stop $112.86 locks +$520.60 gain; HWM $121.355 = -0.67% from current = near-breakout watch for intraday ratchet)
+- **NO FRESH THU BUYS** — 8 ideas screened, all fail specific named test; Xmas-eve ½-session structural Test 3 entry-penalty documented (3.5-hour tape + 3-day Xmas carry + thin liquidity + stop-undefined-through-gap risk); no latent catalyst justifies accepting penalty
+- **RESOLVE-NOW:** ORCL ex-div / halt / earnings resolved (no Thu event); no deferrable facts remain pre-open; XLK Day-2 confirmation requires actual tape read
+- **Flat-session violation check:** NOT a violation — ORCL monitor active; 0 qualifying pre-mkt setups with specific failed tests documented (½-session Test 3 structural penalty is a named condition, not patience excuse); deployment -63.3pp flag persists structurally (not a decision-rule violation per CLAUDE.md)
+- **Wk-30 Mon 12/28 pre-positioning:** XLK Day-2/3 confirmation screen primary; AI-infra / semi name-specific catalyst hunt (NVDA earnings, AVGO, ARM); cyclical XLI/XLB confirmation if 2nd session green; fresh FRESH 3/3 budget resets Mon
