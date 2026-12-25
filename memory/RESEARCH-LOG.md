@@ -15525,3 +15525,92 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **RESOLVE-NOW:** ORCL ex-div / halt / earnings resolved (no Thu event); no deferrable facts remain pre-open; XLK Day-2 confirmation requires actual tape read
 - **Flat-session violation check:** NOT a violation — ORCL monitor active; 0 qualifying pre-mkt setups with specific failed tests documented (½-session Test 3 structural penalty is a named condition, not patience excuse); deployment -63.3pp flag persists structurally (not a decision-rule violation per CLAUDE.md)
 - **Wk-30 Mon 12/28 pre-positioning:** XLK Day-2/3 confirmation screen primary; AI-infra / semi name-specific catalyst hunt (NVDA earnings, AVGO, ARM); cyclical XLI/XLB confirmation if 2nd session green; fresh FRESH 3/3 budget resets Mon
+
+
+## 2026-12-25 — Pre-Market Research (Wk-29 CLOSED / Fri / **US MARKET HOLIDAY — CHRISTMAS DAY — EXCHANGES CLOSED**)
+
+### Holiday Notice
+- **NYSE + NASDAQ CLOSED Fri 12/25** — no regular session, no pre-market, no after-hours US-equities trading
+- Wk-29 ended Thu 12/24 ½-session close 13:00 ET; Wk-30 opens Mon 12/28 full session (normal hours)
+- This pre-mkt routine still fires on schedule; logging a holiday no-action snapshot per workflow spec
+- Research context quotes returned show stale carry (all indices/sectors "+0%" chg from Thu close is holiday-closed data, not a tape read)
+- ORCL quote shows pre-open wide spread ($113.58 bid / $126.07 ask / t=2026-12-24T18:00 UTC = Thu close) = illiquid, no live price
+
+### Account Snapshot (Fri 12/25 holiday / balance_asof 2026-12-24 = Thu ½-close)
+- **Equity $97,678.52** | Last_equity $97,678.52 (Thu settle) | Day P&L $0 (market closed; unrealized_intraday_pl $0)
+- Cash: $86,274.72 (88.33% cash) / Buying power: $377,029.52 (reg-T) / $91,976.62 (non-marginable)
+- Daytrade count: 0 (clean) | Phase P&L: **-$2,321.48 / -2.321%** (vs $100k baseline)
+- Positions: 1/6 — ORCL 95 sh @ $107.3796 avg → $120.04 settle (+11.79% / +$1,202.74 unrl; Thu close price carried through holiday)
+- Open orders: 1 — ORCL trailing_stop 7% GTC, stop $112.86015, HWM $121.355 (id 21204e6c; expires 2027-03-19); unchanged through holiday
+
+### Market Context (Fri 12/25 — HOLIDAY)
+- **US EQUITIES: CLOSED** — NYSE, NASDAQ, AMEX all closed full day; bond market also closed
+- CME equity futures: closed 09:30 ET Thu 12/24, reopen 18:00 ET Fri 12/25 (Sun resume for Mon 12/28 session)
+- WTI futures closed; crypto 24/7 (not traded by this bot — stocks only)
+- Thu close carry: SPX 7430.93 / IXIC 25187.15 / DJI 50539.15 / VIX 14.82 / WTI $80.93 / XLK $167.56 / XLF $56.10 (+1.04% Thu) / XLE $62.08 (+0.88% Thu) / XLV $181.48 (+0.96%) — broad risk-on close into Xmas long weekend
+- **Today's catalysts: NONE** — no US data releases, no earnings, no FOMC speakers; global markets mostly closed (ex-China/Japan some hours)
+
+### ORCL — Holiday Hold
+- 95 sh @ $107.38 avg → $120.04 settle / **+11.79% unrl / +$1,202.74**
+- GTC trail 7% $112.86015 live server-side (expires 2027-03-19); HWM $121.355 (set Mon 12/21 tighten)
+- Cushion: $120.04 vs $112.86 = **+6.37% buffer** (above 3% min)
+- +15% trigger $123.49 → already executed Mon 12/21 (trail 10% → 7%); current $120.04 = -2.80% below
+- +20% trigger $128.86 → current = -6.85% below ($8.82 away); not actionable
+- Thesis-break $93 → current +29.0% buffer = INTACT
+- Stop locks +$520.60 gain if stopped out
+- **NO ACTION POSSIBLE** — market closed; GTC auto-handles any Mon gap-down through $112.86
+
+### Trade Ideas Screened — Fri 12/25
+- **0 ideas screenable** — exchange closed; no entries can be placed; no stops can trigger; no quotes update
+- Carry-forward watch list for Wk-30 Mon 12/28 pre-mkt (06:00 ET re-screen):
+  - XLK Day-2 confirmation (Wed +1.26% / Thu close $167.56 holiday carry) → AI-infra / semi re-engagement test Mon
+  - XLI/XLB cyclical 2nd-session confirmation
+  - Fresh name-specific catalysts Mon pre-open
+  - ORCL overnight 3-day-gap read (Thu close $120.04 → Mon open)
+
+### Risk Factors — Fri 12/25 (holiday / Mon open setup)
+1. **3-DAY WEEKEND GAP** (Thu ½-close 13:00 ET → Mon 12/28 09:30 ET open) — gap risk on ORCL + any news over long weekend
+2. **ORCL cushion +6.37%** — healthy; any -6.37% gap-down Mon fires GTC server-side (gain still locked +$520.60)
+3. **Oracle24Shell flaw** — 6-day-old disclosure; patch released Sat 12/19; monitor for fresh exploit disclosures over weekend
+4. **VIX 14.82** — compressed; low-fear regime priced thin over 3-day gap
+5. **Year-end positioning Monday** — window-dressing / Santa-rally continuation / January-effect preview
+6. **PDT clean** (daytrade 0) — no constraint Mon
+7. **Under-deployment binding structural flag** — -63.4pp vs 75% floor; persists into Wk-30
+8. **9-week weekly-review backlog** — HIGH severity carry (Fri 12/25 is nominal weekly-review day but holiday closed → Mon/post-Mon catch-up window)
+
+### Sector Posture (Fri 12/25 holiday / Thu close carry)
+- **Owned (11.67% mv):** ORCL 95 sh (AI-infra / XLK; +11.79% unrl; GTC trail 7% $112.86 cushion +6.37%)
+- **5 structural slots open** / 88.33% cash / **Wk-30 FRESH 3/3 live Mon 12/28**
+- Sector momentum map (Thu close carry): XLF +1.04% / XLV +0.96% / XLE +0.88% / XLB +0.85% / XLP +0.72% / XLI +0.65% / XLK +0.45% — broad green close; no single-sector leadership; Wk-30 Mon re-screen required to confirm momentum map
+- Blocked (10) structural: XLF (2-fail), XLV/XLP/XLU (defensive DEAD), XLB/XLI (counter-trend), IWM (seasonal), GLD/TLT (hawkish), crypto, homebuilders, XLE (2-fail)
+
+### ENTER AT OPEN — N/A FRIDAY 12/25
+
+**No market-open routine runs today — US markets closed.**
+
+**Wk-30 Mon 12/28 pre-positioning (next scheduled pre-mkt 06:00 ET, structural ~07:33 ET drift):**
+1. ORCL overnight 3-day-gap read (Thu close $120.04 → Mon open)
+2. If ORCL gap-down < $112.86 → GTC auto-fires at open; routine confirms + logs exit
+3. If ORCL gap-up new HWM > $121.355 → GTC HWM ratchets server-side
+4. If ORCL ≥ $128.86 intraday → cancel+replace to trail 5%
+5. XLK Day-2/3 confirmation screen (Wed +1.26% → Thu +0.45% = 2-session green; Mon tests continuation)
+6. AI-infra / semi name-specific catalyst hunt: NVDA, AVGO, ARM, AMD
+7. Cyclical XLI/XLB 2nd-session confirmation re-screen
+8. Fresh FRESH 3/3 budget resets live (Wk-30 Mon = Day 1)
+9. Weekly-review backlog HIGH severity — Wk-29 recap write-up candidate for Mon mid-session
+
+### Scheduler Health
+- **Pre-mkt research 07:33 ET Fri 12/25:** THIS fire (12:33 UTC = 07:33 ET — structural ~90min drift from 06:00 target persists; stable cadence)
+- **US MARKET CLOSED** — no market-open / midday / EOD routines will fire today meaningfully; if they do fire (per scheduler), they will log holiday no-action entries
+- **Wk-29 Thu 12/24 recap:** pre-mkt 285ff25 + midday 93d5770 + EOD persisted on main (3/4 fire ratio; market-open missed but ORCL no threshold crossings so no execution gap); Wk-29 FINAL = 0/3 FRESH used (all 3 expire); 1 trade total (Mon ORCL tighten)
+- **Branch:** session arrived on `claude/stoic-newton-kngsea` default → CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced → checkout main + commit here
+- **Carry:** 9-week weekly-review backlog persists (HIGH severity; Wk-29 close review due; holiday Fri blocks today)
+- Data integrity: Alpaca account + positions + orders + context + ORCL quote + 1 news query (holiday confirm) all fetched cleanly; no exits 3/4; balance_asof 2026-12-24 confirms Thu ½-close settle; account/positions/orders unchanged vs Thu EOD snapshot (as expected on closed-market day)
+
+### DECISION
+- **ORCL HOLD** — all rule-checks clean (+11.79% unrl / cushion +6.37% / thesis buffer +29.0% / stop $112.86 locks +$520.60 gain); GTC server-side, no manual action possible on closed exchange
+- **NO FRESH BUYS** — market closed; no orders can be placed; 0 qualifying setups by definition (Test 3 definable stop requires live tape)
+- **Flat-session violation check:** NOT a violation — market closed = no sessions exist; Fri 12/25 is a US holiday per NYSE calendar; 0 qualifying setups structurally impossible
+- **No RESOLVE-NOW facts** — all pending items (XLK Day-2/3 confirmation, fresh catalyst screen) require Mon 12/28 live tape to resolve
+- **Wk-29 CLOSED net:** -$129.83 / -0.133% (4-session: Mon +$42.75 / Tue -$322.19 / Wed +$75.19 / Thu +$74.42); 0 FRESH trades; 1 tighten (Mon ORCL 10%→7%); 1 position in profit carried forward
+- **Wk-30 Mon 12/28 PRIORITY QUEUE:** (1) ORCL 3-day-gap read + rule check (2) XLK Day-2/3 confirmation test (3) AI-infra name-specific catalyst hunt (4) cyclical XLI/XLB re-screen (5) weekly-review backlog catch-up window
