@@ -15614,3 +15614,169 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **No RESOLVE-NOW facts** — all pending items (XLK Day-2/3 confirmation, fresh catalyst screen) require Mon 12/28 live tape to resolve
 - **Wk-29 CLOSED net:** -$129.83 / -0.133% (4-session: Mon +$42.75 / Tue -$322.19 / Wed +$75.19 / Thu +$74.42); 0 FRESH trades; 1 tighten (Mon ORCL 10%→7%); 1 position in profit carried forward
 - **Wk-30 Mon 12/28 PRIORITY QUEUE:** (1) ORCL 3-day-gap read + rule check (2) XLK Day-2/3 confirmation test (3) AI-infra name-specific catalyst hunt (4) cyclical XLI/XLB re-screen (5) weekly-review backlog catch-up window
+
+## 2026-12-28 — Pre-Market Research (Wk-30 Day 1 / Mon / full session)
+
+### Account Snapshot (pre-open Mon 12/28 07:33 ET / balance_asof 2026-12-25 = Fri holiday settle)
+- Equity **$97,283.59** | Last_equity $97,678.52 (Fri) | Day P&L **-$394.93 / -0.404%** (ORCL pre-mkt gap -3.46%)
+- Cash: $86,274.72 (88.68% cash) / Buying power: $375,923.70 (reg-T) / $91,779.15 (non-marginable)
+- Daytrade count: 0 (clean) | Phase P&L: **-$2,716.41 / -2.72%** (vs $100k baseline; new YTD low watermark this phase)
+- Positions: 1/6 — ORCL 95 sh @ $107.3796 avg → **$115.88 current (+7.92% / +$807.81 unrl / intraday -3.46% vs Fri $120.04)**
+- Open orders: 1 — ORCL trailing_stop 7% GTC, stop **$112.86015**, HWM **$121.355** (id 21204e6c; expires 2027-03-19; unchanged through holiday)
+
+### Market Context (Mon 12/28 pre-open — Wk-30 Day 1 / post-Xmas full session)
+- Thu 12/24 close carry → Mon pre-open: SPX 7430.93 / IXIC 25187.15 / DJI 50539.15 (Thu ½-session close; no Fri tape)
+- **VIX 17.26 (+16.46% vs Thu 14.82)** — FEAR SPIKE; compression regime BROKEN overnight
+- Futures: **ES -0.59% / NQ -1.07%** — tech-led selling into open; Santa-rally mechanics challenged
+- WTI **$81.08 (+0.19%)** / Brent $88.45 (+0.26%) — holding > $80 Day 7 (stable range)
+- Thu close sector carry: XLF +1.04% / XLV +0.96% / XLE +0.88% / XLB +0.85% / XLP +0.72% / XLI +0.65% / XLK +0.45% — broad green Thu but XLK tape futures Mon -1%+ = reversal priced in
+- **Today's catalysts:** no CPI/PPI/FOMC/jobs/PCE; Advance Economic Indicators Report 08:30 ET (low-impact); next FOMC Jan 26-27
+- **Earnings BMO:** no material US names (only Taiwan micro-caps + minor DRVN/CVM/SEAC/ASPU — no S&P 500 impact)
+- **Overnight catalyst #1 — Michael Burry "catastrophic" warning on ORCL** (Tue 12/22 → Fri 12/25 spread): Burry warns ORCL could fail if OpenAI falters (OpenAI = ~50% of $638B backlog / $300B contract concentration risk); 4 sessions of news-wave propagation → ORCL pre-mkt -3.46%
+- **Overnight catalyst #2 — AVGO -28% AI-spending fear** (Dec 20 origin, Dec 22-25 propagation): tech-concentration + AI-capex panic now bleeding into broader AI-infra complex; "ETF volatility risk" headlines Fri 12/25 on SPY/VOO tech concentration
+
+### Regime Posture (shift from Thu/Fri)
+- **FEAR REGIME ACTIVATING** — VIX breaking out of 14-15 compression (14.82 → 17.26 = +2.44pts / +16.46%); first VIX > 17 print this phase
+- **AI-infra sector UNDER PRESSURE** — AVGO -28% from recent highs; ORCL -3.46% pre-mkt on Burry; "custom chip + capex concentration" fear wave = 2nd-order ORCL thesis stress
+- **XLK Thu 1-session bounce INVALIDATED pre-open** — NQ -1.07% = Tue selloff resumption, not Day-2 confirmation; **Test 2 momentum re-engage fails again**
+- **Cyclicals (XLI/XLB) Thu green** = 1-session bounce only; Mon futures -0.6%/-1.1% suggest reversal attempt; not qualified
+- **Energy Day 7 WTI > $80 stable** — but XLE 2-fail block still binding
+- Wk-30 posture: Day 1 of 5; FRESH budget 3/3 RESETS LIVE; ORCL cushion compressed to +2.68% stop-buffer; defensive stance warranted
+
+### ORCL — PRIORITY MONITOR (cushion compressed to 2.68%)
+
+**Current state:** 95 sh @ $107.38 avg → **$115.88 current / +7.92% unrl / +$807.81** (down from +$1,202.74 Fri settle = -$394.93 intraday pre-mkt mark)
+- GTC trail 7% $112.86015 server-side; HWM $121.355 (locked Mon 12/21; no new HWM Thu or Fri)
+- **Cushion: $115.88 vs $112.86 = +2.68%** — **BELOW 3% minimum buffer line** (any -2.68% intraday reversal fires GTC)
+- Thesis-break level $93.00 — current $115.88 = **+24.6% buffer INTACT** (not a thesis-break event; Burry warning is bear argument on tail risk, not confirmed thesis break)
+- Stop $112.86 = +$5.48 above entry cost = GAIN LOCKED **$520.60** on any stop-out (still gain, not loss)
+- GTC server-side = NO manual action needed; auto-fires if < $112.86
+
+**Rule check:**
+- STEP 3 cut losers: +7.92% >> -7% → no cut (cut line $99.86; +16.1% above)
+- STEP 4 tighten winners:
+  - +15% trigger $123.49 → already executed Mon 12/21 (trail 10% → 7%); current $115.88 = -6.2% below
+  - +20% trigger $128.86 → current = -10.1% below ($12.98 away); NOT actionable
+- STEP 5 thesis: Burry is credible bear voice BUT (a) his concentration-risk argument is a known-known since Q2 earnings 12/15; (b) it's tail-risk framing, not an actual OpenAI-falters event; (c) $638B backlog intact; (d) 24Shell patched; thesis = NOT broken; continue HOLD under GTC protection
+- STEP 6 GTC coverage: 1-of-1 positions covered at 7% trail; cushion 2.68% (BELOW 3% note — monitor but no manual action; cannot move stop down anyway)
+- **Rule interpretation:** "Never within 3% of current price" governs NEW stop placement; the existing stop has auto-trailed to 7% below HWM $121.355 and current price moved AGAINST position — strategy allows this (never move stop down). Compressed cushion is signal, not action. Continue GTC server-side.
+- No "cut at -7%" rule activation — current is +7.92%, not -7%
+
+### Trade Ideas Screened (Mon 12/28 Wk-30 Day 1)
+
+**#1 — ORCL ADD (dip-buy at $115.88 on Burry fear)**
+- Catalyst: pre-mkt gap-down from $120 → $115.88 on Burry warning + AI-infra fear; dip-buy framing available
+- Sector momentum: XLK Mon pre-mkt -1.07% = **Test 2 momentum FAILS** — buying into tape-selling without 2-session confirmation = catching falling knife
+- Stop would be below $93 thesis (too wide = > 10% from entry $115.88, violates Test 3)
+- **DOES NOT QUALIFY — fails Test 2 (XLK sector in Mon fear move, not momentum) AND Test 3 (thesis stop > 10% from entry).**
+
+**#2 — ARM / NVDA / AVGO / AMD (semi/AI-infra)**
+- NQ pre-mkt -1.07% + AVGO -28% fear wave + ORCL Burry spillover = sector in **FEAR REGIME**, not momentum
+- No name-specific Mon catalyst for any individual semi
+- **DOES NOT QUALIFY — fails Test 1 (no fresh name catalyst) AND Test 2 (sector in fear, not momentum).**
+
+**#3 — XLI / XLB (cyclicals from Thu bounce)**
+- Thu +0.65%/+0.85% = 1-session bounce; Mon pre-mkt ES -0.59% = reversal setup, not 2-session confirmation
+- **DOES NOT QUALIFY — fails Test 2 (1-session move invalidated by Mon pre-mkt futures reversal; no RS pattern).**
+
+**#4 — Defensive XLV / XLP / XLU (VIX spike flight-to-safety)**
+- Catalyst: VIX 14.82 → 17.26 = fear spike MIGHT favor defensives; but defensives structurally DEAD this cycle (documented 10+ sessions)
+- **DOES NOT QUALIFY — fails Test 2 (defensive DEAD structural block unchanged).**
+
+**#5 — XOM / CVX / XLE (energy Day 7 WTI > $80 stable)**
+- WTI $81.08 holding > $80 Day 7; but XLE 2-fail exit still binding
+- **DOES NOT QUALIFY — fails Test 2 (2-fail structural).**
+
+**#6 — XLF (financials led Thu +1.04%)**
+- 2-fail exit binding + no name-specific catalyst
+- **DOES NOT QUALIFY — fails Test 2 (2-fail).**
+
+**#7 — SHORT ORCL / SHORT QQQ (Burry alignment / VIX spike)**
+- NO — strategy doesn't trade shorts/puts; stocks long only
+- **DOES NOT QUALIFY — fails instrument rule (stocks long only per strategy).**
+
+**#8 — VIX / VIXY long (fear-spike catalyst)**
+- VIX ETFs are derivative-based products with structural decay; strategy posture = AI-trade stocks, not vol products
+- No sector momentum map coverage
+- **DOES NOT QUALIFY — fails Test 2 (no documented vol-product sector posture) AND prudence on derivative-decay product.**
+
+**Summary:** 0 qualifying setups Mon 12/28 pre-open. All 8 ideas fail specific named test. VIX spike + futures red + Burry overhang + AVGO fear = defensive pre-open posture validated by regime.
+
+**RESOLVE-NOW check:**
+- ORCL ex-div / halt / earnings Mon 12/28: no scheduled event (next earnings ~Mar 2027 Q3 call)
+- Burry warning is 6-day-old news (Tue 12/22 origin); already in tape over 4-session propagation; not a fresh resolvable fact
+- XLK Day-2 confirmation: FAILED pre-open (NQ -1.07%); no RESOLVE action — tape already answered
+- No deferrable facts remain
+
+**NOT a flat-session violation** — 0 qualifying setups; every failure named with specific test (sector fear regime invalidates Test 2 for all qualifying-sector names); defensive posture pre-open validated by VIX breakout + futures red + AVGO/ORCL AI-infra fear-wave; ORCL monitor active.
+
+### Risk Factors — Mon 12/28 (Wk-30 Day 1 full session)
+1. **ORCL CUSHION +2.68%** — BELOW 3% danger line; any further -2.7% intraday fires GTC (gain still locked +$520.60 at trigger); HWM $121.355 = +4.72% away = up-leg needed to restore cushion
+2. **VIX 17.26 spike (+16.46%)** — fear regime activating; VIX breakout > 17 = first print this phase; momentum reversal risk elevated
+3. **AI-INFRA FEAR WAVE** — Burry ORCL warning + AVGO -28% + tech-concentration ETF-vol headlines = sector-wide sentiment compression; ORCL is 1-of-1 position in affected sector = concentrated single-name exposure
+4. **NQ -1.07% pre-mkt** = tech leading sell; QQQ/SPY likely gap-down open; Mon is traditional year-end-positioning window = window-dressing can amplify flows
+5. **3-day weekend gap digestion** — Thu ½-close → Mon open is first full-tape test of 72-hour news accumulation; price-discovery whippy
+6. **Burry concentration-risk narrative** — tail argument (if OpenAI falters, ORCL struggles); backlog intact but narrative overhang can persist weeks
+7. **Oracle24Shell patch** — 9-day-old; exploits in wild possible but none flagged Mon pre-open; monitor Twitter feeds
+8. **Under-deployment binding structural flag** — 11.31% deployed (down from 11.72% Thu) vs 75% floor = **-63.7pp**; persists into Wk-30 Day 1
+9. **9-week weekly-review backlog** — HIGH severity; Wk-29 close = Thu 12/24 ½-session; Fri 12/25 holiday blocked write-up → Mon midday/EOD window available
+10. **PDT clean** (daytrade 0) — no constraint
+11. **Year-end positioning Mon** — tax-loss harvesting wraps (last trade day for 2026 settle); window-dressing flows peak; January-effect preview; Mon = highest-flow year-end day
+12. **Santa rally failure risk** — If Mon tape confirms NQ -1% + VIX > 17, Santa rally invalidated 5 sessions from 12/22 trigger window = year-end mechanical selling dominates
+
+### Sector Posture (Mon 12/28 Wk-30 Day 1 pre-open)
+- **Owned (11.31% mv):** ORCL 95 sh (AI-infra / XLK; +7.92% unrl; GTC trail 7% $112.86 cushion +2.68%; sector in fear regime)
+- **5 structural slots open** / 88.68% cash / **Wk-30 FRESH 3/3 LIVE (resets Mon)**
+- **Sector momentum map Mon pre-open:**
+  - XLK: Thu +0.45% → Mon pre-mkt -1%+ = FEAR regime (not momentum); AI-infra under pressure
+  - XLI/XLB: Thu green +0.65%/+0.85% → Mon pre-mkt ES -0.59% = reversal; not confirmed
+  - XLE: Day 7 WTI > $80 stable but XLE 2-fail block binding
+  - XLF/XLV/XLP: Thu modest green → structural blocks + Mon futures red
+- **Blocked (10+):** XLF (2-fail), XLV/XLP/XLU (defensive DEAD), XLB/XLI (counter-trend / 1-session only / futures reversal), IWM (seasonal), GLD/TLT (hawkish rate posture), crypto, homebuilders, XLE (2-fail), XLK (fear regime activating, not momentum)
+- **Re-qualify triggers for Wk-30 Day 2+:**
+  - XLK recovery: needs VIX back < 17 + NQ green 2-session + Burry-narrative digestion
+  - Energy 2-fail reset: requires strategy-doc revision (not a session task)
+  - Fresh name-specific catalyst on individual semi/AI-infra name with Mon-close confirmation
+  - If Mon closes hard red (NQ < -1.5%), screen reversal / mean-reversion names Tue pre-open
+
+### ENTER AT OPEN (conditional runtime instruction for market-open routine Mon 09:30 ET)
+
+**1. ORCL POSITION MONITOR (PRIORITY 1 — cushion-compressed watch):**
+- Verify fresh ORCL quote at 09:30 ET
+- IF ORCL < $112.86 at open or intraday → GTC auto-fires server-side; routine confirms fill, logs exit, posts ClickUp (gain locked +$520.60)
+- IF ORCL < $93.00 intraday → MANUAL cut (thesis-break; cancel GTC, submit market sell 95 sh) — unlikely absent OpenAI-specific disaster news
+- IF ORCL ≥ $128.86 (+20% trigger) → tighten to 5% trail (unlikely given pre-mkt $115.88)
+- IF ORCL new intraday HWM > $121.355 → GTC HWM ratchets server-side (requires +4.7% from current)
+- ELSE: HOLD; log cushion + HWM state + Burry-narrative digestion
+
+**2. NO FRESH MON BUYS PRE-COMMITTED** — every screened idea fails specific named test; VIX > 17 fear-regime activation + NQ -1% + AI-infra Burry/AVGO fear wave = defensive posture validated; wait for Mon tape read
+
+**3. RE-ENGAGEMENT WATCH (reactive conditional for market-open or midday routine):**
+- IF SPX/QQQ gap-down then intraday reverse to green by 10:30 ET (i.e. buy-the-dip confirmed) AND VIX reverses back < 16 → re-screen defensive sectors (XLV/XLP) for RS; still fail Test 2 structural block unless 2-session pattern emerges
+- IF Burry narrative digested + ORCL stabilizes > $118 by 11:00 ET → re-screen ORCL ADD at HALF SIZE on reversal (would still need Test 2 sector re-confirmation = unlikely same session)
+- **No pre-committed entry orders Mon pre-open** — all re-engagements are reactive
+
+**4. Midday routine ~11:10 ET:**
+- ORCL cushion / HWM / unrl recheck (critical given compressed buffer)
+- VIX / NQ / SPY read for regime confirmation or reversal
+- If ORCL stopped out AM session → log exit, update deployment, re-screen cash-deployment opportunities for remainder
+- Wk-30 FRESH 3/3 budget state
+
+**5. EOD routine ~14:50-16:00 ET:**
+- Wk-30 Day 1 close summary + ORCL end-state
+- Weekly-review backlog catch-up candidate window (9-week carry HIGH severity)
+- Tue 12/29 pre-positioning + year-end final-2-session planning
+
+### Scheduler Health
+- **Pre-mkt research 07:33 ET Mon 12/28:** THIS fire (12:33 UTC = 07:33 ET — structural ~90min drift from 06:00 target persists; stable cadence)
+- **Wk-29 recap:** Mon 12/21 pre-mkt + Mon EOD + Tue EOD + Wed pre-mkt + Wed midday + Wed EOD + Thu pre-mkt + Thu midday + Thu EOD + Fri pre-mkt all persisted on main; Wk-29 FINAL: 0/3 FRESH used, 1 tighten (Mon ORCL 10%→7%), Net -$129.83 / -0.133% 4-session
+- **Branch:** session arrived on `claude/stoic-newton-w68w8x` default → CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced → checkout main + commit here
+- **Carry:** 9-week weekly-review backlog HIGH severity (Mon midday/EOD window = catch-up candidate)
+- Data integrity: Alpaca account + positions + orders + context + ORCL quote (stale t=Thu 18:00 UTC = ½-close carry; current_price $115.88 from positions endpoint = fresh pre-mkt tick) + 6 news queries (catalysts + earnings BMO + econ-cal + ORCL + Burry + AVGO) all fetched cleanly; no exits 3/4; balance_asof 2026-12-25 confirms Fri holiday settle
+
+### DECISION
+- **ORCL HOLD under cushion-compressed watch** — all rule-checks clean (+7.92% unrl / cushion +2.68% BELOW 3% note but mandatory GTC protection locked / thesis buffer +24.6% / stop $112.86 locks +$520.60 gain)
+- **NO FRESH MON BUYS** — 8 ideas screened, all fail specific named test; VIX > 17 fear-regime activation + NQ -1%+ futures + AI-infra Burry/AVGO sentiment compression = defensive posture validated; all sector-qualifying names fail Test 2 (sector in fear, not momentum)
+- **RESOLVE-NOW:** ORCL ex-div/halt/earnings resolved (none Mon); Burry narrative 6 days old / already in tape; XLK Day-2 confirmation FAILED pre-open; no deferrable facts remain
+- **Flat-session violation check:** NOT a violation — 0 qualifying setups; every failure named with specific test (fear-regime invalidates Test 2 across all otherwise-qualifying sectors; Mon is first full-tape day post-72-hour news wave = price-discovery whippy = valid Test-3 structural concern); ORCL monitor active with compressed cushion; defensive stance warranted by regime shift
+- **Wk-30 Day 1 priority queue:** (1) ORCL cushion monitor (2) Mon regime confirmation (VIX/NQ tape read) (3) weekly-review backlog catch-up midday/EOD (4) Tue 12/29 pre-positioning on actual Mon close read (5) year-end final 2-session planning (Tue + Wed; Thu New Year's Eve ½-session; Fri 1/1 CLOSED)
