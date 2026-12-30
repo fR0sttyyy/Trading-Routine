@@ -8015,3 +8015,38 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - **Branch anomaly:** session arrived on `claude/gallant-archimedes-8rln6m` (per-session default); CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced — checkout main + commit this snapshot + inline pre-mkt entry
 
 **Next:** Midday routine ~11:10 ET — Wk-30 Day 3 ORCL cushion/HWM check + FOMC-Minutes pre-14:00 positioning + reactive-entry screen if VIX < 14 / dovish dovish-tone surprise expectations shift.
+
+### Dec 30 — Midday Snapshot (Wk-30 Day 3, Wednesday — routine fired 16:00 UTC = 11:00 ET / ORCL Day-13 carry / NO ACTIONS / GTC cushion 1.49% = TIGHTEST since Mon 12/21 tighten)
+**Clock:** is_open=true / next_close 16:00 ET. **Account/Positions:**
+
+| Ticker | Shares | Entry | Mark | Day Chg | Unrealized P&L | Stop (trail 7% / hwm) | Cushion | Cut line |
+| - | - | - | - | - | - | - | - | - |
+| ORCL | 95 | $107.3796 | $114.57 | -0.599% (vs Tue $115.26) | +$683.09 (+6.696%) | $112.86015 / hwm $121.355 | **1.49%** (below 3% min-for-new-stops; existing stop stands) | $99.86 (-7% line, -12.84% below mark) |
+
+**Rule checks:**
+- STEP 3 cut losers: ORCL +6.70% → -7% line $99.86 / mark $114.57 = +14.72% above cut → NOT ACTIONABLE
+- STEP 4 tighten winners: ORCL +6.70% < +15% trigger → NO TIGHTEN (also would move stop down, forbidden)
+- STEP 5 thesis check: ORCL -0.60% intraday = ordinary noise (vs Tue close $115.26); AI-infra $638B backlog intact; no ORCL-specific fresh catalyst (no halt / no earnings until Mar 2027 / no guidance revision); FOMC Minutes 14:00 ET pending but not resolvable → NOT A THESIS BREAK
+- STEP 6 intraday research: ORCL -0.60% not a sharp unexplained move → SKIP research call
+- STEP 7 ClickUp: SKIPPED (no actions taken)
+
+**HWM state:** $121.355 unchanged Day 9 (last ratchet Mon 12/21). ORCL mark $114.57 is -5.59% below HWM / needs +5.92% move to $121.36+ to ratchet stop server-side. GTC stop held at $112.86015. Gain-locked if stop fires: 95 × ($112.86015 − $107.3796) = +$520.65.
+
+**GTC cushion trend:** 1.49% today = TIGHTEST since Mon 12/21 tighten (prior: Tue EOD 2.03% / Wed pre-open 2.83% / Mon 12/28 EOD 3.88% / Sun 5.98%). Below 3% min-for-new-stops but strategy explicitly allows existing stop to stand (never move down). 7% trailing-stop logic means stop ratchets up automatically on new HWMs, not down.
+
+**FRESH budget:** Wk-30 3/3 LIVE (0 used Mon-Tue-Wed midday). No qualifying fresh setup at midday — FOMC Minutes 14:00 ET pending (= sizing input, not trigger); XLK compression Day 3; defensives DEAD; XLE 2-fail; semi R:R-fail; no sector in 2-session momentum. **NOT a flat-session violation** — 0 qualifying setups; each failure named with specific test (Test 2 sector-momentum failure for all 8 pre-mkt ideas).
+
+**Deployment:** MV $10,884.15 / equity carryforward ~$97,166 = 11.20% deployed (vs 75% floor flag persists; -63.8pp).
+
+**Actions taken:** NONE (no cuts / no tightens / no new entries / no research call / no notification). **Trades today midday:** 0 FRESH / 0 exits / 0 cuts / 0 trims / 0 tighten. Position count 1 → 1. Deployment 11.26% → 11.20% (price mark only).
+
+**Wk-30 running count (Wed midday):** **0/3 FRESH slot-consuming trades used**. 3 FRESH slots live Wed-afternoon through Thu ½-session (2 sessions remain; Fri 1/1 CLOSED).
+
+**Scheduler health — Wed 12/30 midday Wk-30 Day 3:**
+- **Pre-mkt research 07:xx ET:** NOT FIRED separately (market-open compiled inline per spec; still no separate pre-mkt commit)
+- **Market-open routine 08:35 ET:** FIRED EARLY (55min pre-open; commit visible on main pre-this-fire)
+- **Midday routine 11:00 ET (this fire):** FIRED ON-SCHEDULE — ~11:00 ET per spec target window (~70min after target 09:50 ET but within standard midday window; cadence restored vs market-open misfire)
+- **Rolling anomaly tally (updated):** Wed 12/30 so far = 2-of-X routines fired (market-open early + midday on-time; pre-mkt missed); Mon 2/4, Tue 3/4; Wed pending EOD
+- **Branch anomaly:** session arrived on `claude/tender-franklin-2erz96` (per-session default); CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced — checkout main + commit this midday snapshot on main
+
+**Next:** EOD routine ~14:50 ET — Wk-30 Day 3 close + ORCL end-state + FOMC Minutes 14:00 ET regime read + reactive-conditional check (dovish-surprise + VIX<14 + XLK bounce + leadership = HALF-size screen) + weekly-review backlog catch-up candidate window.
