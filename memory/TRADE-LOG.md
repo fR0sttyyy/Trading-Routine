@@ -7979,3 +7979,39 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 5. **Risk flags** — ORCL +7.28% unrl = profit at risk if Wed continuation through $112.86 stop (2.03% buffer = LEAST defensive since tighten). Trail 7% at $112.86015 is first defense (+$5.48 above entry = GAIN LOCKED +$520.65); manual -7% cut at $99.86 is second. FOMC Minutes 14:00 ET could trigger intraday vol. Year-end thin liquidity + tax-loss-harvesting tail risk elevated.
 6. **Routine persistence** — Mon 12/28 2/4 / Tue 12/29 3/4 (market-open consistently missed Mon-Tue). Wed Wk-30 Day-3 targets 4-of-4 cadence restoration.
 7. **Phase posture** — Phase P&L -$2,781.28 / -2.781% (vs Mon EOD -$2,570.38 / -2.570%; -$210.90 Tue continuation). Net Phase vs Mon 12/14 low -3.524% = +74bps still above low (narrowed from Mon +95bps). Challenge-window posture: Wk-30 Day-2 closes -0.216% Day P&L / 1 open position retreating 2nd consecutive session / GTC buffer in critical zone / under-deployment binding structural flag carries forward.
+
+### Dec 30 — Market-Open Routine (Wk-30 Day 3, Wednesday — routine fired 13:35 UTC = 08:35 ET / **55min PRE-OPEN misfire** / is_open=false / MARKET GATE invoked / NO ENTRIES / inline pre-mkt STEPS 1-3 compiled since RESEARCH-LOG had no Wed entry)
+**Portfolio:** $97,308.02 | **Cash:** $86,274.72 (88.66%) | **Day P&L:** +$83.60 (+0.086% overnight tick vs Tue settle $97,224.42) | **Phase P&L:** -$2,691.98 (-2.692%)
+
+| Ticker | Shares | Entry | Mark | Day Chg (overnight) | Unrealized P&L | Stop (trail 7% / hwm) |
+| - | - | - | - | - | - | - |
+| ORCL | 95 | $107.3796 | $116.14 | +0.76% (vs Tue $115.26) | +$832.24 (+8.16%) | $112.86015 / hwm $121.355 |
+
+**MARKET GATE invoked** — clock reports is_open=false (next_open 09:30 ET today = 55min away); per spec "Do NOT place entries; log 'market closed, no entries'". Interpretation: routine misfired early vs 09:30 ET target; today is a regular full session (not holiday/half-day). Literal gate honored → **NO entries this run**. Fresh pre-mkt screen compiled in RESEARCH-LOG for midday/EOD gates.
+
+**Pre-mkt screen summary (8 ideas, 0 qualify):** XLK -0.62% Tue + NQ +0.53% pre-mkt = single-tick not 2-session; no sector shows momentum pattern; XLE +1.3% Tue = price-divergence (WTI -2.29%) + 2-fail block binding; defensives DEAD (VIX 15.53 compressing); semi overhang (NVDA PT cuts + export-control); TSLA deliveries not Wed-resolvable; FOMC Minutes 14:00 ET = sizing input not trigger. **0 qualifying FRESH setups** (every failure named with specific test per DECISION RULE).
+
+**Rule checks (ORCL sole position):**
+- STEP 3 cut losers: +8.16% unrl / cut line $99.86 = -14.0% below mark → NOT ACTIONABLE
+- STEP 4 tighten: +15% trigger $123.49 already executed Mon 12/21; +20% trigger $128.86 = -9.9% below mark → NOT ACTIONABLE
+- STEP 5 thesis: Burry narrative 8-day-old; $638B backlog intact; no ORCL fresh Wed news → thesis INTACT
+- STEP 6 GTC coverage: 1-of-1 covered at 7% trail; cushion +2.83% (compressed vs Tue EOD 2.03% / Mon 3.88%; below 3% min-for-new-stops but existing stop stands — never move down)
+
+**Macro:** FOMC Minutes 14:00 ET (sole macro print Wed; sizing input per strategy; HALF-size any FRESH entry if one qualifies post-release); Pending home sales 10:00 ET (housing read, no held position exposure); WTI $77.12 Day 2 sub-$80 (XLE 2-fail block binding regardless).
+
+**Trades today (market-open fire):** NONE — 0 FRESH (MARKET GATE: is_open=false + 0 qualifying setups) / 0 exits / 0 cuts / 0 trims / 0 tighten. Position count 1 → 1. Deployment 11.34% unchanged.
+
+**Wk-30 running count (Wed market-open post-fire):** **0/3 FRESH slot-consuming trades used**. 3 FRESH slots live Wed-Thu (2 sessions remain; Fri 1/1 CLOSED New Year). Under-deployment binding structural flag -63.7pp vs 75% floor persists.
+
+**Post-fire order state (1 GTC stop / 1 position — unchanged since Mon 12/21 tighten):**
+- ORCL 95 sh: trail 7% stop $112.86015 hwm $121.355 (21204e6c); cushion 2.83%; expires 2027-03-19.
+
+**ClickUp notification:** SKIPPED per STEP 7 (notify only on trade placement).
+
+**Scheduler health — Wed 12/30 market-open Wk-30 Day 3:**
+- **Pre-mkt research 07:xx ET:** NOT FIRED separately (no commit visible between Tue EOD 33ded74 and this fire); market-open compiled pre-mkt STEPS 1-3 inline per spec
+- **Market-open routine 08:35 ET (this fire):** FIRED EARLY — 55min pre-open vs 09:30 ET target; first market-open fire since Fri 12/18 cadence drift pattern; **MARKET GATE invoked → no entries**
+- **Rolling anomaly tally (updated):** Wed 12/30 so far = 1-of-X routines fired (market-open fired but pre-open / pre-mkt missed); Mon 2/4, Tue 3/4; Wed status pending midday + EOD
+- **Branch anomaly:** session arrived on `claude/gallant-archimedes-8rln6m` (per-session default); CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced — checkout main + commit this snapshot + inline pre-mkt entry
+
+**Next:** Midday routine ~11:10 ET — Wk-30 Day 3 ORCL cushion/HWM check + FOMC-Minutes pre-14:00 positioning + reactive-entry screen if VIX < 14 / dovish dovish-tone surprise expectations shift.

@@ -15957,3 +15957,165 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **RESOLVE-NOW:** ORCL ex-div Tue $0.50 resolved (negligible); no earnings/halt events Tue; TSLA Q4 deliveries not Tue-resolvable; NVDA PT-cut news 2-day-old (in Mon tape)
 - **Flat-session violation check:** NOT a violation — 0 qualifying setups; every failure named with specific test (sector momentum unqualified broadly; no fresh name-specific bullish catalyst in any momentum sector); defensive posture validated by multi-catalyst AI-infra compression + year-end mechanical noise + no leadership rotation
 - **Wk-30 Day 2 priority queue:** (1) ORCL cushion monitor + ex-div cash-post confirm (2) Tue regime read (VIX reversion vs compression floor) (3) weekly-review backlog catch-up midday/EOD (4) Wed FOMC Minutes pre-positioning (5) year-end final-session planning (Wed full + Thu ½-session)
+
+## 2026-12-30 — Pre-Market Research (Wk-30 Day 3 / Wed / full session / FOMC Minutes 14:00 ET)
+*Compiled inline by market-open routine @ 08:35 ET (misfire 55min pre-open; pre-mkt routine did not fire separately).*
+
+### Account Snapshot (pre-open Wed 12/30 08:35 ET / balance_asof 2026-12-29 = Tue settle)
+- Equity **$97,308.02** | Last_equity $97,224.42 (Tue) | Day P&L **+$83.60 / +0.086%** (overnight tick)
+- Cash: $86,274.72 (88.66% cash) / Buying power: $375,992.12 (reg-T) / $91,791.37 (non-marginable)
+- Daytrade count: 0 (clean) | Phase P&L: **-$2,691.98 / -2.692%** (vs $100k baseline; improved vs Tue EOD -2.781%)
+- Positions: 1/6 — ORCL 95 sh @ $107.3796 avg → **$116.14 current (+8.16% / +$832.24 unrl / overnight +$0.94)**
+- Open orders: 1 — ORCL trailing_stop 7% GTC, stop **$112.86015**, HWM **$121.355** (id 21204e6c; unchanged since Mon 12/21 tighten)
+
+### Market Context (Wed 12/30 pre-open — Wk-30 Day 3 / full session)
+- Tue 12/29 close: SPX 7393.4 (-0.34%) / IXIC 24936 (-0.61%) / DJI 50456 (-0.05%) — tech-led red day
+- **VIX 15.53 (-0.13%)** — compressing further; **below 17 fear-floor** (Mon 17.26 → Tue 16.0 → Wed 15.53); fear regime fully de-escalated
+- Futures: **ES +0.11% / NQ +0.53%** — modestly green; tech leads bounce
+- WTI **$77.12 (-2.29%)** / Brent $85.34 (-2.11%) — oil drops further below $80 (Day 2 break); supply-side signal
+- **XLE +1.3%** Tue (despite WTI -2.29% = idiosyncratic / price-oil divergence); XLB +0.22% / XLV +0.20% small green; XLK -0.62% continues tech compression; XLI -0.31% / XLP -0.06% / XLF -0.02% mixed small
+- **Today's catalysts:** **FOMC Minutes 14:00 ET** (last 2026 Fed meeting Dec 13; minutes tone could drive rate-sensitive sectors PM); **Pending home sales 10:00 ET** (housing read); Weekly Petroleum 10:30 ET (XLE 2-fail block means not a driver)
+- **Earnings BMO:** NONE material (holiday-week; no S&P 500 impact)
+- **Catalyst #1 — FOMC Minutes** (sole macro print): watch for hawkish/dovish surprise vs expectation; thin holiday liquidity amplifies moves; sizing-input per strategy (half-size any FRESH entry Wed)
+- **Catalyst #2 — WTI breaks $80 Day 2** (now $77.12): supply signal; XLE 2-fail block binding so not a trade driver
+- **Catalyst #3 — TSLA Q4 deliveries week-ahead** (continues from Tue; still not Wed-resolvable)
+- **Catalyst #4 — Oracle AI-infra narrative (Burry 8-day-old)**: no fresh ORCL-specific news Wed pre-open
+
+### Regime Posture (Wed 12/30 vs Tue shift)
+- **FEAR REGIME EXITED** — VIX 15.53 = first sub-16 print this phase; 3-session glide path (17.26 → 16.0 → 15.53) = compression confirmed; still elevated vs Thu 14.82 baseline but trend clear
+- **TECH COMPRESSION PERSISTS** — XLK -0.62% Tue continues; no 2-session bounce; NQ +0.53% pre-mkt is single-tick green, not confirmed trend
+- **NO SECTOR LEADERSHIP** — Tue tape: XLE +1.3% standalone (oil-services idiosyncratic / price-divergence); no 2-session RS pattern in any name; momentum map remains UNQUALIFIED Wed
+- **Oil $77.12** — Day 2 sub-$80; XLE 2-fail block binding regardless of price
+- **Year-end mechanical environment** — Wed = T+2 settle cutoff for 2026 tax year; last window for tax-loss harvest; window-dressing flows; FOMC Minutes 14:00 adds vol
+- **Routine misfire note** — This fire at 08:35 ET = 55min pre-open; MARKET GATE is_open=false → no entries this run; pre-market plan still useful for midday/EOD gates
+
+### ORCL — PRIORITY MONITOR (cushion 2.83%, compressed)
+- 95 sh @ $107.38 avg → **$116.14 current / +8.16% unrl / +$832.24** (vs Tue EOD $115.20 = +0.82% overnight tick; vs Mon $117.71 = still -1.33% net on week)
+- GTC trail 7% $112.86015 server-side; HWM $121.355 (Day 9 unchanged, last ratchet Mon 12/21)
+- **Cushion: $116.14 vs $112.86 = +2.83%** — below 3% min-for-new-stops; existing stop stands (never move down)
+- Thesis-break level $93.00 — current $116.14 = **+24.9% buffer INTACT**
+- Stop $112.86 = +$5.48 above entry = GAIN LOCKED **$520.65** on any stop-out
+- Ex-div $0.50 from Tue settled; cash accrues (no action)
+
+**Rule check:**
+- STEP 3 cut losers: +8.16% >> -7%; cut line $99.86 = -14% below mark → NOT ACTIONABLE
+- STEP 4 tighten:
+  - +15% trigger $123.49 → already executed Mon 12/21 (10% → 7%); current -5.9% below
+  - +20% trigger $128.86 → current -9.9% below; NOT ACTIONABLE
+- STEP 5 thesis: Burry narrative 8-day-old; $638B AI-infra backlog intact; no ORCL-specific fresh news Wed; thesis NOT broken
+- STEP 6 GTC coverage: 1-of-1 covered at 7% trail; cushion +2.83% compressed but defensible
+- **No action — HOLD under GTC server-side protection; monitor cushion evolution**
+
+### Trade Ideas Screened (Wed 12/30 Wk-30 Day 3)
+
+**#1 — ORCL ADD (continuation on Tue overnight recovery +$0.94)**
+- Overnight tick positive but XLK -0.62% Tue + NQ +0.53% pre-mkt = NO 2-session confirmation
+- **FAILS Test 2** (XLK sector not in momentum).
+
+**#2 — NVDA / AVGO / AMD / ARM (semi complex)**
+- No fresh bullish name catalyst Wed pre-open; semi export-control legislation + Burry pivot remain overhang
+- **FAILS Test 1 + Test 2.**
+
+**#3 — XLE / XOM / CVX (energy, Tue +1.3%)**
+- Tue +1.3% RS vs WTI -2.29% = divergence; XLE 2-fail block binding
+- **FAILS Test 2** (structural block).
+
+**#4 — XLV / XLP / XLU (defensives)**
+- VIX 15.53 compressing = no defensive flight bid; structural DEAD block
+- **FAILS Test 2.**
+
+**#5 — XLB / XLI (cyclicals)**
+- No 2-session RS; Tue XLB +0.22% / XLI -0.31% mixed small
+- **FAILS Test 2.**
+
+**#6 — TSLA (Q4 deliveries)**
+- Deliveries not Wed-resolvable; drops later week/weekend
+- **FAILS Test 1** (catalyst not this-session resolvable).
+
+**#7 — FOMC Minutes PM reaction trade**
+- Macro event = SIZING input, not a trigger by itself; no pre-committed direction
+- **FAILS Test 1** (no specific name catalyst); re-evaluate post-release if a sector shows clear RS after.
+
+**#8 — Broad SPY / QQQ dip-buy**
+- No single-name catalyst; passive beta
+- **FAILS Test 1.**
+
+**Summary:** 0 qualifying setups Wed 12/30 pre-open. 8 ideas screened; every one fails named test. ORCL monitor active (cushion 2.83% compressed but defensible).
+
+**RESOLVE-NOW check:**
+- FOMC Minutes: not resolvable pre-open; release 14:00 ET
+- ORCL ex-div: resolved Tue; cash posted
+- No earnings/halt/deferrable facts Wed
+
+**NOT a flat-session violation** — 0 qualifying setups; each failure named with specific test; FOMC-Minutes day + no leadership + holiday-thin liquidity + XLK compression + defensives DEAD + XLE 2-fail = regime does not qualify a FRESH entry.
+
+### Risk Factors — Wed 12/30 (Wk-30 Day 3 FOMC Minutes day)
+1. **ORCL CUSHION +2.83%** — below 3% min-for-new-stops; existing stop stands; HWM $121.355 needs +4.49% move to ratchet
+2. **FOMC Minutes 14:00 ET** — hawkish-tone risk could re-ignite XLK compression + lift VIX; dovish-tone could drive late-day rally
+3. **VIX 15.53 compression** — fully exited fear regime but complacency entry risk if macro-surprise
+4. **AI-INFRA COMPRESSION** — XLK -0.62% Tue + no 2-session bounce; ORCL in affected sector
+5. **WTI $77.12 Day 2 sub-$80** — supply signal; XLE price-divergence
+6. **Year-end T+2 settle cutoff Wed** — last tax-loss harvest day for 2026 = mechanical selling in losers
+7. **Window-dressing flows + thin liquidity** — amplifies moves on any FOMC surprise
+8. **Under-deployment binding structural flag** — 11.34% deployed vs 75% floor = **-63.7pp**; persists; 3/3 FRESH budget LIVE but 0 setups qualify; 2 sessions left (Wed + Thu ½)
+9. **9-week weekly-review backlog** — HIGH severity carry; Wed midday/EOD window = catch-up candidate
+10. **PDT clean** (daytrade 0) — no constraint
+11. **TSLA Q4 deliveries week-ahead** — single-name impact risk
+12. **Thu New Year's Eve ½-session** = Wk-30 final session; Fri 1/1 CLOSED; FRESH window closes Thu
+
+### Sector Posture (Wed 12/30 Wk-30 Day 3 pre-open)
+- **Owned (11.34% mv):** ORCL 95 sh (AI-infra / XLK; +8.16% unrl; GTC trail 7% $112.86 cushion +2.83%; sector compression)
+- **5 structural slots open** / 88.66% cash / **Wk-30 FRESH 3/3 LIVE** (0 used Mon-Tue)
+- **Sector momentum map Wed pre-open:**
+  - XLK: Tue -0.62% + NQ pre-mkt +0.53% = single-tick green not 2-session; NO momentum
+  - XLE: Tue +1.3% + WTI Day 2 sub-$80 = price-signal divergence; 2-fail block binding
+  - XLB/XLV: Tue small green; no 2-session RS
+  - XLI/XLP/XLF: flat to slight red Tue
+- **Blocked (10+):** XLF (2-fail), XLV/XLP/XLU (defensive DEAD + VIX de-escalating), XLB/XLI (counter-trend / 1-session), IWM (seasonal), GLD/TLT (hawkish), crypto, homebuilders, XLE (2-fail), XLK (compression Day 2)
+- **Re-qualify triggers for Wk-30 Day 4 (Thu ½-session only) / Wk-31:**
+  - FOMC Minutes dovish-surprise → XLK/AI-infra de-compression + momentum re-screen
+  - TSLA Q4 deliveries beat → XLY auto-sector screen
+  - Wed closes green broad with VIX < 15 → Thu ½-session momentum screen
+
+### ENTER AT OPEN (conditional runtime instruction — n/a this fire; next routine midday 11:10 ET)
+
+**1. ORCL POSITION MONITOR (PRIORITY 1):**
+- Fresh ORCL quote at open 09:30 ET (market-open routine already passed its window; midday will recheck)
+- IF ORCL < $112.86 at open or intraday → GTC auto-fires server-side; log + ClickUp (gain locked +$520.65)
+- IF ORCL < $93.00 intraday → MANUAL cut (thesis-break)
+- IF ORCL ≥ $128.86 (+20% trigger) → tighten to 5% trail
+- IF ORCL new intraday HWM > $121.355 → GTC HWM ratchets server-side (needs +4.49%)
+- ELSE: HOLD; log cushion + HWM state
+
+**2. NO FRESH WED BUYS PRE-COMMITTED** — 8 ideas screened; all fail Test 1 or Test 2; FOMC Minutes day + no leadership + sub-3-day FRESH window remaining (Wed full + Thu ½) = defensive posture validated
+
+**3. RE-ENGAGEMENT WATCH (reactive conditional):**
+- IF FOMC Minutes dovish-surprise 14:00 ET + VIX < 14 + XLK bounces > +1% intraday + single-name shows clear leadership → re-screen at HALF SIZE (FOMC = sizing-input)
+- IF TSLA pre-announces Q4 deliveries beat intraday → XLY screen
+- No pre-committed entries Wed
+
+**4. Midday routine ~11:10 ET:**
+- ORCL cushion / HWM / unrl recheck
+- Morning tape read for FOMC-Minutes positioning
+- VIX / NQ regime confirmation
+- Wk-30 FRESH budget state
+
+**5. EOD routine ~14:50-16:00 ET:**
+- Wk-30 Day 3 close + ORCL end-state + FOMC Minutes reaction summary
+- Weekly-review backlog catch-up candidate window (9-week carry HIGH severity)
+- Thu 12/31 ½-session pre-positioning
+
+### Scheduler Health
+- **Pre-mkt research:** NOT FIRED separately today — this content is market-open routine's inline pre-mkt STEPS 1-3 per spec (research-log entry missing when market-open fired)
+- **Market-open routine 08:35 ET Wed 12/30:** THIS fire (13:35 UTC = 08:35 ET — fired 55min BEFORE 09:30 ET market open; is_open=false; MARKET GATE invoked → no entries)
+- **Mon 12/28 + Tue 12/29 recap:** both EOD snapshots persisted on main; market-open consistently missed Mon-Tue; Wed market-open fires but EARLY (pre-open), not post-open
+- **Branch:** session arrived on `claude/gallant-archimedes-8rln6m` default → CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced → checkout main + commit here
+- **Carry:** 9-week weekly-review backlog persists (HIGH severity; Wed midday/EOD window = catch-up candidate)
+- Data integrity: Alpaca account + positions + orders fetched cleanly; context pulled via research.sh (Yahoo + Tavily); ORCL quote endpoint returned Tue close carry t=2026-12-29T21:00Z — NORMAL pre-open behavior (market not yet opened), NOT a data-freshness ABORT trigger; positions endpoint current_price $116.14 = fresh overnight tick
+
+### DECISION
+- **ORCL HOLD** — all rule-checks clean (+8.16% unrl / cushion +2.83% compressed but defensible / thesis buffer +24.9% / stop $112.86 locks +$520.65 gain)
+- **NO FRESH WED BUYS AT MARKET-OPEN ROUTINE** — market is not open at routine fire (08:35 ET pre-open misfire) + 8 ideas screened all fail specific named test; FOMC Minutes day; no sector in momentum; AI-infra compression Day 2; no name-specific fresh bullish catalyst Wed; defensive posture validated by regime
+- **RESOLVE-NOW:** FOMC Minutes not resolvable pre-open (release 14:00 ET); ORCL ex-div resolved Tue; no earnings/halt events Wed
+- **Flat-session violation check:** NOT a violation — 0 qualifying setups; market-open routine fired 55min pre-open (literal MARKET GATE invoked by is_open=false); every idea fails named test regardless; defensive posture validated
+- **Wk-30 Day 3 priority queue:** (1) ORCL cushion monitor (2) FOMC Minutes 14:00 ET regime read + reactive conditional (3) weekly-review backlog catch-up midday/EOD (4) Thu 12/31 ½-session pre-positioning (final 2026 session) (5) Wk-31 Jan 2 planning
