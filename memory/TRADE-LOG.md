@@ -8050,3 +8050,61 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - **Branch anomaly:** session arrived on `claude/tender-franklin-2erz96` (per-session default); CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced — checkout main + commit this midday snapshot on main
 
 **Next:** EOD routine ~14:50 ET — Wk-30 Day 3 close + ORCL end-state + FOMC Minutes 14:00 ET regime read + reactive-conditional check (dovish-surprise + VIX<14 + XLK bounce + leadership = HALF-size screen) + weekly-review backlog catch-up candidate window.
+
+### Dec 30 — EOD Snapshot (Day 3, Wednesday — Wk-30 Day 3 / routine fired 19:50 UTC = 14:50 ET ~70min pre-close / **ORCL STOP FIRED 13:13:56 ET** / account 100% cash / FOMC Minutes 14:00 ET pending at EOD fire)
+**Portfolio:** $96,997.65 | **Cash:** $96,997.65 (100.00%) | **Day P&L:** -$221.07 (-0.227% — baseline Tue 12/29 EOD $97,218.72; clean 1-trading-day span Tue close → Wed 14:50 ET; Alpaca last_equity $97,224.42 = Tue settle +$5.70 revision vs our logged snap) | **Phase P&L:** -$3,002.35 (-3.002%)
+
+| Ticker | Shares | Entry | Mark | Day Chg | Unrealized P&L | Stop (trail 7% / hwm) |
+| - | - | - | - | - | - | - |
+| — | — | — | — | — | — | — |
+
+*(no open positions after ORCL stop-fire 13:13:56 ET)*
+
+**Notes:** Wk-30 Day 3 Wednesday — **ORCL STOPPED OUT 13:13:56 ET / FIRST EXIT SINCE POSITION OPEN 12/16 (Day 13 carry)**. GTC trail 7% order `21204e6c-8f62-41bf-af4f-3ec0558dd339` filled at **$112.872948 avg** (95 sh × $112.872948 = $10,722.93 proceeds vs $10,201.06 cost = **+$521.87 realized / +5.116%**). Stop fired 46min before FOMC Minutes 14:00 ET (FOMC = unresolved driver — stop fired on pre-FOMC risk-off drift, not post-release reaction). Intraday path: pre-open $116.14 (+0.76%) → midday $114.57 (-0.60%) → stop-fire $112.87 (-2.07% vs Tue close); total intraday -2.84% from pre-open peak. **Challenge first realized gain**; brings cumulative realized ledger to +$521.87 net (ORCL sole closed trade). Account now **100% cash / 0% deployed** / 5 structural slots open. HWM $121.355 (Mon 12/21 last ratchet) locked +$520.65 gain floor — actual fill +$1.22 above locked floor on slippage/fill quality.
+
+**Rule checks (no open positions):**
+- STEP 3 cut losers: N/A (no positions)
+- STEP 4 tighten trail: N/A (no positions)
+- STEP 5 thesis check: ORCL exited; AI-infra sector thesis still valid for FRESH re-entry screens (Burry/export-control overhang 9-day-old; $638B backlog intact; no ORCL fresh bearish catalyst — stop fire was mechanical trail from HWM $121.355, not thesis break)
+- STEP 6 GTC coverage: 0-of-0 positions (vacuously satisfied; no new entry today needing GTC)
+- STEP 7 notification: EOD summary fires per spec; ORCL exit also qualifies action notification (position close)
+
+**Realized trade detail (ORCL exit):**
+- Entry: 12/16/26 @ $107.3796 avg (95 sh, FRESH slot Wk-28 Day 3)
+- Exit: 12/30/26 13:13:56 ET @ $112.872948 avg (trail 7% GTC fire from HWM $121.355)
+- Hold: 10 trading sessions (12/16 open → 12/30 stop-fire) + 2 half-sessions (12/24 ½ + 12/31 would-be but exited pre-)
+- Realized: +$521.87 / +5.116%
+- Max unrealized during hold: +$1,373.68 (+13.47%, Mon 12/21 HWM $121.355 pre-tighten)
+- Final slippage to HWM: ($121.355 - $112.872948) / $121.355 = -6.99% (effectively exact 7% trail-fire; $0.015 inside trigger reflects actual bid-ask crossing during fill)
+- Max gain capture: $521.87 / $1,373.68 = **37.99% of peak unrealized** (trail-stop captured roughly 38% of the max move; HWM-to-exit path = Dec-21 tighten 10%→7% paid off vs having been stopped Dec-26 by looser 10% still-active trail which would have fired at $109.22 = +$174.90 realized only; **net benefit of tighten: +$346.97 extra captured**)
+
+**Sector posture (Wk-30 Day 3 EOD / post-exit):** 0 positions. 10-of-11 S&P sectors structurally blocked unchanged (financials 2-fail / XLE WTI sub-$90 / semi R:R-fail / defense reg-overhang / XLU hawkish-DEAD / gold miners / XLB counter-trend / XLI counter-trend / XLV+XLP defensive). Deployment **0.00%** vs 75% floor = **-75.0pp below floor** (under-deployment max-wide). 5-of-6 structural slots open / 6-of-6 counting ORCL-vacated / Wk-30 FRESH **0/3 used** (3 remain over Thu only; Fri 1/1 CLOSED New Year = 1 session effective).
+
+**Trades today:** **1 EXIT** — ORCL 95 sh SELL @ $112.872948 (trail-stop GTC fire; +$521.87 realized / +5.116%). 0 FRESH / 0 cuts / 0 trims / 0 tighten. Position count 1 → 0. Deployment 11.26% → 0.00%.
+
+**Wk-30 running count (Wed EOD):** **0/3 FRESH slot-consuming trades used** (1 stop-exit does NOT consume FRESH slot per strategy definition). 3 FRESH slots live Thu only (1 session remains; Fri 1/1 CLOSED). **Thu 12/31 year-end session = final Wk-30 FRESH window**; if 0 FRESH entries Thu → Wk-30 closes 0/3 FRESH used / 1 exit / 100% cash into Wk-31.
+
+**Post-close order state (0 GTC stops / 0 positions — ORCL GTC `21204e6c` filled 13:13:56 ET):**
+- *(no open orders — account 100% cash)*
+
+**FOMC Minutes 14:00 ET regime read (available at EOD fire):** Minutes not yet released at this fire (14:00 ET = 10min post-fire). Deferred to Thu pre-mkt research for full digest. Pre-FOMC tape read: ORCL stop-fire at 13:13 ET = pre-release risk-off / de-risking flow; no broad-market gap signal in SPY/QQQ at EOD fire (data not pulled this turn). Thu pre-mkt will carry FOMC-Minutes post-release market read + Thu year-end positioning screen + Wk-31 FRESH-slot-reset calendar.
+
+**Reactive-conditional screen (per Wed market-open plan):** CONDITIONS NOT YET MET AT EOD FIRE — FOMC Minutes 14:00 ET unreleased + VIX not pulled this turn + XLK bounce not confirmed. Window remains open final 70min of Wed session (14:50 → 16:00 ET close) but EOD routine's trade window spec = pre-close screen only; no reactive entry attempted this fire. Thu pre-mkt + market-open will re-screen vs year-end dynamics.
+
+**Scheduler health — Wed 12/30 EOD Wk-30 Day 3:**
+- **Pre-mkt research 07:xx ET:** NOT FIRED (no separate commit between Tue EOD 33ded74 and Wed market-open f9aa569; market-open compiled pre-mkt STEPS 1-3 inline per spec)
+- **Market-open routine 08:35 ET:** FIRED EARLY (55min pre-open; commit f9aa569 on main; MARKET GATE invoked → no entries)
+- **Midday routine 11:00 ET:** FIRED ON-SCHEDULE (commit a4f520a on main)
+- **EOD routine 14:50 ET (this fire):** fires ~70min pre-close vs 16:00 ET target (consistent Mon-Tue-Wed cadence)
+- **Rolling anomaly tally (updated):** Wed 12/30 = 3-of-4 routines fired (market-open early + midday on-time + EOD on-time; pre-mkt missed as separate routine). Mon 2/4, Tue 3/4, Wed 3/4 — Wk-30 3-day cadence modal 3/4 (stable; same as Wk-29 modal; pre-mkt and market-open are alternating misses)
+- **Branch anomaly:** session arrived on `claude/funny-faraday-jtk1cz` (per-session default); CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced — checkout main + append EOD snapshot on main
+- Data integrity: Alpaca account + positions + orders + closed-orders fetched cleanly; `balance_asof 2026-12-29` = Tue settle (last_equity $97,224.42); today's equity $96,997.65 reflects Wed intraday 14:50 ET print post-ORCL-exit; positions=[] + orders=[] cross-confirm flat state; ORCL fill via closed-orders query (id 21204e6c filled_at 2026-12-30T18:13:56Z, filled_avg_price $112.872948, type trailing_stop, trail_percent 7, hwm $121.355, stop_price $112.86015 — triggered at $0.012948 above stop_price via slippage; qty 95 matches entry).
+
+**Thu 12/31 (Wk-30 Day 4, Thursday — YEAR-END / full session or early close TBC / final Wk-30 session; Fri 1/1 CLOSED New Year) plan:**
+1. **Pre-mkt research 06:00 ET** — Wk-30 Day-4 open; **100% cash — ORCL exit regime**; RESEARCH-LOG + TRADE-LOG tail; Thu calendar (year-end / check for half-day early close per NYSE 2026 calendar); FOMC Minutes 14:00 ET post-release digest; FRESH entry eligibility screen (10 sectors blocked / all 3 Wk-30 FRESH slots still live).
+2. **Zero-position regime** — no open position management (no cuts / no tightens / no HWM watch / no GTC stops to monitor). FULL FRESH-ENTRY FOCUS.
+3. **FRESH entry hunt — Wk-30 FINAL SESSION** — 3 FRESH slots / 1 session remains (Thu only; Fri 1/1 CLOSED New Year). 6 structural slots open. **If FOMC-Minutes dovish surprise + VIX < 14 + XLK bounce + sector leadership confirms → HALF-size (vs FULL on normal setup) per macro-event sizing rule**. If 0 qualifying setups → log structural-block + Wk-30 closes 0/3 FRESH used / 100% cash carry into Wk-31.
+4. **Macro calendar** — Thu 12/31: year-end session (half-day potential — verify via clock). Wk-31 (1/4 start): standard Mon-Fri; Jan ISM manufacturing Thu 1/8; CPI mid-Jan.
+5. **Risk flags** — 100% cash = 0 position risk; year-end thin liquidity could create mispricing / widen spreads; FRESH entry on year-end session carries overnight+weekend+New-Year gap risk. HALF-size default advisable even without macro-event rule.
+6. **Routine persistence** — Wk-30 3-day modal 3/4 (pre-mkt + market-open alternating misses). Thu Wk-30 Day-4 targets 4-of-4 cadence restoration on final Wk-30 session.
+7. **Phase posture** — Phase P&L -$3,002.35 / -3.002% (vs Tue EOD -$2,781.28 / -2.781%; -$221.07 Wed net = unrealized loss $742.94→0 + realized gain +$521.87; delta checks: -$742.94 + $521.87 = -$221.07 ✓). **First realized gain of Challenge window** (+$521.87 ORCL). Net Phase vs Mon 12/14 low -3.524% = **+52bps still above low** (narrowed from Tue +74bps). Challenge-window posture: 100% cash / 0 positions / all FRESH slots intact / 1 session left in Wk-30 / Wk-31 slot reset Mon 1/4.
