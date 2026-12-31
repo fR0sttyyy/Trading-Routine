@@ -16128,3 +16128,167 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **Flat-midday violation check:** NOT a violation. 0 setups qualify; each named failure; FOMC-Minutes pre-release defensive posture validated; HALF-size reactive conditional (dovish + VIX<14 + XLK bounce + single-name leadership) reserved for 14:00 ET release.
 - **No intraday research call** — ORCL −0.60% is noise not a sharp unexplained move; research.sh not invoked.
 - **Actions:** NONE. ClickUp SKIPPED (STEP 7 notify-only-on-action).
+
+## 2026-12-31 — Pre-Market Research (Wk-30 Day 4 / Thu / YEAR-END / FINAL Wk-30 session; Fri 1/1 CLOSED)
+*Fired 07:33 ET / clock confirms full session (next_open 09:30 ET / next_close 16:00 ET — not a half-day per Alpaca).*
+
+### Account Snapshot (pre-open Thu 12/31 07:33 ET / balance_asof 2026-12-30 = Wed settle)
+- Equity **$96,997.41** | Last_equity $96,997.41 (Wed EOD close post-ORCL-exit) | Day P&L **$0.00 / 0.00%** (flat overnight — 100% cash)
+- Cash: $96,997.41 (100.00%) / Buying power: $387,989.64 (reg-T) / $96,997.41 (non-marginable) / SMA $97,224.42
+- Daytrade count: **0** (clean / PDT unconstrained) | Phase P&L: **-$3,002.59 / -3.003%** (vs $100k baseline)
+- Positions: **0/6** (ORCL stopped out Wed 12/30 13:13:56 ET @ $112.872948 → +$521.87 realized / +5.116%)
+- Open orders: **0** (no GTC stops — no positions)
+
+### Market Context (Thu 12/31 pre-open — Wk-30 Day 4 / YEAR-END full session)
+- Wed 12/30 EOD carry → Thu pre-open futures:
+- **SPX 7331.44 (-0.84%)** / **NDX 24729.82 (-0.83%)** / DJI 49962.51 (-0.98%) — Wed closed broadly RED post-FOMC-Minutes
+- **VIX 17.89 (+6.36%)** — **BACK ABOVE 17 FEAR-FLOOR / FEAR REGIME RE-ENTERED** (Wed midday 15.53 → Thu pre-mkt 17.89 = +2.36 pts in 24hr; Wed FOMC Minutes hawkish-tone catalyst)
+- Futures: **ES -1.31% / NQ -1.28%** — material gap-down into year-end
+- **WTI $80.69 (+2.23%)** / Brent $89.08 (+2.18%) — oil BOUNCES back above $80 (Wed $77.12 → Thu $80.69 = +4.63% in 24hr; supply-side bid)
+- **All 11 sector proxies RED:** XLE -0.7% / XLB -1.7% / XLI -0.73% / XLK -0.63% / XLV -0.56% / XLP -1.28% / XLF -0.96% — no leader; universal de-risking flow
+- **Today's catalysts (Thu year-end):**
+  - **Weekly jobless claims 08:30 ET** (sole US econ release)
+  - **FOMC Minutes AFTERMATH** (released Wed 14:00 ET; tone read hawkish — "rate hike bets intensify" + "six officials opposed further rate increases" split signal)
+  - **Year-end mechanical flows** — final window-dressing + tax-loss harvest wind-down (T+2 cutoff was Wed)
+- **Earnings BMO:** NONE material (holiday / no S&P 500 impact)
+- **Catalyst reads:**
+  - #1 — Hawkish FOMC Minutes aftershock driving broad de-risking into year-end close
+  - #2 — WTI +2.23% bounce (XLE 2-fail block still binding; price-sector divergence continues: XLE -0.7% while WTI +2.23%)
+  - #3 — Year-end positioning (window-dressing complete; residual selling pressure)
+  - #4 — TSLA Q4 deliveries week-ahead (still not Thu-resolvable)
+
+### Regime Posture (Thu 12/31 vs Wed shift)
+- **FEAR REGIME RE-ENTERED** — VIX 15.53 → 17.89 in 24hr = +15.3% / +2.36pts; FOMC Minutes hawkish-split catalyst drove vol repricing
+- **UNIVERSAL RED TAPE** — all 7 S&P sector proxies RED Wed close (XLE/XLB/XLI/XLK/XLV/XLP/XLF); defensives sold alongside cyclicals = pure de-risking not rotation
+- **NO LEADERSHIP** — 0 sectors green / 0 sectors with 2-session RS / 0 sectors even with 1-session RS
+- **XLE PRICE-DIVERGENCE PERSISTS** — WTI +2.23% while XLE -0.7% (Wed; 3rd session running divergence) — energy sector 2-fail block binding regardless; oil rally not creating buyable energy setup
+- **XLK COMPRESSION DAY 4** — tech leadership continues to deteriorate; NQ -1.28% futures amplifying
+- **YEAR-END THIN LIQUIDITY** — amplifies vol moves; 1-session FRESH window remains
+- **100% CASH REGIME** — 0 position risk; 0 management burden; FULL focus on FRESH screen
+
+### Trade Ideas Screened (Thu 12/31 Wk-30 Day 4 — YEAR-END FINAL SESSION)
+
+**#1 — XLE / XOM / CVX / OXY (oil +2.23% bounce)**
+- WTI $80.69 back above $80 = positive supply signal; BUT XLE -0.7% Wed = price-sector 3-session divergence; XLE 2-fail block binding
+- **FAILS Test 2** (XLE 2-fail structural block + 3-session price-divergence pattern = zero follow-through confidence).
+
+**#2 — NVDA / AVGO / AMD (semi complex)**
+- NQ -1.28% pre-mkt + XLK -0.63% Wed close + Burry/export-control overhang 10-day-old; no fresh catalyst
+- **FAILS Test 1 + Test 2.**
+
+**#3 — ORCL RE-ENTRY (AI-infra narrative; stopped out Wed @ $112.87)**
+- Thesis still conceptually intact ($638B backlog / mega-cap AI-infra) BUT (a) XLK -0.63% + NQ -1.28% = sector tape hostile; (b) same-week re-entry of same-stock-same-thesis = re-risking into regime worsening = poor R:R; (c) 1 session remains before 1/1 CLOSED weekend-gap exposure; (d) no fresh upgrade/guide catalyst Thu
+- **FAILS Test 1** (no fresh ORCL-specific catalyst) **+ FAILS Test 2** (XLK not in momentum — opposite, Day-4 compression).
+
+**#4 — XLV / XLP / XLU (defensives)**
+- VIX 17.89 BACK in fear regime SHOULD support defensive bid BUT Wed tape: XLV -0.56% / XLP -1.28% = defensives sold alongside risk assets (pure de-risking, not rotation); DEAD structural block confirmed
+- **FAILS Test 2** (no RS even in fear regime = structural block validated).
+
+**#5 — XLB / XLI (cyclicals)**
+- Wed: XLB -1.7% worst / XLI -0.73%; no RS; counter-trend
+- **FAILS Test 2.**
+
+**#6 — XLF (financials)**
+- 2-fail block binding; Wed XLF -0.96%
+- **FAILS Test 2.**
+
+**#7 — TSLA / XLY (auto deliveries catalyst)**
+- Q4 deliveries release week-ahead (likely early-to-mid Jan); not Thu-resolvable
+- **FAILS Test 1** (catalyst not this-session resolvable).
+
+**#8 — GLD / TLT (safe-haven)**
+- Hawkish FOMC Minutes = GLD/TLT headwinds (rates higher-for-longer); structural block + not a stock
+- **FAILS Test 2 + rule-filter** (GLD/TLT not strict-stock single-names).
+
+**#9 — Broad SPY / QQQ dip-buy on red open**
+- No single-name catalyst; passive beta; year-end gap-down could continue
+- **FAILS Test 1.**
+
+**#10 — Jobless claims 08:30 ET reaction trade**
+- Macro print = sizing input not trigger; not a specific-name catalyst
+- **FAILS Test 1.**
+
+**Summary:** **0 qualifying setups Thu 12/31 pre-open. 10 ideas screened; every one fails named test.** 100% cash posture carries into last 2026 session.
+
+**RESOLVE-NOW check:**
+- Jobless claims: not resolvable pre-open; release 08:30 ET (115min after this fire); unlikely to create specific-name RS in any blocked sector
+- TSLA deliveries: not Thu-resolvable (week-ahead)
+- FOMC Minutes aftermath: already digested in Wed tape + Thu futures gap-down; no additional new fact to resolve
+- No earnings/halt/deferrable facts Thu
+
+**NOT a flat-session violation** — 0 qualifying setups; each failure named with specific test; universal RED tape + VIX re-entry into fear regime + no sector in RS + year-end thin liquidity + 1-session weekend-gap exposure = regime does not qualify a FRESH entry regardless of FRESH-slot budget availability.
+
+### Risk Factors — Thu 12/31 (Wk-30 Day 4 YEAR-END)
+1. **ZERO POSITION RISK** — 100% cash / 0 open positions / 0 GTC orders / 0 management burden
+2. **VIX 17.89 FEAR RE-ENTRY** — +6.36% / +2.36pts in 24hr; hawkish FOMC Minutes aftershock driving vol repricing
+3. **UNIVERSAL RED TAPE** — all 7 sector proxies red Wed close; no leadership; no rotation = pure de-risking
+4. **ES/NQ -1.3% GAP-DOWN** — material pre-open weakness; year-end continuation risk
+5. **XLK COMPRESSION DAY 4** — tech leadership continues deteriorating
+6. **XLE PRICE-DIVERGENCE DAY 3** — WTI +2.23% Thu / XLE -0.7% Wed; oil rally fails to lift energy stocks
+7. **YEAR-END THIN LIQUIDITY** — amplifies any FOMC-aftershock vol moves; spreads wider
+8. **WEEKEND+NEW-YEAR GAP RISK** — Thu is final session; Fri 1/1 CLOSED = 3-day gap exposure on any FRESH entry
+9. **UNDER-DEPLOYMENT MAX-WIDE** — 0% deployed vs 75% floor = -75.0pp (binding structural flag); Wk-30 FRESH budget 3/3 LIVE but 0 setups qualify; closes 0/3 used on final session
+10. **9-WEEK WEEKLY-REVIEW BACKLOG** — HIGH severity carry; Thu midday/EOD catch-up window (final Wk-30 opportunity)
+11. **PDT clean** (daytrade 0) — no constraint
+12. **Wk-31 FRESH slot RESET Mon 1/4** — 3 fresh slots available next week
+
+### Sector Posture (Thu 12/31 Wk-30 Day 4 pre-open)
+- **Owned (0%):** NONE (100% cash)
+- **6 structural slots open** / 100% cash / **Wk-30 FRESH 3/3 LIVE** (0 used Mon-Tue-Wed; Thu final chance before Wk-31 reset)
+- **Sector momentum map Thu pre-open:**
+  - XLK: Wed -0.63% + NQ -1.28% pre-mkt = Day 4 compression; NO momentum
+  - XLE: Wed -0.7% + WTI +2.23% pre-mkt = 3-session price-sector divergence; 2-fail block binding
+  - XLV/XLP: Wed defensive-sold (-0.56%/-1.28%) despite VIX rising = pure de-risking not rotation; DEAD block confirmed
+  - XLB/XLI: Wed -1.7% / -0.73% worst of pack; counter-trend
+  - XLF: Wed -0.96%; 2-fail block binding
+- **Blocked (ALL 11+):** XLF (2-fail), XLV/XLP/XLU (DEAD confirmed by Wed sell-through), XLB/XLI (counter-trend), IWM (seasonal), GLD/TLT (hawkish Minutes headwind), crypto (BTC <$49k per FOMC-aftershock), homebuilders, XLE (2-fail + 3-session divergence), XLK (Day 4 compression)
+- **Re-qualify triggers for Wk-31 (Mon 1/4 open):**
+  - Jan 2 / Mon 1/4 gap-up broad + VIX < 16 + XLK or XLY (TSLA deliveries beat) shows clear RS → FRESH screen with 3 LIVE slots reset
+  - TSLA Q4 deliveries actual release → XLY auto-sector screen
+  - ISM Manufacturing Thu 1/8 → re-screen cyclicals post-print
+  - Jan 1/14 CPI → macro regime reset event
+
+### ENTER AT OPEN (conditional runtime instruction)
+
+**1. NO PRE-COMMITTED FRESH ENTRIES** — 10 ideas screened; all fail named test; universal red tape + VIX re-entry + no leadership + 3-day weekend-gap exposure = defensive posture; year-end session unsuitable for FRESH entry
+
+**2. 100% CASH — NO POSITION MANAGEMENT** — 0 cuts / 0 tightens / 0 HWM watch / 0 GTC stops to monitor
+
+**3. RE-ENGAGEMENT WATCH (reactive conditional Thu year-end):**
+- IF SPX gap-up at open > +0.5% AND VIX < 16 intraday AND one sector shows clear green RS (>+1% vs SPX) AND single-name within that sector shows volume-confirmed breakout → re-screen at HALF SIZE (year-end 3-day-gap + fear-regime sizing modifier)
+- IF TSLA pre-announces Q4 deliveries beat Thu intraday → XLY auto-sector screen at HALF SIZE
+- Absent reactive-conditional satisfaction → remain 100% cash into Wk-31 reset
+
+**4. Market-open routine ~09:30 ET:**
+- Fresh regime read: SPX/NQ open gap direction vs ES/NQ futures -1.31%/-1.28%
+- VIX open print (fear-regime confirmation: >17 persistent vs dip <16)
+- Sector proxies open print (any green?); XLE vs WTI divergence resolution
+- Jobless claims 08:30 ET reaction scan
+- Reactive-conditional screen only; zero pre-committed entries
+
+**5. Midday routine ~11:00 ET:**
+- Regime confirmation (compression vs continuation)
+- Any sector showing 2-session RS vs broad? (highly unlikely day-after-hawkish-Minutes)
+- Wk-30 FRESH budget state (expect 3/3 remains → rolls to 0 at EOD Thu; Wk-31 resets Mon 1/4)
+
+**6. EOD routine ~14:50-16:00 ET:**
+- **2026 YEAR-END CLOSE SUMMARY** — Phase P&L final / Challenge window position / Wk-30 close state
+- **Weekly-review backlog catch-up (9-week HIGH severity carry — final window before year-change)**
+- **Wk-31 Mon 1/4 pre-positioning**
+- Wk-30 final state: 0/3 FRESH used / 1 exit / 100% cash
+
+### Scheduler Health
+- **Pre-mkt research 07:33 ET Thu 12/31:** THIS fire (12:33 UTC = 07:33 ET — structural ~90min drift from 06:00 target persists; stable cadence)
+- **Wed 12/30 recap:** market-open 08:35 ET (early misfire) + midday 11:00 ET + EOD 14:50 ET persisted on main (f9aa569 / a4f520a / Wed EOD commit); pre-mkt missed as separate routine
+- **Wk-30 cadence (3-day running):** Mon 2/4 / Tue 3/4 / Wed 3/4 — modal 3/4 (pre-mkt and market-open alternating misses); Thu Wk-30 Day-4 targets 4-of-4 cadence restoration on final session
+- **Branch:** session arrived on `claude/stoic-newton-qh3wxn` default → CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced → checkout main + commit here
+- **Carry:** 9-week weekly-review backlog persists (HIGH severity; Thu midday/EOD = final Wk-30 catch-up opportunity before year-change)
+- Data integrity: Alpaca account + positions + orders + clock fetched cleanly; `balance_asof 2026-12-30` = Wed settle; equity $96,997.41 flat overnight (0 positions / cash-only); context pulled via research.sh (Yahoo + Tavily); 4 news queries all returned (catalysts + earnings BMO + econ-cal + FOMC Minutes reaction) — no exits 3/4; no fallback needed
+
+### DECISION
+- **NO FRESH THU ENTRIES** — 10 ideas screened; all fail Test 1 or Test 2 (specific-catalyst / sector-momentum); universal red tape + VIX re-entry to fear regime + no sector leadership + XLE 3-session price-divergence + 3-day weekend+New-Year gap exposure + year-end thin liquidity = regime does not qualify FRESH entry
+- **100% CASH HOLD** — no positions to manage; 0 open orders; clean state into Wk-31 reset Mon 1/4
+- **RESOLVE-NOW:** jobless claims not pre-open resolvable (08:30 release); TSLA deliveries not Thu-resolvable; FOMC-aftershock already digested in Wed tape
+- **Flat-session violation check:** NOT a violation — 0 qualifying setups; each failure named with specific test; universal RED tape + VIX fear re-entry + zero leadership = structural regime block (every one of 10 ideas fails named test); defensive posture validated by multi-catalyst confluence (hawkish Minutes + risk-off tape + year-end gap exposure)
+- **Wk-30 Day 4 priority queue:** (1) Market-open routine verify red-gap open behavior (2) Jobless claims 08:30 ET reaction scan (3) Midday reactive-conditional check (4) **EOD weekly-review backlog catch-up (9-week HIGH severity — final Wk-30 opportunity)** (5) 2026 YEAR-END close summary (6) Wk-31 Mon 1/4 pre-positioning + FRESH-slot reset planning
+- **Wk-30 projected close state:** 0/3 FRESH used / 1 exit (ORCL +$521.87 realized / +5.116%) / 100% cash / 1 realized trade total Challenge-window / Phase P&L -3.003%
