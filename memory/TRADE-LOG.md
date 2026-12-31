@@ -8108,3 +8108,44 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 5. **Risk flags** — 100% cash = 0 position risk; year-end thin liquidity could create mispricing / widen spreads; FRESH entry on year-end session carries overnight+weekend+New-Year gap risk. HALF-size default advisable even without macro-event rule.
 6. **Routine persistence** — Wk-30 3-day modal 3/4 (pre-mkt + market-open alternating misses). Thu Wk-30 Day-4 targets 4-of-4 cadence restoration on final Wk-30 session.
 7. **Phase posture** — Phase P&L -$3,002.35 / -3.002% (vs Tue EOD -$2,781.28 / -2.781%; -$221.07 Wed net = unrealized loss $742.94→0 + realized gain +$521.87; delta checks: -$742.94 + $521.87 = -$221.07 ✓). **First realized gain of Challenge window** (+$521.87 ORCL). Net Phase vs Mon 12/14 low -3.524% = **+52bps still above low** (narrowed from Tue +74bps). Challenge-window posture: 100% cash / 0 positions / all FRESH slots intact / 1 session left in Wk-30 / Wk-31 slot reset Mon 1/4.
+
+### Dec 31 — Market-Open Routine (Wk-30 Day 4, Thursday — YEAR-END / routine fired 13:35 UTC = 08:35 ET / **54min PRE-OPEN misfire** / is_open=false / MARKET GATE invoked / NO ENTRIES / 100% cash carried / plan pre-committed 0 FRESH)
+**Portfolio:** $96,997.41 | **Cash:** $96,997.41 (100.00%) | **Day P&L:** $0.00 (0.000% — flat overnight; Alpaca last_equity $96,997.41 = Wed settle; balance_asof 2026-12-30) | **Phase P&L:** -$3,002.59 (-3.003%)
+
+| Ticker | Shares | Entry | Mark | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| — | — | — | — | — | — | — |
+
+*(no open positions / no GTC orders — 100% cash carry from Wed 12/30 ORCL stop-fire)*
+
+**MARKET GATE invoked** — clock reports is_open=false (next_open 09:30 ET today = 54min away); per spec "Do NOT place entries; log 'market closed, no entries'". Interpretation: routine misfired early vs 09:30 ET target; today is full session (next_close 16:00 ET — not a half-day per Alpaca clock). Literal gate honored → **NO entries this run**.
+
+**Plan state (Thu 12/31 pre-mkt research — committed a22bebd on main):**
+- Pre-market research screened 10 ideas; ALL fail Test 1 or Test 2 (specific-catalyst / sector-momentum).
+- Universal RED tape Wed close + VIX 17.89 (+6.36%) fear-regime re-entry + ES/NQ -1.3% futures gap-down + XLE 3-session price-sector divergence + XLK Day-4 compression + 3-day weekend+New-Year gap exposure on any FRESH entry.
+- Pre-committed entries: **ZERO** (DECISION: NO FRESH THU ENTRIES / 100% CASH HOLD).
+- Reactive-conditional only: IF SPX gap-up > +0.5% AND VIX < 16 AND one sector green RS > +1% vs SPX AND single-name volume-confirmed breakout → HALF-size re-screen. Pre-open: conditions NOT checkable (market closed; futures still red ES -1.31% / NQ -1.28%).
+
+**Rule checks (no open positions):**
+- STEP 3 cut losers: N/A (no positions)
+- STEP 4 tighten trail: N/A (no positions)
+- STEP 5 thesis check: N/A (no positions)
+- STEP 6 GTC coverage: 0-of-0 positions (vacuously satisfied)
+- STEP 7 ClickUp notification: SKIPPED per STEP 7 (notify only on trade placement)
+
+**Macro:** Jobless claims 08:30 ET (sole US econ print Thu — 55min post-this-fire; macro print = sizing input not trigger / not a specific-name catalyst). FOMC Minutes Wed 14:00 ET already digested in Wed tape + Thu futures gap-down. Fri 1/1 CLOSED New Year. Wk-31 standard full week starts Mon 1/4.
+
+**Trades today (market-open fire):** NONE — 0 FRESH (MARKET GATE: is_open=false + plan pre-committed 0) / 0 exits / 0 cuts / 0 trims / 0 tighten. Position count 0 → 0. Deployment 0.00% unchanged.
+
+**Wk-30 running count (Thu market-open post-fire):** **0/3 FRESH slot-consuming trades used**. 3 FRESH slots live Thu only (1 session remains; Fri 1/1 CLOSED). **Thu 12/31 = FINAL Wk-30 FRESH window**. Reactive-conditional midday/EOD re-screen possible if regime shifts.
+
+**Post-fire order state:** 0 GTC stops / 0 positions (unchanged from Wed 12/30 EOD).
+
+**Scheduler health — Thu 12/31 market-open Wk-30 Day 4 YEAR-END:**
+- **Pre-mkt research 07:33 ET:** FIRED + persisted (commit a22bebd on main).
+- **Market-open routine 08:35 ET (this fire):** FIRED EARLY — 54min pre-open vs 09:30 ET target; MARKET GATE invoked → no entries. **Second consecutive Wed→Thu early market-open misfire (Wed 55min / Thu 54min; drift pattern stabilizing).**
+- **Rolling anomaly tally (updated):** Thu 12/31 so far = 2-of-X routines fired (pre-mkt on-time + market-open early); Mon 2/4, Tue 3/4, Wed 3/4; Thu pending midday + EOD. Wk-30 modal 3/4 (pre-mkt and market-open alternating; this Thu both fired = cadence improvement pending midday/EOD).
+- **Branch anomaly:** session arrived on `claude/gallant-archimedes-x2402q` (per-session default); CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced — checkout main + commit this snapshot.
+- Data integrity: Alpaca account + positions + orders + clock fetched cleanly; `balance_asof 2026-12-30` = Wed settle (last_equity $96,997.41); positions=[] + orders=[] cross-confirm flat 100% cash state; equity $96,997.41 matches last_equity (0 overnight drift — no positions to move).
+
+**Next:** Midday routine ~11:00 ET — reactive-conditional re-screen (SPX gap / VIX / sector RS / single-name volume); jobless claims 08:30 ET reaction read; Wk-30 FRESH budget state (expect 3/3 remains Thu midday → rolls to 0 at EOD if no qualifying entry). EOD routine ~14:50 ET: **2026 YEAR-END CLOSE SUMMARY** / Phase P&L final / Wk-30 close state / weekly-review backlog catch-up candidate (9-week HIGH severity carry — final window) / Wk-31 Mon 1/4 pre-positioning.
