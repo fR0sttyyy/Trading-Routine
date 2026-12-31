@@ -8189,3 +8189,52 @@ Net: 2 routine-failure flags Wk-23 (Tue market-open, Thu pre-mkt). Critical for 
 - Data integrity: Alpaca account + positions + orders + clock fetched cleanly; `balance_asof 2026-12-30` = Wed settle (last_equity $96,997.41); equity $96,997.41 flat (0 positions / cash-only); SPY/QQQ/sector quotes 16:01 UTC fresh; Wed SPY close $729.61 confirmed via research.sh.
 
 **Next:** EOD routine ~14:50 ET — **2026 YEAR-END CLOSE SUMMARY** / Phase P&L final / Wk-30 close state (projected 0/3 FRESH used / 1 exit ORCL +$521.87 realized) / Challenge window position / weekly-review backlog catch-up (9-week HIGH severity carry — final 2026 opportunity) / Wk-31 Mon 1/4 pre-positioning + FRESH-slot reset planning / final reactive-conditional check (regime reversal probability near-zero given 3 hrs remain + universal RED tape + VIX fear regime).
+
+### Dec 31 — EOD Snapshot (Day 4, Thursday — Wk-30 Day 4 / **2026 YEAR-END CLOSE** / routine fired 19:50 UTC = 14:50 ET ~70min pre-close / 100% cash carry / 0 FRESH / NO TRADES / FINAL SESSION OF CHALLENGE WK-30 + 2026 YEAR)
+**Portfolio:** $96,997.41 | **Cash:** $96,997.41 (100.00%) | **Day P&L:** -$0.24 (-0.0002% — baseline Wed 12/30 EOD $96,997.65; clean 1-trading-day span Wed close → Thu 14:50 ET; Alpaca last_equity $96,997.41 = Wed settle; diff = micro settle revision only) | **Phase P&L:** -$3,002.59 (-3.003%)
+
+| Ticker | Shares | Entry | Mark | Day Chg | Unrealized P&L | Stop |
+| - | - | - | - | - | - | - |
+| — | — | — | — | — | — | — |
+
+*(no open positions / no GTC orders — 100% cash carry from Wed 12/30 ORCL stop-fire; 2nd consecutive flat EOD)*
+
+**Notes:** **YEAR-END CLOSE 2026 / Wk-30 FINAL SESSION / Challenge-window Day 85+**. Thu 12/31 full session (not half-day per Alpaca clock Thu AM). Account carried 100% cash from Wed 12/30 13:13:56 ET ORCL trail-stop fire into + through Thu session. Pre-mkt research pre-committed ZERO FRESH entries (10 ideas all failed Test 1/Test 2 in universal-RED regime + VIX 17.89 fear-regime re-entry + ES/NQ -1.3% gap-down + 3-day weekend+New-Year gap exposure). Market-open fire 08:35 ET: MARKET GATE invoked (is_open=false 54min pre-open) → 0 entries. Midday 11:00 ET: reactive-conditional FAILED (SPY -0.876% intraday = continuation gap-DOWN, Test 1 >+0.5% gap-up gate failed; downstream checks skipped). EOD this fire: no regime reversal in final 3hrs → final reactive-conditional roll to 0.
+
+**Wk-30 close state (final):** **0/3 FRESH slot-consuming trades used** (Wk-30 closed structural-block all 4 sessions Mon-Thu; FRESH budget rolls to 0 unused; Fri 1/1 CLOSED New Year). **1 EXIT** (Wed 12/30 ORCL trail-stop +$521.87 realized / +5.116% / sole closed trade of Challenge window to date). Deployment profile Wk-30: Mon 10.57% → Tue 10.45% → Wed 0.00% (post-ORCL-exit) → Thu 0.00% = **75% floor breach all 4 sessions** (structural block: universal-RED + VIX fear-regime + year-end thin-liquidity + 3-day weekend gap).
+
+**Challenge window posture (end-2026):**
+- **Starting equity:** $100,000 (phase start 6/4/2026 account open; 85 trading-day challenge window mapped)
+- **Current equity:** $96,997.41
+- **Realized ledger:** +$521.87 (ORCL sole closed trade / +5.116% on position / +0.52% on account)
+- **Unrealized ledger:** $0 (100% cash)
+- **Cumulative Phase P&L:** -$3,002.59 / -3.003%
+- **Mon 12/14 Phase low baseline:** -3.524% → current -3.003% = **+52bps above cycle low** (narrowed from Wed +73bps on today's -24¢ settle revision micro-drift)
+- **Days flat (0 positions):** 2 (Wed post-ORCL-exit + Thu)
+- **FRESH budget intact:** Wk-31 3/3 reset Mon 1/4
+
+**Rule checks (no open positions):**
+- STEP 3 cut losers: N/A (no positions)
+- STEP 4 tighten trail: N/A (no positions)
+- STEP 5 thesis check: N/A (no positions); AI-infra ORCL re-entry thesis still live but Wed 12/30 stop-fire mechanical (HWM $121.355 → trail 7% fire; no fresh bearish catalyst; FRESH re-screen candidate for Wk-31+ post-year-end-rebalance regime read)
+- STEP 6 GTC coverage: 0-of-0 positions (vacuously satisfied)
+- STEP 7 ClickUp notification: EOD summary FIRES per spec (always, even no-trade days)
+
+**Trades today (EOD fire):** NONE — 0 FRESH / 0 exits / 0 cuts / 0 trims / 0 tighten. Position count 0 → 0. Deployment 0.00% unchanged.
+
+**Trades this week (Wk-30 Mon-Thu final):** 1 total (Wed 12/30 ORCL trail-stop exit) / 0 FRESH entries / 0 FRESH slots consumed. Wk-30 running count closed **0/3 FRESH used**.
+
+**Scheduler health — Thu 12/31 EOD Wk-30 Day 4 YEAR-END (FINAL 2026 EOD):**
+- **Pre-mkt research 07:33 ET:** FIRED + persisted (commit a22bebd on main).
+- **Market-open routine 08:35 ET:** FIRED EARLY (54min pre-open; MARKET GATE invoked → no entries; commit a2944cd on main).
+- **Midday routine 11:00 ET:** FIRED ON-SCHEDULE (commit on main).
+- **EOD routine 14:50 ET (this fire):** FIRED ON-SCHEDULE — ~70min pre-close vs 16:00 ET target (consistent Mon-Thu cadence).
+- **Rolling anomaly tally (final Thu):** Thu 12/31 = **4-of-4 routines fired** (pre-mkt on-time + market-open early + midday on-time + EOD on-time). Mon 2/4, Tue 3/4, Wed 3/4, Thu 4/4 — **Thu Wk-30 Day-4 cadence RESTORED to 4/4 on final year-end session**. Wk-30 modal 3/4 (Mon 2, Tue 3, Wed 3, Thu 4); mean 3.0/4 = stable vs Wk-29 modal 3.
+- **Branch anomaly:** session arrived on `claude/funny-faraday-ybzwa3` (per-session default); CLAUDE.md BRANCH POLICY "ALWAYS commit to main" enforced — checkout main + append EOD snapshot + push on main.
+- Data integrity: Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-12-30` = Wed settle (last_equity $96,997.41 — confirms Thu intraday flat 0-drift); positions=[] + orders=[] cross-confirm 100% cash flat state; equity $96,997.41 matches last_equity (-$0.24 drift vs our logged Wed EOD $96,997.65 = micro settle revision only, well within noise band).
+
+**Fri 1/1/2027 plan:** **MARKET CLOSED New Year's Day**. No routines should fire (or if any fire due to scheduler misconfig → MARKET GATE invoked / no trades / NO EOD snapshot write per non-trading-day convention; weekend EOD snapshots are optional and have been suppressed historically except Sun 12/27 anomaly case). **Next trading day: Mon 1/4/2027** = **Wk-31 Day 1** / **FRESH budget resets to 3/3** / post-New-Year-weekend gap read first priority / sector rotation + year-end-tax-selling aftermath + January-effect positioning.
+
+**Weekly review backlog:** 9-week HIGH severity carry still un-caught-up (last WEEKLY-REVIEW.md entry predates Wk-21). Wk-30 close = natural trigger for backlog catch-up but Fri 1/1 CLOSED + Mon 1/4 Wk-31 pre-mkt will consume first-priority bandwidth. Flag persists into Wk-31 for Fri 1/8 weekly-review routine.
+
+**Next:** Mon 1/4/2027 pre-mkt research 06:00 ET — Wk-31 Day 1 open; 100% cash entry; FRESH 3/3 reset; year-end-selling-pressure aftermath; January-effect small-cap bid read; sector rotation screen; broad-market trend re-establishment post-FOMC-Minutes digest; CPI mid-Jan + ISM 1/8 upcoming catalysts.
