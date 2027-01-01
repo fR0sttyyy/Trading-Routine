@@ -16303,3 +16303,125 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **DECISION:** 100% CASH HOLD CONTINUES → EOD final check; expected Wk-30 close 0/3 FRESH used
 - **Not a flat-midday violation** — reactive-conditional gate fails specific test (Test 1 SPX gap-up); defensive posture validated by regime confluence (hawkish Minutes aftershock + universal red + VIX fear re-entry + 3-day weekend+New-Year gap exposure)
 - **Actions:** NONE. ClickUp SKIPPED (STEP 7 notify-only-on-action).
+
+## 2027-01-01 — Pre-market Research (MISFIRE / NYSE CLOSED New Year's Day)
+
+**Routine misfire flag:** Fri 1/1/2027 = NYSE CLOSED (New Year's Day). This pre-market routine fired per scheduler at 12:33 UTC despite non-trading day. Previous Thu 12/31 EOD entry explicitly pre-flagged "No routines should fire" today. **NO TRADES POSSIBLE.** Snapshot + Mon 1/4 pre-positioning written; no ClickUp (non-urgent misfire, silent-unless-urgent convention).
+
+### Account
+- Equity: $96,997.41
+- Cash: $96,997.41 (100.00%)
+- Buying power: $387,989.64
+- Daytrade count: 0 (PDT clean)
+- balance_asof: 2026-12-31 (Thu settle; last_equity $96,997.41 matches — 0 overnight drift, flat 100% cash)
+- Positions: 0 / Open orders: 0 / 6 structural slots open
+- Phase P&L: -$3,002.59 / -3.003% (unchanged vs Thu EOD; market closed so no drift possible)
+
+### Market Context (Thu 12/31 close + current ES/NQ futures)
+- **SPX 7265.61 (-0.90%)** / Nasdaq 24,493.17 (-0.96%) / Dow 49,520.78 (-0.88%) — universal red Thu close (5th consecutive red session Mon-Thu)
+- **VIX 17.69 (flat 0%)** — fear regime persistent (VIX >17 now 2 sessions); Thu pre-open 17.89 → Thu close 17.69 = slight easing but above 16 gate
+- **ES -1.16% / NQ -1.25%** futures (weekend carry; thin Fri session; treat as stale since market closed today)
+- **WTI $80.64 (+5.61%)** / **Brent $90.26 (+7.04%)** — MAJOR oil surge Thu driven by US strikes on Cuba (12/28) + Hormuz maritime incident + OPEC+ cut speculation
+- **XLE +0.11% Thu** — energy sector STILL FAILING to respond to oil rally; **price-sector divergence now Day 4** (WTI up cumulative +7.8%+ over 4 sessions; XLE roughly flat) = dispositive signal that oil → energy-equity transmission is BROKEN this regime
+- **XLK -1.37%** / **XLI -1.49%** worst Thu; XLF -0.96%; XLV -0.58% / XLP -0.25% (defensives slightly outperform = classic fear-regime rotation emerging)
+- **XLB -0.43%** relatively best cyclical Thu
+
+### Upcoming Catalysts (Wk-31 Mon 1/4 through mid-Jan)
+- **Mon 1/4 PRE-MARKET:** TSLA Q4 2026 deliveries release — consensus ~477K vehicles (via TIKR / company-compiled analyst panel n=28); floor ~311K / high-end ~479.6K. **SPECIFIC-NAME CATALYST for Mon 1/4 pre-mkt** → XLY/TSLA screen priority.
+- **Tue 1/5:** ISM Manufacturing + JOLTS (08:30-10:00 ET) — macro/sizing inputs
+- **Fri 1/8:** US Jobs Report (Dec NFP / unemployment) — major macro print
+- **Wk of 1/12:** Q4 earnings season kicks off — IT heavyweights (1/12-13) + major private banks (1/16)
+- **Wed 1/13:** US CPI (Dec print) — inflation catalyst
+- **Wed 1/27:** FOMC rate decision — next Fed event
+- **CES 2027** (likely Jan 6-9 Las Vegas) — tech product cycle catalyst window
+- **Late Jan:** MSFT / META / GOOGL / AMZN mega-cap earnings cluster; NVDA late Feb
+- **Geopolitical:** Middle East / Cuba / Hormuz situation live — oil/defense names sensitive; if XLE divergence breaks up = tradable
+
+### Trade Ideas Screened (Mon 1/4 pre-positioning — to confirm in Mon pre-mkt routine)
+
+**#1 — TSLA (Q4 deliveries catalyst Mon pre-mkt)**
+- Specific catalyst: Q4 2026 deliveries release expected Mon 1/4 pre-mkt; consensus ~477K / bull case ~479.6K / floor ~311K
+- **Qualification PENDING Mon pre-mkt routine:**
+  - Test 1 (catalyst): PASS (specific-name Mon-resolvable print)
+  - Test 2 (sector momentum): XLY needs Thu close check + Mon pre-mkt RS read — currently no-momentum but can flip instantly on beat
+  - Test 3 (stop 7-10%): definable on actual price post-release
+  - Test 4 (R:R ≥2:1): sizing contingent on magnitude of beat/miss + open-gap
+- **Mon plan:** re-screen in Mon pre-mkt; if beat vs 477K consensus AND XLY opens with RS AND market not red >0.5% → HALF-size (first Wk-31 FRESH entry; Wk-31 3/3 budget fresh)
+
+**#2 — XLE / XOM / CVX / OXY (oil +5.61% Thu)**
+- Oil +7.8%+ over 4 sessions cumulative; XLE flat = 4-session price-sector divergence
+- **FAILS Test 2** regardless of oil rally — XLE 2-fail block binding + 4-session transmission-broken signal = zero follow-through confidence; de-prioritize until XLE itself shows clear RS (+1% vs SPX intraday with volume)
+- Monitor-only: if Mon 1/4 XLE gaps +2%+ on weekend geopolitical headline with volume → re-qualify check; else pass
+
+**#3 — Mega-cap AI (NVDA / AVGO / ORCL re-entry)**
+- No fresh catalyst until late-Jan earnings cluster; Thu XLK -1.37% + NQ futures -1.25% = sector hostile
+- **FAILS Test 1 + Test 2** for Mon 1/4; watch for XLK RS reversal + earnings pre-position window mid-Jan
+
+**#4 — Defensive rotation (XLP / XLV)**
+- Thu tape finally showed defensive outperformance (XLP -0.25% / XLV -0.58% vs SPX -0.90%) — FIRST session of Wk-30 with defensive RS
+- 1-session RS insufficient to break DEAD-sector block (requires 2-session RS vs broad); monitor Mon close for confirmation
+- **FAILS Test 2** Mon pre-open (1-session RS); re-qualify check Mon midday if XLP/XLV continue RS
+
+**#5 — Defense / Oil-services secondary (LMT / RTX / NOC / SLB)**
+- Cuba strikes + Hormuz incident → defense primaries; but no specific-name catalyst Mon 1/4 + sector-ETF read unclear (XLI -1.49% Thu = not in momentum)
+- **FAILS Test 1 + Test 2** Mon 1/4; watch for fresh geopolitical escalation catalyst
+
+### Risk Factors — Mon 1/4 2027 (Wk-31 Day 1 New Year return)
+1. **3-day weekend gap** — Thu 12/31 close → Mon 1/4 open = 3-day news-absorption window; amplifies Mon-open gap magnitude
+2. **VIX 17.69 fear regime persistent** — 2-session hold above 17; above 16 gate
+3. **ES/NQ -1.2% weekend carry** — red bias into Mon open (but weekend news can flip)
+4. **Geopolitical surprise risk** — Cuba / Hormuz / Iran situation live; weekend headline possible
+5. **Universal red tape 5-of-5 sessions** — Mon 1/4 needs fresh reversal catalyst to break
+6. **XLE 4-session price-sector divergence** — dispositive "oil transmission broken" signal; pass all energy until XLE itself shows RS
+7. **0 positions / 0 orders** — full cash entry to Wk-31; 3/3 FRESH budget reset Mon 1/4
+8. **TSLA deliveries event risk** — miss could drag XLY + broader market Mon open
+9. **Q4 earnings season pre-positioning** — first reports 1/12-13; mega-caps late Jan; macro-CPI 1/13 + FOMC 1/27 = event-heavy Jan
+10. **9-week weekly-review backlog HIGH severity** — final catch-up window passed (Thu 12/31 EOD did not execute backlog); carries into Wk-31 Fri 1/8 weekly-review routine
+
+### Sector Posture (Fri 1/1 market-closed snapshot)
+- **Owned (0%):** NONE (100% cash)
+- **6 structural slots open** / **Wk-31 FRESH 3/3 LIVE** (reset Mon 1/4)
+- **Thu 12/31 sector tape:**
+  - XLE +0.11% (transmission-broken; oil +5.61%)
+  - XLP -0.25% (best defensive)
+  - XLB -0.43% (best cyclical)
+  - XLV -0.58% (defensive #2)
+  - XLF -0.96%
+  - XLK -1.37% (Day-5 compression)
+  - XLI -1.49% (worst)
+- **Emerging signal:** defensives XLP/XLV showing 1-session RS vs broad = potential rotation start; monitor Mon 1/4 for 2-session RS confirmation
+- **Blocked (Mon 1/4 entry):** XLF (2-fail), XLV/XLP/XLU (need 2-session RS confirm before block lift), XLB/XLI (counter-trend), IWM (seasonal), GLD/TLT (hawkish Minutes), XLE (2-fail + 4-session divergence), XLK (Day-5 compression)
+
+### ENTER AT OPEN (conditional — but NOT TODAY; Mon 1/4 pre-positioning)
+
+**FRI 1/1/2027: NO ENTRIES — NYSE CLOSED. No conditions applicable. Routine misfire logged.**
+
+**Mon 1/4/2027 pre-mkt routine runtime conditions (for next pre-mkt fire to evaluate):**
+
+1. **TSLA (Q4 deliveries) — #1 priority Mon pre-mkt:**
+   - IF Q4 deliveries release shows BEAT (>477K consensus) AND TSLA pre-mkt gap-up >+2% AND XLY opens >=flat vs SPX AND VIX <18 → HALF-size entry on open; stop -8% below entry; target +16% for 2:1 R:R
+   - IF MISS or in-line → no entry; watch for re-qualify by Tue 1/5
+
+2. **Reactive-conditional broader (if TSLA no-go):**
+   - IF SPX open gap-up >+0.5% AND VIX <16 AND one sector green RS >+1% vs SPX AND single-name volume-confirmed breakout → HALF-size screen (post-3-day-gap sizing modifier)
+   - ELSE: remain 100% cash; re-screen Tue 1/5 post-ISM
+
+3. **Defensive rotation check (XLP/XLV):**
+   - IF Mon 1/4 XLP OR XLV continues RS vs SPX (2nd session) AND VIX >16 → lift DEAD-block on that sector; re-screen single names (PG / KO / JNJ / UNH)
+
+4. **Geopolitical jump (weekend news read):**
+   - IF major Mid-East / Cuba escalation Sat-Sun → oil + defense names get fresh specific catalyst; re-screen XOM/CVX (if XLE gaps +2%+ with volume) + LMT/RTX/NOC
+
+### Scheduler Health — Fri 1/1/2027 (NYSE CLOSED / Wk-31 Day -2 / routine MISFIRE)
+- **Pre-mkt research 07:33 ET Fri 1/1 (this fire):** MISFIRE — NYSE closed New Year's Day; previous Thu EOD flagged "No routines should fire"; logged for awareness.
+- **Wk-30 final cadence (Mon-Thu):** Mon 2/4, Tue 3/4, Wed 3/4, **Thu 4/4 restored** — modal 3/4, mean 3.0/4, Thu final-session 4/4 recovery.
+- **Wk-31 Day -2 (today Fri closed):** routine fired anyway; logged as misfire; no trading-day counted.
+- **Branch anomaly:** session arrived on `claude/stoic-newton-ogkfkc`; per-routine BRANCH POLICY "ALWAYS commit to main" enforced — switched to main + committed this entry on main.
+- **Data integrity:** Alpaca account + positions + orders fetched cleanly; `balance_asof 2026-12-31` = Thu settle; equity $96,997.41 matches last_equity (0 drift — market closed so no drift possible); research.sh context returned clean numbers Thu close + futures; 4 news queries all returned (catalysts + earnings + econ-cal + oil + TSLA deliveries) — no exits 3/4 fallback needed.
+
+### DECISION
+- **NO TRADES — NYSE CLOSED (Fri 1/1/2027 New Year's Day).** Not a flat-session violation — market closed is a structural block, not a discretion call.
+- **100% CASH HOLD** — no positions to manage; 0 open orders; clean state into Mon 1/4 Wk-31 open.
+- **RESOLVE-NOW:** N/A today (market closed); TSLA Q4 deliveries resolves Mon 1/4 pre-mkt.
+- **Mon 1/4 priority queue:** (1) TSLA Q4 deliveries beat/miss screen (#1 FRESH candidate) (2) SPX/NQ 3-day weekend gap read + VIX open print (3) Sector RS scan — defensive rotation 2nd-session confirm (4) Oil/XLE 5th-session divergence check (5) Reactive-conditional broad screen if TSLA no-go.
+- **Wk-31 posture:** 3/3 FRESH budget reset and live Mon 1/4; 0% deployed baseline; goal is FIRST FRESH entry of Wk-31 if TSLA or other setup qualifies.
