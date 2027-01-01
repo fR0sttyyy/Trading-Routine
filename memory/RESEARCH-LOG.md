@@ -16425,3 +16425,10 @@ Each sector screened with SPECIFIC NAMED test failure per CLAUDE.md Decision Rul
 - **RESOLVE-NOW:** N/A today (market closed); TSLA Q4 deliveries resolves Mon 1/4 pre-mkt.
 - **Mon 1/4 priority queue:** (1) TSLA Q4 deliveries beat/miss screen (#1 FRESH candidate) (2) SPX/NQ 3-day weekend gap read + VIX open print (3) Sector RS scan — defensive rotation 2nd-session confirm (4) Oil/XLE 5th-session divergence check (5) Reactive-conditional broad screen if TSLA no-go.
 - **Wk-31 posture:** 3/3 FRESH budget reset and live Mon 1/4; 0% deployed baseline; goal is FIRST FRESH entry of Wk-31 if TSLA or other setup qualifies.
+
+### Fri 1/1 — Midday Addendum (11:00 ET / NYSE CLOSED New Year's Day / routine MISFIRE)
+- **Market closed** — clock is_open=false, next_open 2027-01-04 09:30 ET; per STEP 2 "log 'closed' and skip to STEP 8"
+- **Positions:** 0 / **Open orders:** 0 / **Equity:** $96,997.41 / **Cash:** 100.00%
+- **Actions:** NONE (no cuts / no tightens / no entries / no research / no ClickUp)
+- **Second misfire today** — pre-mkt (12:33 UTC) already logged Fri misfire; midday (16:00 UTC) now compounds. Both on non-trading day per NYSE calendar + prior Thu EOD flag.
+- **Next:** Mon 1/4 pre-mkt routine 06:00 ET — TSLA Q4 deliveries #1 priority + Wk-31 3/3 FRESH budget live + 3-day weekend gap read.
